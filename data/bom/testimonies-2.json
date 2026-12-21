@@ -1,0 +1,118 @@
+{
+  "book_id": "testimonies",
+  "chapter": 2,
+  "titles": {
+    "en": "The Testimony of Eight Witnesses",
+    "es": "El Testimonio de Ocho Testigos",
+    "pt": "O Testemunho de Oito Testemunhas",
+    "fr": "Le Témoignage de Huit Témoins",
+    "it": "La Testimonianza di Otto Testimoni",
+    "de": "Das Zeugnis von Acht Zeugen"
+  },
+  "verses": [
+    {
+      "v": 1,
+      "en": "THE TESTIMONY OF EIGHT WITNESSES",
+      "breakAfter": true,
+      "translations": {
+        "en": {
+          "dyn": "THE TESTIMONY OF EIGHT WITNESSES",
+          "note": "Official heading for the statement signed by the eight witnesses who physically saw and handled the plates (June 1829)."
+        },
+        "es": {
+          "lit": "EL TESTIMONIO DE OCHO TESTIGOS",
+          "dyn": "EL TESTIMONIO DE OCHO TESTIGOS",
+          "note": "Encabezado oficial de la declaración de los ocho testigos presenciales y táctiles de las planchas (junio de 1829)."
+        },
+        "pt": {
+          "lit": "O TESTEMUNHO DE OITO TESTEMUNHAS",
+          "dyn": "O TESTEMUNHO DE OITO TESTEMUNHAS",
+          "note": "Cabeçalho oficial da declaração das oito testemunhas que viram e manusearam as placas (junho de 1829)."
+        },
+        "fr": {
+          "lit": "LE TÉMOIGNAGE DE HUIT TÉMOINS",
+          "dyn": "LE TÉMOIGNAGE DE HUIT TÉMOINS",
+          "note": "Titre officiel de la déclaration des huit témoins qui ont vu et manié les plaques (juin 1829)."
+        },
+        "it": {
+          "lit": "LA TESTIMONIANZA DI OTTO TESTIMONI",
+          "dyn": "LA TESTIMONIANZA DI OTTO TESTIMONI",
+          "note": "Intestazione ufficiale della dichiarazione degli otto testimoni che videro e maneggiarono le tavole (giugno 1829)."
+        },
+        "de": {
+          "lit": "DAS ZEUGNIS VON ACHT ZEUGEN",
+          "dyn": "DAS ZEUGNIS ACHT WEITERER ZEUGEN",
+          "note": "Offizielle Überschrift der Erklärung der acht Zeugen, welche die Platten sahen und berührten (Juni 1829)."
+        }
+      }
+    },
+    {
+      "v": 2,
+      "en": "Be it known unto all nations, kindreds, tongues, and people, unto whom this work shall come: That Joseph Smith, Jun., the translator of this work, has shown unto us the plates of which hath been spoken, which have the appearance of gold; and as many of the leaves as the said Smith has translated we did handle with our hands; and we also saw the engravings thereon, all of which has the appearance of ancient work, and of curious workmanship. And this we bear record with words of soberness, that the said Smith has shown unto us, for we have seen and hefted, and know of a surety that the said Smith has got the plates of which we have spoken. And we give our names unto the world, to witness unto the world that which we have seen. And we lie not, God bearing witness of it.",
+      "refs": [
+        "titlepage-1:4",
+        "testimonies-1:2"
+      ],
+      "translations": {
+        "en": {
+          "dyn": "We want all nations, families, languages, and peoples who receive this work to know: Joseph Smith Jr., the translator of this work, has shown us the plates mentioned above, which have the appearance of gold. We handled with our own hands as many of the leaves as Joseph Smith translated, and we also saw the engravings on them—all of which looks like an ancient work of remarkably fine craftsmanship. We bear witness with calm seriousness that Joseph Smith showed these plates to us, because we saw them and felt their weight, and we know with certainty that he possesses the plates we have described. We put our names before the world to testify of what we have seen. We are not lying, and God is our witness.",
+          "note": "'Hefted' means lifted to test the weight, and 'curious workmanship' carries the older sense of intricate, finely made craftsmanship."
+        },
+        "es": {
+          "lit": "Séales notorio a todas las naciones, tribus, lenguas y pueblos a quienes llegue esta obra: Que Joseph Smith, hijo, el traductor de esta obra, nos ha mostrado las planchas de que se ha hablado, las cuales tienen la apariencia de oro; y cuantas hojas ha traducido el mencionado Smith, las hemos palpado con nuestras manos; y también vimos los grabados sobre ellas, todo lo cual tiene la apariencia de obra antigua y de mano de obra curiosa. Y de esto damos testimonio con palabras de sobriedad, que el mencionado Smith nos las ha mostrado, pues hemos visto y sopesado, y sabemos con certeza que el mencionado Smith tiene las planchas de que hemos hablado. Y damos nuestros nombres al mundo para testificar al mundo lo que hemos visto. Y no mentimos, siendo Dios testigo de ello.",
+          "dyn": "Hacemos saber a todas las naciones, familias, idiomas y pueblos adonde llegue esta obra que Joseph Smith hijo, el traductor de este libro, nos mostró las planchas de las que se ha hablado, las cuales tienen apariencia de oro. Sostuvimos y palpamos con nuestras propias manos todas las láminas que dicho Smith tradujo, y vimos también los caracteres grabados en ellas; todo presenta el aspecto de una obra antigua y de una artesanía sumamente minuciosa. Declaramos con total seriedad y mesura que el mencionado Smith nos mostró estas planchas, pues las vimos con nuestros ojos y sentimos su peso al sostenerlas, por lo que sabemos con absoluta certeza que él posee las planchas de las que hemos hablado. Damos nuestros nombres al mundo para ser testigos ante toda la humanidad de lo que hemos presenciado. Y no mentimos; Dios mismo es testigo de ello.",
+          "note": "El verbo 'hefted' ('sopesado / levantado para sentir el peso') y la locución 'curious workmanship' ('mano de obra curiosa', en el sentido clásico de primorosa o elaborada con gran arte) destacan la experiencia física directa."
+        },
+        "pt": {
+          "lit": "Seja sabido a todas as nações, tribos, línguas e povos a quem esta obra chegar: Que Joseph Smith Júnior, o tradutor desta obra, nos mostrou as placas de que se falou, as quais têm a aparência de ouro; e tantas folhas quantas o dito Smith traduziu, nós manuseamos com nossas mãos; e também vimos as gravações nelas contidas, tudo o que tem a aparência de obra antiga e de mão de obra curiosa. E disto prestamos testemunho com palavras de sobriedade, que o dito Smith nos mostrou, pois vimos e sopesamos, e sabemos com certeza que o dito Smith tem as placas de que falamos. E damos nossos nomes ao mundo, para testificar ao mundo aquilo que vimos. E não mentimos, sendo Deus testemunha disso.",
+          "dyn": "Tornamos público a todas as nações, famílias, línguas e povos a quem esta obra chegar que Joseph Smith Júnior, o tradutor deste livro, nos mostrou as placas já mencionadas, as quais têm aparência de ouro. Seguramos e manuseamos com nossas próprias mãos todas as folhas que o referido Smith traduziu, e também vimos os caracteres gravados nelas; tudo apresenta o aspecto de uma obra antiga e de um trabalho artesanal refinado. Declaramos com toda a seriedade que o referido Smith nos mostrou as placas, pois as vimos e sentimos o seu peso nas mãos, sabendo com plena certeza que ele possui as placas de que falamos. Apresentamos nossos nomes ao mundo para testemunhar diante de todos aquilo que presenciamos. E não mentimos; Deus mesmo é testemunha disso.",
+          "note": "O verbo «hefted» (sopesar) e «curious workmanship» ressaltam a experiência física direta com as placas."
+        },
+        "fr": {
+          "lit": "Qu'il soit connu de toutes les nations, tribus, langues et peuples auxquels cette œuvre parviendra : Que Joseph Smith, fils, le traducteur de cette œuvre, nous a montré les plaques dont il a été parlé, lesquelles ont l'apparence de l'or ; et autant de feuillets que ledit Smith a traduits, nous les avons maniés de nos mains ; et nous avons aussi vu les gravures qui s'y trouvent, tout cela ayant l'apparence d'une œuvre ancienne et d'un travail curieux. Et nous en rendons témoignage avec des paroles de sobriété, que ledit Smith nous les a montrées, car nous avons vu et soupesé, et nous savons avec certitude que ledit Smith possède les plaques dont nous avons parlé. Et nous donnons nos noms au monde, pour témoigner au monde de ce que nous avons vu. Et nous ne mentons pas, Dieu en étant témoin.",
+          "dyn": "Que toutes les nations, familles, langues et peuples auxquels parviendra cet ouvrage sachent que Joseph Smith fils, le traducteur de ce livre, nous a montré les plaques dont il a été question, lesquelles ont l'aspect de l'or. Nous avons touché et manipulé de nos propres mains tous les feuillets que ledit Smith a traduits, et nous avons également vu les inscriptions gravées dessus ; l'ensemble présente l'apparence d'un ouvrage antique et d'une facture remarquable et minutieuse. Nous attestons en toute gravité que ledit Smith nous les a montrées, car nous les avons vues et soupesées, et nous savons avec une entière certitude qu'il détient les plaques dont nous avons parlé. Nous livrons nos noms au monde afin de témoigner devant tous de ce que nous avons vu. Et nous ne mentons pas, Dieu lui-même en est témoin.",
+          "note": "Le verbe « hefted » (soupeser) et « curious workmanship » soulignent l'expérience physique directe."
+        },
+        "it": {
+          "lit": "Sia noto a tutte le nazioni, tribù, lingue e popoli ai quali perverrà quest'opera: Che Joseph Smith, junior, il traduttore di quest'opera, ci ha mostrato le tavole di cui si è parlato, le quali hanno l'apparenza dell'oro; e quanti fogli il detto Smith ha tradotto, noi li abbiamo maneggiati con le nostre mani; e abbiamo anche veduto le incisioni su di essi, il tutto avente l'apparenza di opera antica e di fattura curiosa. E di questo rendiamo testimonianza con parole di sobrietà, che il detto Smith ce le ha mostrate, poiché abbiamo veduto e soppesato, e sappiamo con certezza che il detto Smith possiede le tavole di cui abbiamo parlato. E diamo i nostri nomi al mondo, per testimoniare al mondo ciò che abbiamo veduto. E non mentiamo, essendone Dio testimone.",
+          "dyn": "Sia reso noto a tutte le nazioni, famiglie, lingue e popoli a cui giungerà quest'opera che Joseph Smith junior, il traduttore di questo libro, ci ha mostrato le tavole di cui si è parlato, che hanno l'aspetto dell'oro. Abbiamo tenuto e sfogliato con le nostre stesse mani tutte le lamine che il suddetto Smith ha tradotto, e abbiamo anche visto i caratteri incisi su di esse; tutto mostra l'aspetto di un manufatto antico e di una lavorazione squisita e ingegnosa. Dichiariamo con piena serietà e lucidità che il suddetto Smith ce le ha mostrate, poiché le abbiamo viste e ne abbiamo sentito il peso tra le mani, e sappiamo con assoluta certezza che egli possiede le tavole di cui abbiamo parlato. Offriamo i nostri nomi al mondo per testimoniare davanti a tutti ciò che abbiamo veduto. E non mentiamo; Dio stesso ne è testimone.",
+          "note": "Il verbo «hefted» (soppesare) e «curious workmanship» evidenziano l'esperienza fisica diretta."
+        },
+        "de": {
+          "lit": "Es sei kundgetan allen Nationen, Geschlechtern, Zungen und Völkern, zu denen dieses Werk gelangen wird: Dass Joseph Smith, der Jüngere, der Übersetzer dieses Werkes, uns die Platten gezeigt hat, von denen gesprochen worden ist, welche das Aussehen von Gold haben; und so viele der Blätter, wie der besagte Smith übersetzt hat, haben wir mit unseren Händen betastet; und wir sahen auch die Gravierungen darauf, was alles das Aussehen eines alten Werkes und kunstvoller Arbeit hat. Und dies bezeugen wir mit Worten der Nüchternheit, dass der besagte Smith sie uns gezeigt hat, denn wir haben gesehen und gewogen und wissen mit Gewissheit, dass der besagte Smith die Platten hat, von denen wir gesprochen haben. Und wir geben unsere Namen der Welt, um der Welt das zu bezeugen, was wir gesehen haben. Und wir lügen nicht, wobei Gott dessen Zeuge ist.",
+          "dyn": "Allen Nationen, Stämmen, Sprachen und Völkern, zu denen dieses Werk gelangt, sei bekannt gegeben: Joseph Smith der Jüngere, der Übersetzer dieses Buches, hat uns die zuvor erwähnten Platten gezeigt, die wie Gold aussehen. Alle Blätter, die der genannte Smith übersetzt hat, haben wir mit unseren eigenen Händen berührt und gehalten; außerdem sahen wir die darauf eingravierten Schriftzeichen — alles macht den Eindruck eines alten Werkes von außergewöhnlich kunstfertiger Handwerkskunst. Wir bezeugen mit besonnenen und ernsten Worten, dass der genannte Smith sie uns gezeigt hat, denn wir haben sie gesehen und ihr Gewicht in den Händen gespürt und wissen mit voller Gewissheit, dass er die Platten besitzt, von denen wir gesprochen haben. Wir geben der Welt unsere Namen bekannt, um vor der ganzen Welt zu bezeugen, was wir gesehen haben. Und wir lügen nicht — Gott selbst ist Zeuge dafür.",
+          "note": "Das Verb «hefted» (das Gewicht prüfen) und «curious workmanship» betonen den unmittelbaren Befund."
+        }
+      }
+    },
+    {
+      "v": 3,
+      "en": "CHRISTIAN WHITMER\nJACOB WHITMER\nPETER WHITMER, JUN.\nJOHN WHITMER\nHIRAM PAGE\nJOSEPH SMITH, SEN.\nHYRUM SMITH\nSAMUEL H. SMITH",
+      "translations": {
+        "en": {
+          "dyn": "CHRISTIAN WHITMER\nJACOB WHITMER\nPETER WHITMER JR.\nJOHN WHITMER\nHIRAM PAGE\nJOSEPH SMITH SR.\nHYRUM SMITH\nSAMUEL H. SMITH"
+        },
+        "es": {
+          "lit": "CHRISTIAN WHITMER\nJACOB WHITMER\nPETER WHITMER, HIJO\nJOHN WHITMER\nHIRAM PAGE\nJOSEPH SMITH, PADRE\nHYRUM SMITH\nSAMUEL H. SMITH",
+          "dyn": "CHRISTIAN WHITMER\nJACOB WHITMER\nPETER WHITMER, HIJO\nJOHN WHITMER\nHIRAM PAGE\nJOSEPH SMITH, PADRE\nHYRUM SMITH\nSAMUEL H. SMITH"
+        },
+        "pt": {
+          "lit": "CHRISTIAN WHITMER\nJACOB WHITMER\nPETER WHITMER JÚNIOR\nJOHN WHITMER\nHIRAM PAGE\nJOSEPH SMITH SÊNIOR\nHYRUM SMITH\nSAMUEL H. SMITH",
+          "dyn": "CHRISTIAN WHITMER\nJACOB WHITMER\nPETER WHITMER JÚNIOR\nJOHN WHITMER\nHIRAM PAGE\nJOSEPH SMITH SÊNIOR\nHYRUM SMITH\nSAMUEL H. SMITH"
+        },
+        "fr": {
+          "lit": "CHRISTIAN WHITMER\nJACOB WHITMER\nPETER WHITMER, FILS\nJOHN WHITMER\nHIRAM PAGE\nJOSEPH SMITH, PÈRE\nHYRUM SMITH\nSAMUEL H. SMITH",
+          "dyn": "CHRISTIAN WHITMER\nJACOB WHITMER\nPETER WHITMER, FILS\nJOHN WHITMER\nHIRAM PAGE\nJOSEPH SMITH, PÈRE\nHYRUM SMITH\nSAMUEL H. SMITH"
+        },
+        "it": {
+          "lit": "CHRISTIAN WHITMER\nJACOB WHITMER\nPETER WHITMER, JUNIOR\nJOHN WHITMER\nHIRAM PAGE\nJOSEPH SMITH, SENIOR\nHYRUM SMITH\nSAMUEL H. SMITH",
+          "dyn": "CHRISTIAN WHITMER\nJACOB WHITMER\nPETER WHITMER, JUNIOR\nJOHN WHITMER\nHIRAM PAGE\nJOSEPH SMITH, SENIOR\nHYRUM SMITH\nSAMUEL H. SMITH"
+        },
+        "de": {
+          "lit": "CHRISTIAN WHITMER\nJACOB WHITMER\nPETER WHITMER, DER JÜNGERE\nJOHN WHITMER\nHIRAM PAGE\nJOSEPH SMITH, DER ÄLTERE\nHYRUM SMITH\nSAMUEL H. SMITH",
+          "dyn": "CHRISTIAN WHITMER\nJACOB WHITMER\nPETER WHITMER, DER JÜNGERE\nJOHN WHITMER\nHIRAM PAGE\nJOSEPH SMITH, DER ÄLTERE\nHYRUM SMITH\nSAMUEL H. SMITH"
+        }
+      }
+    }
+  ]
+}

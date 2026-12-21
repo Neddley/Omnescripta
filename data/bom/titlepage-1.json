@@ -1,0 +1,166 @@
+{
+  "book_id": "titlepage",
+  "chapter": 1,
+  "titles": {
+    "en": "The Title Page of the Book of Mormon",
+    "es": "Portada del Libro de Mormón",
+    "pt": "Página de Rosto do Livro de Mórmon",
+    "fr": "Page de titre du Livre de Mormon",
+    "it": "Frontespizio del Libro di Mormon",
+    "de": "Titelseite des Buches Mormon"
+  },
+  "verses": [
+    {
+      "v": 1,
+      "en": "THE BOOK OF MORMON\nAn Account Written\nBY THE HAND OF MORMON\nUPON PLATES\nTAKEN FROM THE PLATES OF NEPHI",
+      "breakAfter": true,
+      "refs": [
+        "testimonies-1:2",
+        "1nephi-1:17"
+      ],
+      "translations": {
+        "en": {
+          "dyn": "THE BOOK OF MORMON\nAn Account Written\nBY THE HAND OF MORMON\nON PLATES\nTAKEN FROM THE PLATES OF NEPHI",
+          "note": "Original monumental title identifying the compiler (Mormon) and the physical source of the abridgment (the large plates of Nephi)."
+        },
+        "es": {
+          "lit": "EL LIBRO DE MORMÓN\nUn relato escrito\nPOR LA MANO DE MORMÓN\nSOBRE PLANCHAS\nTOMADAS DE LAS PLANCHAS DE NEFI",
+          "dyn": "EL LIBRO DE MORMÓN\nUn relato escrito\nPOR LA MANO DE MORMÓN\nEN PLANCHAS\nTOMADAS DE LAS PLANCHAS DE NEFI",
+          "note": "Encabezado monumental original que identifica al compilador (Mormón) y la fuente física del compendio (las planchas mayores de Nefi)."
+        },
+        "pt": {
+          "lit": "O LIVRO DE MÓRMON\nUm relato escrito\nPELA MÃO DE MÓRMON\nSOBRE PLACAS\nTIRADAS DAS PLACAS DE NÉFI",
+          "dyn": "O LIVRO DE MÓRMON\nUm relato escrito\nPELA MÃO DE MÓRMON\nEM PLACAS\nEXTRAÍDAS DAS PLACAS DE NÉFI",
+          "note": "Cabeçalho monumental original que identifica o compilador (Mórmon) e a fonte física do resumo (as placas maiores de Néfi)."
+        },
+        "fr": {
+          "lit": "LE LIVRE DE MORMON\nUn récit écrit\nDE LA MAIN DE MORMON\nSUR DES PLAQUES\nTIRÉES DES PLAQUES DE NÉPHI",
+          "dyn": "LE LIVRE DE MORMON\nUn récit écrit\nDE LA MAIN DE MORMON\nSUR DES PLAQUES\nEXTRAITES DES PLAQUES DE NÉPHI",
+          "note": "Titre monumental original identifiant le compilateur (Mormon) et la source physique de l'abrégé (les grandes plaques de Néphi)."
+        },
+        "it": {
+          "lit": "IL LIBRO DI MORMON\nUn resoconto scritto\nPER MANO DI MORMON\nSU TAVOLE\nTRATTE DALLE TAVOLE DI NEFI",
+          "dyn": "IL LIBRO DI MORMON\nUn resoconto scritto\nDALLA MANO DI MORMON\nSU LAMINE\nRICAVATE DALLE LAMINE DI NEFI",
+          "note": "Intestazione monumentale originale che identifica il compilatore (Mormon) e la fonte fisica del compendio (le tavole maggiori di Nefi)."
+        },
+        "de": {
+          "lit": "DAS BUCH MORMON\nEin Bericht, geschrieben\nVON DER HAND MORMONS\nAUF PLATTEN,\nGENOMMEN VON DEN PLATTEN NEPHIS",
+          "dyn": "DAS BUCH MORMON\nEin Bericht, verfasst\nVON MORMONS EIGENER HAND\nAUF METALLPLATTEN,\nAUS DEN PLATTEN NEPHIS ZUSAMMENGESTELLT",
+          "note": "Ursprünglicher Monumentaltitel, der den Verfasser des Auszugs (Mormon) und die physische Quelle (die großen Platten Nephis) benennt."
+        }
+      }
+    },
+    {
+      "v": 2,
+      "en": "Wherefore, it is an abridgment of the record of the people of Nephi, and also of the Lamanites—Written to the Lamanites, who are a remnant of the house of Israel; and also to Jew and Gentile—Written by way of commandment, and also by the spirit of prophecy and of revelation—Written and sealed up, and hid up unto the Lord, that they might not be destroyed—To come forth by the gift and power of God unto the interpretation thereof—Sealed by the hand of Moroni, and hid up unto the Lord, to come forth in due time by way of the Gentile—The interpretation thereof by the gift of God.",
+      "breakAfter": true,
+      "refs": [
+        "testimonies-1:2",
+        "1nephi-1:17"
+      ],
+      "translations": {
+        "en": {
+          "dyn": "This book is a summary of the record of the people of Nephi and of the Lamanites. It is written to the Lamanites, who are a surviving remnant of the house of Israel, and also to Jews and Gentiles alike. It was written by God's command and through the spirit of prophecy and revelation. It was then sealed up and hidden under the Lord's care so that the plates would not be destroyed, with the purpose of coming forth and being translated by the gift and power of God. Moroni sealed it with his own hand and hid it for the Lord, so that it would emerge at the right time through the Gentiles and be interpreted by the gift of God.",
+          "note": "The shift in English grammar from singular ('it is an abridgment') to plural ('that they might not be destroyed') reflects the transition from the single book to the physical plates."
+        },
+        "es": {
+          "lit": "Por tanto, es un compendio de los anales del pueblo de Nefi, y también de los lamanitas —Escrito a los lamanitas, que son un resto de la casa de Israel; y también al judío y al gentil— Escrito por vía de mandamiento, y también por el espíritu de profecía y de revelación —Escrito y sellado, y escondido para el Señor, a fin de que no fuesen destruidos— Para salir a luz por el don y el poder de Dios para su interpretación —Sellado por la mano de Moroni, y escondido para el Señor, para salir a luz a su debido tiempo por medio del gentil— Su interpretación por el don de Dios.",
+          "dyn": "Es un resumen de la historia del pueblo de Nefi y también de los lamanitas. Está dirigido a los lamanitas, quienes son descendientes sobrevivientes de la casa de Israel, así como a judíos y no judíos por igual. Fue escrito por mandato divino y guiado por el espíritu de profecía y revelación; luego fue sellado y guardado bajo el cuidado del Señor para evitar que fuera destruido, con el propósito de salir a la luz y ser traducido mediante el don y el poder de Dios. Moroni lo selló con su propia mano y lo resguardó para el Señor, a fin de que apareciera en el momento oportuno por medio de los gentiles y fuera interpretado gracias al don de Dios.",
+          "note": "El cambio de número gramatical ('it is an abridgment... that they might not be destroyed') refleja en inglés el paso conceptual del libro singular a las planchas físicas en plural."
+        },
+        "pt": {
+          "lit": "Portanto, é um resumo do registro do povo de Néfi e também dos lamanitas — Escrito aos lamanitas, que são um remanescente da casa de Israel; e também ao judeu e ao gentio — Escrito por via de mandamento, e também pelo espírito de profecia e de revelação — Escrito e selado, e escondido para o Senhor, a fim de que não fossem destruídos — Para vir à luz pelo dom e poder de Deus para sua interpretação — Selado pela mão de Morôni e escondido para o Senhor, para vir à luz no devido tempo por meio do gentio — Sua interpretação pelo dom de Deus.",
+          "dyn": "Trata-se de um resumo da história do povo de Néfi e também dos lamanitas. Foi escrito para os lamanitas, que são um remanescente da casa de Israel, bem como para judeus e gentios. Foi redigido por ordem divina e pelo espírito de profecia e revelação; depois foi selado e guardado sob a proteção do Senhor para que não fosse destruído, a fim de vir à luz e ser traduzido pelo dom e poder de Deus. Foi selado pelas mãos de Morôni e ocultado para o Senhor, para surgir no tempo certo por meio dos gentios, sendo sua interpretação realizada pelo dom de Deus.",
+          "note": "A mudança de número gramatical em inglês ('it is an abridgment... that they might not be destroyed') reflete a passagem do livro no singular para as placas físicas no plural."
+        },
+        "fr": {
+          "lit": "C'est pourquoi, c'est un abrégé des annales du peuple de Néphi, et aussi des Lamanites — Écrit aux Lamanites, qui sont un reste de la maison d'Israël ; et aussi au Juif et au Gentil — Écrit par voie de commandement, et aussi par l'esprit de prophétie et de révélation — Écrit et scellé, et caché pour le Seigneur, afin qu'elles ne soient pas détruites — Pour paraître par le don et le pouvoir de Dieu en vue de leur interprétation — Scellé de la main de Moroni, et caché pour le Seigneur, pour paraître en temps voulu par l'intermédiaire du Gentil — Son interprétation par le don de Dieu.",
+          "dyn": "Il s'agit d'un résumé de l'histoire du peuple de Néphi ainsi que des Lamanites. Il s'adresse aux Lamanites, qui sont des descendants subsistants de la maison d'Israël, mais aussi aux Juifs et aux non-Juifs. Rédigé sur commandement divin et sous l'inspiration de l'esprit de prophétie et de révélation, ce récit a été scellé et mis en sûreté auprès du Seigneur afin d'éviter sa destruction, pour paraître un jour et être traduit par le don et la puissance de Dieu. Scellé par la main de Moroni et préservé pour le Seigneur, il devait être révélé au moment fixé par l'intermédiaire des Gentils, et interprété grâce au don de Dieu.",
+          "note": "Le passage du singulier au pluriel en anglais ('it is an abridgment... that they might not be destroyed') reflète la transition du livre unique vers les plaques physiques."
+        },
+        "it": {
+          "lit": "Pertanto, è un compendio della storia del popolo di Nefi, e anche dei Lamaniti — Scritto ai Lamaniti, che sono un rimanente della casa d'Israele; e anche al Giudeo e al Gentile — Scritto per via di comandamento, e anche per lo spirito di profezia e di rivelazione — Scritto e sigillato, e nascosto per il Signore, affinché non andassero distrutte — Per venire alla luce per dono e potere di Dio per la sua interpretazione — Sigillato per mano di Moroni, e nascosto per il Signore, per venire alla luce a tempo debito per mezzo del Gentile — La sua interpretazione per dono di Dio.",
+          "dyn": "È un riassunto della storia del popolo di Nefi e anche dei Lamaniti. È rivolto ai Lamaniti, che sono un resto superstite della casa d'Israele, oltre che ai Giudei e ai non Giudei. Scritto per comando divino e sotto la guida dello spirito di profezia e di rivelazione, fu sigillato e custodito presso il Signore affinché non andasse distrutto, per poi venire alla luce ed essere tradotto grazie al dono e alla potenza di Dio. Moroni lo sigillò di propria mano e lo tenne nascosto per il Signore, affinché emergesse al momento stabilito tramite i Gentili e fosse interpretato per dono di Dio.",
+          "note": "Il passaggio dal singolare al plurale in inglese ('it is an abridgment... that they might not be destroyed') riflette il passaggio concettuale dal libro alle tavole fisiche."
+        },
+        "de": {
+          "lit": "Darum ist es ein Auszug aus dem Bericht des Volkes Nephi und auch der Lamaniten — Geschrieben an die Lamaniten, die ein Überrest des Hauses Israel sind; und auch an Jude und Andernationalen — Geschrieben auf dem Wege des Gebots und auch durch den Geist der Prophezeiung und der Offenbarung — Geschrieben und versiegelt und für den Herrn verborgen, damit sie nicht vernichtet würden — Um hervorzukommen durch die Gabe und Macht Gottes zu deren Übersetzung — Versiegelt von der Hand Moronis und für den Herrn verborgen, um zu gegebener Zeit durch den Andernationalen hervorzukommen — Deren Übersetzung durch die Gabe Gottes.",
+          "dyn": "Es handelt sich um eine Zusammenfassung der Geschichte des Volkes Nephi sowie der Lamaniten. Gerichtet ist sie an die Lamaniten, die ein verbliebener Zweig des Hauses Israel sind, ebenso wie an Juden und Nichtjuden. Verfasst auf göttliches Gebot hin und geleitet vom Geist der Prophezeiung und Offenbarung, wurde dieser Bericht versiegelt und unter dem Schutz des Herrn verborgen, damit er nicht zerstört werde, um eines Tages durch die Gabe und Kraft Gottes ans Licht zu kommen und übersetzt zu werden. Von Moroni eigenhändig versiegelt und für den Herrn bewahrt, sollte er zur rechten Zeit durch die Andernationalen hervortreten und durch die Gabe Gottes gedeutet werden.",
+          "note": "Der Wechsel vom Singular zum Plural im Englischen ('it is an abridgment... that they might not be destroyed') spiegelt den Übergang vom Buch zu den physischen Platten wider."
+        }
+      }
+    },
+    {
+      "v": 3,
+      "en": "An abridgment taken from the Book of Ether also, which is a record of the people of Jared, who were scattered at the time the Lord confounded the language of the people, when they were building a tower to get to heaven—Which is to show unto the remnant of the House of Israel what great things the Lord hath done for their fathers; and that they may know the covenants of the Lord, that they are not cast off forever—And also to the convincing of the Jew and Gentile that JESUS is the CHRIST, the ETERNAL GOD, manifesting himself unto all nations—And now, if there are faults they are the mistakes of men; wherefore, condemn not the things of God, that ye may be found spotless at the judgment-seat of Christ.",
+      "breakAfter": true,
+      "refs": [
+        "testimonies-1:2",
+        "1nephi-1:19"
+      ],
+      "translations": {
+        "en": {
+          "dyn": "It also includes a summary taken from the Book of Ether—a record of the people of Jared, who were scattered when the Lord confused human language while they were building a tower to reach heaven. This work is meant to show the remnant of the house of Israel what great things the Lord has done for their ancestors, and to remind them of the Lord's covenants—that they have not been cast off forever. It is also written to convince both Jews and Gentiles that JESUS is the CHRIST, the ETERNAL GOD, who reveals himself to all nations. Finally, if there are any faults in this book, they are human mistakes; so do not condemn the things of God, that you may stand spotless before the judgment seat of Christ.",
+          "note": "Central doctrinal statement ('JESUS is the CHRIST, the ETERNAL GOD') followed by Moroni's well-known note on human imperfection ('mistakes of men')."
+        },
+        "es": {
+          "lit": "Un compendio tomado también del Libro de Éter, que es una historia del pueblo de Jared, quienes fueron esparcidos en el tiempo en que el Señor confundió la lengua del pueblo, cuando estaban edificando una torre para llegar al cielo —El cual es para mostrar al resto de la Casa de Israel cuán grandes cosas el Señor ha hecho por sus padres; y para que conozcan los convenios del Señor, de que no son desechados para siempre— Y también para convencer al judío y al gentil de que JESÚS es el CRISTO, el DIOS ETERNO, manifestándose a todas las naciones —Y ahora bien, si hay faltas, son los errores de los hombres; por tanto, no condenéis las cosas de Dios, para que seáis hallados sin mancha ante el tribunal de Cristo.",
+          "dyn": "Incluye también un resumen del Libro de Éter, que relata la historia del pueblo de Jared, dispersado cuando el Señor confundió el idioma de la humanidad mientras construían una torre para alcanzar el cielo. Esta obra tiene como fin mostrar a los descendientes de Israel las grandes maravillas que el Señor hizo por sus antepasados, y hacerles saber que los pactos de Dios siguen vigentes y que no han sido rechazados para siempre. Busca además convencer tanto a judíos como a gentiles de que JESÚS es el CRISTO, el DIOS ETERNO, quien se manifiesta a todas las naciones. Finalmente, si existen imperfecciones en este texto, se deben a errores humanos; por lo tanto, no rechacen las cosas de Dios, para que puedan presentarse sin mancha ante el tribunal de Cristo.",
+          "note": "Cláusula doctrinal central ('JESUS is the CHRIST, the ETERNAL GOD') seguida de la célebre advertencia de Moroni sobre la falibilidad humana ('mistakes of men')."
+        },
+        "pt": {
+          "lit": "Um resumo tirado também do Livro de Éter, que é um registro do povo de Jarede, que foi disperso no tempo em que o Senhor confundiu a língua do povo, quando edificavam uma torre para chegar ao céu — O qual é para mostrar ao remanescente da Casa de Israel quão grandes coisas o Senhor fez por seus pais; e para que conheçam os convênios do Senhor, de que não foram rejeitados para sempre — E também para convencer o judeu e o gentio de que JESUS é o CRISTO, o DEUS ETERNO, manifestando-se a todas as nações — E agora, se há falhas, são erros dos homens; portanto, não condeneis as coisas de Deus, para que sejais achados sem mancha no tribunal de Cristo.",
+          "dyn": "Contém também um resumo do Livro de Éter, que narra a história do povo de Jarede, dispersado na época em que o Senhor confundiu o idioma das pessoas enquanto construíam uma torre para alcançar o céu. Seu objetivo é mostrar aos descendentes da casa de Israel as grandes obras que o Senhor realizou por seus antepassados e fazê-los saber que as alianças do Senhor permanecem e que eles não foram abandonados para sempre. Visa também convencer judeus e gentios de que JESUS é o CRISTO, o DEUS ETERNO, que se revela a todas as nações. E agora, se houver falhas, são erros humanos; portanto, não condenem as coisas de Deus, para que sejam considerados irrepreensíveis diante do tribunal de Cristo.",
+          "note": "Declaração doutrinária central seguida do aviso de Morôni sobre a falibilidade humana."
+        },
+        "fr": {
+          "lit": "Un abrégé tiré aussi du Livre d'Éther, qui est un récit du peuple de Jared, qui fut dispersé au temps où le Seigneur confondit la langue du peuple, lorsqu'il bâtissait une tour pour atteindre le ciel — Lequel doit montrer au reste de la Maison d'Israël quelles grandes choses le Seigneur a faites pour leurs pères ; et afin qu'ils connaissent les alliances du Seigneur, qu'ils ne sont pas rejetés à jamais — Et aussi pour convaincre le Juif et le Gentil que JÉSUS est le CHRIST, le DIEU ÉTERNEL, se manifestant à toutes les nations — Et maintenant, s'il y a des fautes, ce sont les erreurs des hommes ; c'est pourquoi, ne condamnez pas les choses de Dieu, afin d'être trouvés sans tache au tribunal du Christ.",
+          "dyn": "Il comprend également un résumé du Livre d'Éther, qui rapporte l'histoire du peuple de Jared, dispersé lorsque le Seigneur brouilla le langage des hommes alors qu'ils construisaient une tour pour monter jusqu'au ciel. Cet ouvrage a pour but de montrer aux descendants de la maison d'Israël les grandes merveilles que le Seigneur a accomplies pour leurs ancêtres, et de leur faire savoir que les alliances divines demeurent et qu'ils ne sont pas rejetés pour toujours. Il vise aussi à convaincre Juifs et Gentils que JÉSUS est le CHRIST, le DIEU ÉTERNEL, qui se manifeste à toutes les nations. Enfin, s'il s'y trouve des imperfections, elles proviennent d'erreurs humaines ; ne rejetez donc pas les œuvres de Dieu, afin de paraître irréprochables devant le tribunal du Christ.",
+          "note": "Affirmation doctrinale centrale suivie de la remarque de Moroni sur les faiblesses humaines."
+        },
+        "it": {
+          "lit": "Un compendio tratto anche dal Libro di Ether, che è una storia del popolo di Giared, che fu disperso al tempo in cui il Signore confuse la lingua del popolo, mentre costruiva una torre per arrivare al cielo — Il quale serve a mostrare al rimanente della Casa d'Israele quali grandi cose il Signore ha fatto per i loro padri; e affinché conoscano le alleanze del Signore, che non sono rigettati per sempre — E anche a convincere il Giudeo e il Gentile che GESÙ è il CRISTO, l'ETERNO DIO, che si manifesta a tutte le nazioni — E ora, se vi sono errori, sono sbagli degli uomini; pertanto, non condannate le cose di Dio, affinché possiate essere trovati senza macchia al tribunale di Cristo.",
+          "dyn": "Contiene anche un riassunto del Libro di Ether, che narra la vicenda del popolo di Giared, disperso quando il Signore confuse la lingua dell'umanità mentre edificava una torre per raggiungere il cielo. Quest'opera ha lo scopo di mostrare ai discendenti della casa d'Israele le grandi meraviglie compiute dal Signore per i loro antenati e di far loro sapere che i patti del Signore sono ancora validi e che non sono stati abbandonati per sempre. Mira inoltre a convincere Giudei e Gentili che GESÙ è il CRISTO, il DIO ETERNO, che si rivela a tutte le nazioni. Infine, se nel testo vi sono imperfezioni, si tratta di errori umani; non condannate dunque le cose di Dio, affinché possiate presentarvi senza macchia davanti al tribunale di Cristo.",
+          "note": "Enunciato dottrinale centrale seguito dall'avvertenza di Moroni sull'imperfezione umana."
+        },
+        "de": {
+          "lit": "Ein Auszug, genommen auch aus dem Buch Ether, welches ein Bericht des Volkes Jared ist, das zerstreut wurde zu der Zeit, als der Herr die Sprache des Volkes verwirrte, als sie einen Turm bauten, um in den Himmel zu gelangen — Welcher dem Überrest des Hauses Israel zeigen soll, welch große Dinge der Herr für ihre Väter getan hat; und damit sie die Bündnisse des Herrn kennen, dass sie nicht für immer verstoßen sind — Und auch zur Überzeugung des Juden und des Andernationalen, dass JESUS der CHRISTUS ist, der EWIGE GOTT, der sich allen Nationen kundtut — Und nun, wenn es Fehler gibt, so sind es die Irrtümer von Menschen; darum verurteilt nicht die Dinge Gottes, damit ihr am Richterstuhl Christi fleckenlos befunden werdet.",
+          "dyn": "Enthalten ist außerdem eine Zusammenfassung des Buches Ether, das die Geschichte des Volkes Jared überliefert, welches zerstreut wurde, als der Herr die Sprache der Menschen verwirrte, während sie einen Turm bis in den Himmel bauten. Dieses Werk soll den Nachkommen des Hauses Israel vor Augen führen, welch große Taten der Herr für ihre Vorfahren vollbracht hat, und ihnen zeigen, dass die Bündnisse Gottes fortbestehen und sie nicht für immer verstoßen sind. Zudem soll es Juden wie Nichtjuden davon überzeugen, dass JESUS der CHRISTUS ist, der EWIGE GOTT, der sich allen Völkern offenbart. Und wenn sich darin Mängel finden, so sind es menschliche Irrtümer; verurteilt darum nicht das Werk Gottes, damit ihr vor dem Richterstuhl Christi makellos bestehen könnt.",
+          "note": "Zentrale Glaubensaussage, gefolgt von Moronis Hinweis auf menschliche Fehlbarkeit."
+        }
+      }
+    },
+    {
+      "v": 4,
+      "en": "TRANSLATED BY JOSEPH SMITH, JUN.",
+      "refs": [
+        "testimonies-2:2"
+      ],
+      "translations": {
+        "en": {
+          "dyn": "TRANSLATED BY JOSEPH SMITH JR."
+        },
+        "es": {
+          "lit": "TRADUCIDO POR JOSEPH SMITH, HIJO",
+          "dyn": "TRADUCIDO POR JOSEPH SMITH, HIJO"
+        },
+        "pt": {
+          "lit": "TRADUZIDO POR JOSEPH SMITH JÚNIOR",
+          "dyn": "TRADUZIDO POR JOSEPH SMITH JÚNIOR"
+        },
+        "fr": {
+          "lit": "TRADUIT PAR JOSEPH SMITH, FILS",
+          "dyn": "TRADUIT PAR JOSEPH SMITH, FILS"
+        },
+        "it": {
+          "lit": "TRADOTTO DA JOSEPH SMITH, JUNIOR",
+          "dyn": "TRADOTTO DA JOSEPH SMITH, JUNIOR"
+        },
+        "de": {
+          "lit": "ÜBERSETZT VON JOSEPH SMITH, DEM JÜNGEREN",
+          "dyn": "ÜBERSETZT VON JOSEPH SMITH, DEM JÜNGEREN"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,395 @@
+{
+  "version": "1.0.0",
+  "default_volume": "bom",
+  "default_book": "1nephi",
+  "default_chapter": 2,
+  "volume_keys": [
+    "ot",
+    "nt",
+    "bom",
+    "dc",
+    "pogp"
+  ],
+  "book_order": [
+    "gen",
+    "ex",
+    "deut",
+    "isa",
+    "jer",
+    "ezek",
+    "matt",
+    "john",
+    "acts",
+    "rev",
+    "titlepage",
+    "testimonies",
+    "1nephi",
+    "2nephi",
+    "jacob",
+    "enos",
+    "jarom",
+    "omni",
+    "mosiah",
+    "alma",
+    "helaman",
+    "3nephi",
+    "4nephi",
+    "mormon",
+    "ether",
+    "moroni",
+    "dc",
+    "moses",
+    "abr"
+  ],
+  "book_volumes": {
+    "titlepage": "bom",
+    "testimonies": "bom",
+    "1nephi": "bom",
+    "2nephi": "bom",
+    "jacob": "bom",
+    "enos": "bom",
+    "jarom": "bom",
+    "omni": "bom",
+    "mosiah": "bom",
+    "alma": "bom",
+    "helaman": "bom",
+    "3nephi": "bom",
+    "4nephi": "bom",
+    "mormon": "bom",
+    "ether": "bom",
+    "moroni": "bom",
+    "gen": "ot",
+    "ex": "ot",
+    "deut": "ot",
+    "isa": "ot",
+    "jer": "ot",
+    "ezek": "ot",
+    "matt": "nt",
+    "john": "nt",
+    "acts": "nt",
+    "rev": "nt",
+    "dc": "dc",
+    "moses": "pogp",
+    "abr": "pogp"
+  },
+  "book_names": {
+    "titlepage": {
+      "es": "Portada",
+      "pt": "Página de Rosto",
+      "fr": "Page de titre",
+      "it": "Frontespizio",
+      "de": "Titelseite",
+      "en": "Title Page"
+    },
+    "testimonies": {
+      "es": "Testimonios",
+      "pt": "Testemunhos",
+      "fr": "Témoignages",
+      "it": "Testimonianze",
+      "de": "Zeugnisse",
+      "en": "Testimonies"
+    },
+    "1nephi": {
+      "es": "1 Nefi",
+      "pt": "1 Néfi",
+      "fr": "1 Néphi",
+      "it": "1 Nefi",
+      "de": "1 Nephi",
+      "en": "1 Nephi"
+    },
+    "2nephi": {
+      "es": "2 Nefi",
+      "pt": "2 Néfi",
+      "fr": "2 Néphi",
+      "it": "2 Nefi",
+      "de": "2 Nephi",
+      "en": "2 Nephi"
+    },
+    "jacob": {
+      "es": "Jacob",
+      "pt": "Jacó",
+      "fr": "Jacob",
+      "it": "Giacobbe",
+      "de": "Jakob",
+      "en": "Jacob"
+    },
+    "enos": {
+      "es": "Enós",
+      "pt": "Enos",
+      "fr": "Énos",
+      "it": "Enos",
+      "de": "Enos",
+      "en": "Enos"
+    },
+    "jarom": {
+      "es": "Jarom",
+      "pt": "Jarom",
+      "fr": "Jarom",
+      "it": "Girom",
+      "de": "Jarom",
+      "en": "Jarom"
+    },
+    "omni": {
+      "es": "Omni",
+      "pt": "Ômni",
+      "fr": "Omni",
+      "it": "Omni",
+      "de": "Omni",
+      "en": "Omni"
+    },
+    "mosiah": {
+      "es": "Mosíah",
+      "pt": "Mosias",
+      "fr": "Mosiah",
+      "it": "Mosia",
+      "de": "Mosia",
+      "en": "Mosiah"
+    },
+    "alma": {
+      "es": "Alma",
+      "pt": "Alma",
+      "fr": "Alma",
+      "it": "Alma",
+      "de": "Alma",
+      "en": "Alma"
+    },
+    "helaman": {
+      "es": "Helamán",
+      "pt": "Helamã",
+      "fr": "Hélaman",
+      "it": "Helaman",
+      "de": "Helaman",
+      "en": "Helaman"
+    },
+    "3nephi": {
+      "es": "3 Nefi",
+      "pt": "3 Néfi",
+      "fr": "3 Néphi",
+      "it": "3 Nefi",
+      "de": "3 Nephi",
+      "en": "3 Nephi"
+    },
+    "4nephi": {
+      "es": "4 Nefi",
+      "pt": "4 Néfi",
+      "fr": "4 Néphi",
+      "it": "4 Nefi",
+      "de": "4 Nephi",
+      "en": "4 Nephi"
+    },
+    "mormon": {
+      "es": "Mormón",
+      "pt": "Mórmon",
+      "fr": "Mormon",
+      "it": "Mormon",
+      "de": "Mormon",
+      "en": "Mormon"
+    },
+    "ether": {
+      "es": "Éter",
+      "pt": "Éter",
+      "fr": "Éther",
+      "it": "Ether",
+      "de": "Ether",
+      "en": "Ether"
+    },
+    "moroni": {
+      "es": "Moroni",
+      "pt": "Morôni",
+      "fr": "Moroni",
+      "it": "Moroni",
+      "de": "Moroni",
+      "en": "Moroni"
+    },
+    "gen": {
+      "es": "Génesis",
+      "pt": "Gênesis",
+      "fr": "Genèse",
+      "it": "Genesi",
+      "de": "Genesis",
+      "en": "Genesis"
+    },
+    "ex": {
+      "es": "Éxodo",
+      "pt": "Êxodo",
+      "fr": "Exode",
+      "it": "Esodo",
+      "de": "Exodus",
+      "en": "Exodus"
+    },
+    "deut": {
+      "es": "Deuteronomio",
+      "pt": "Deuteronômio",
+      "fr": "Deutéronome",
+      "it": "Deuteronomio",
+      "de": "Deuteronomium",
+      "en": "Deuteronomy"
+    },
+    "isa": {
+      "es": "Isaías",
+      "pt": "Isaías",
+      "fr": "Ésaïe",
+      "it": "Isaia",
+      "de": "Jesaja",
+      "en": "Isaiah"
+    },
+    "jer": {
+      "es": "Jeremías",
+      "pt": "Jeremias",
+      "fr": "Jérémie",
+      "it": "Geremia",
+      "de": "Jeremia",
+      "en": "Jeremiah"
+    },
+    "ezek": {
+      "es": "Ezequiel",
+      "pt": "Ezequiel",
+      "fr": "Ézéchiel",
+      "it": "Ezechiele",
+      "de": "Hesekiel",
+      "en": "Ezekiel"
+    },
+    "matt": {
+      "es": "Mateo",
+      "pt": "Mateus",
+      "fr": "Matthieu",
+      "it": "Matteo",
+      "de": "Matthäus",
+      "en": "Matthew"
+    },
+    "john": {
+      "es": "Juan",
+      "pt": "João",
+      "fr": "Jean",
+      "it": "Giovanni",
+      "de": "Johannes",
+      "en": "John"
+    },
+    "acts": {
+      "es": "Hechos",
+      "pt": "Atos",
+      "fr": "Actes",
+      "it": "Atti",
+      "de": "Apostelgeschichte",
+      "en": "Acts"
+    },
+    "rev": {
+      "es": "Apocalipsis",
+      "pt": "Apocalipse",
+      "fr": "Apocalypse",
+      "it": "Apocalisse",
+      "de": "Offenbarung",
+      "en": "Revelation"
+    },
+    "dc": {
+      "es": "Doctrina y Convenios",
+      "pt": "Doutrina e Convênios",
+      "fr": "Doctrine et Alliances",
+      "it": "Dottrina e Alleanze",
+      "de": "Lehre und Bündnisse",
+      "en": "D&C"
+    },
+    "moses": {
+      "es": "Moisés",
+      "pt": "Moisés",
+      "fr": "Moïse",
+      "it": "Mosè",
+      "de": "Mose",
+      "en": "Moses"
+    },
+    "abr": {
+      "es": "Abraham",
+      "pt": "Abraão",
+      "fr": "Abraham",
+      "it": "Abrahamo",
+      "de": "Abraham",
+      "en": "Abraham"
+    }
+  },
+  "chapters": [
+    {
+      "volume": "bom",
+      "book_id": "titlepage",
+      "chapter": 1,
+      "path": "data/bom/titlepage-1.json",
+      "titles": {
+        "en": "The Title Page of the Book of Mormon",
+        "es": "Portada del Libro de Mormón",
+        "pt": "Página de Rosto do Livro de Mórmon",
+        "fr": "Page de titre du Livre de Mormon",
+        "it": "Frontespizio del Libro di Mormon",
+        "de": "Titelseite des Buches Mormon"
+      }
+    },
+    {
+      "volume": "bom",
+      "book_id": "testimonies",
+      "chapter": 1,
+      "path": "data/bom/testimonies-1.json",
+      "titles": {
+        "en": "The Testimony of Three Witnesses",
+        "es": "El Testimonio de Tres Testigos",
+        "pt": "O Testemunho de Três Testemunhas",
+        "fr": "Le Témoignage de Trois Témoins",
+        "it": "La Testimonianza di Tre Testimoni",
+        "de": "Das Zeugnis von Drei Zeugen"
+      }
+    },
+    {
+      "volume": "bom",
+      "book_id": "testimonies",
+      "chapter": 2,
+      "path": "data/bom/testimonies-2.json",
+      "titles": {
+        "en": "The Testimony of Eight Witnesses",
+        "es": "El Testimonio de Ocho Testigos",
+        "pt": "O Testemunho de Oito Testemunhas",
+        "fr": "Le Témoignage de Huit Témoins",
+        "it": "La Testimonianza di Otto Testimoni",
+        "de": "Das Zeugnis von Acht Zeugen"
+      }
+    },
+    {
+      "volume": "bom",
+      "book_id": "1nephi",
+      "chapter": 0,
+      "path": "data/bom/1nephi-0.json",
+      "titles": {
+        "en": "The First Book of Nephi — His Reign and Ministry",
+        "es": "El Primer Libro de Nefi — Prefacio",
+        "pt": "O Primeiro Livro de Néfi — Prefácio",
+        "fr": "Le Premier Livre de Néphi — Préface",
+        "it": "Il Primo Libro di Nefi — Prefazione",
+        "de": "Das Erste Buch Nephi — Vorwort"
+      }
+    },
+    {
+      "volume": "bom",
+      "book_id": "1nephi",
+      "chapter": 1,
+      "path": "data/bom/1nephi-1.json",
+      "titles": {
+        "en": "Nephi begins the record of his people; Lehi's vision of the pillar of fire and the book of prophecy",
+        "es": "Nefi comienza el relato de su pueblo; la visión de Lehi de la columna de fuego y el libro profético",
+        "pt": "Néfi inicia o registro de seu povo; a visão de Leí da coluna de fogo e do livro profético",
+        "fr": "Néphi commence les annales de son peuple ; la vision de Léhi de la colonne de feu et du livre prophétique",
+        "it": "Nefi inizia la storia del suo popolo; la visione di Lehi della colonna di fuoco e del libro profetico",
+        "de": "Nephi beginnt den Bericht seines Volkes; Lehis Vision der Feuersäule und des prophetischen Buches"
+      }
+    },
+    {
+      "volume": "bom",
+      "book_id": "1nephi",
+      "chapter": 2,
+      "path": "data/bom/1nephi-2.json",
+      "titles": {
+        "en": "Lehi takes his family into the wilderness by the Red Sea; Laman and Lemuel murmur; Nephi seeks the Lord",
+        "es": "Lehi lleva a su familia al desierto junto al Mar Rojo; Lamán y Lemuel murmuran; Nefi busca al Señor",
+        "pt": "Leí leva sua família ao deserto junto ao Mar Vermelho; Lamã e Lemuel murmuram; Néfi busca o Senhor",
+        "fr": "Léhi emmène sa famille dans le désert près de la mer Rouge ; Laman et Lémuel murmurent ; Néphi cherche le Seigneur",
+        "it": "Lehi conduce la sua famiglia nel deserto presso il Mar Rosso; Laman e Lemuele mormorano; Nefi cerca il Signore",
+        "de": "Lehi führt seine Familie in die Wildnis am Roten Meer; Laman und Lemuel murren; Nephi sucht den Herrn"
+      }
+    }
+  ]
+}

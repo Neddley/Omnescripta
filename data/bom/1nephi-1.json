@@ -1,0 +1,775 @@
+{
+  "book_id": "1nephi",
+  "chapter": 1,
+  "titles": {
+    "en": "Nephi begins the record of his people; Lehi's vision of the pillar of fire and the book of prophecy",
+    "es": "Nefi comienza el relato de su pueblo; la visión de Lehi de la columna de fuego y el libro profético",
+    "pt": "Néfi inicia o registro de seu povo; a visão de Leí da coluna de fogo e do livro profético",
+    "fr": "Néphi commence les annales de son peuple ; la vision de Léhi de la colonne de feu et du livre prophétique",
+    "it": "Nefi inizia la storia del suo popolo; la visione di Lehi della colonna di fuoco e del libro profetico",
+    "de": "Nephi beginnt den Bericht seines Volkes; Lehis Vision der Feuersäule und des prophetischen Buches"
+  },
+  "verses": [
+    {
+      "v": 1,
+      "en": "I, Nephi, having been born of goodly parents, therefore I was taught somewhat in all the learning of my father; and having seen many afflictions in the course of my days, nevertheless, having been highly favored of the Lord in all my days; yea, having had a great knowledge of the goodness and the mysteries of God, therefore I make a record of my proceedings in my days.",
+      "refs": [
+        "1nephi-1:20",
+        "1nephi-2:16"
+      ],
+      "inlineRefs": [
+        {
+          "en": "mysteries of God",
+          "enDyn": "mysteries of God",
+          "es": {
+            "lit": "misterios de Dios",
+            "dyn": "misterios de Dios"
+          },
+          "pt": {
+            "lit": "mistérios de Deus",
+            "dyn": "mistérios de Deus"
+          },
+          "fr": {
+            "lit": "mystères de Dieu",
+            "dyn": "mystères de Dieu"
+          },
+          "it": {
+            "lit": "misteri di Dio",
+            "dyn": "misteri di Dio"
+          },
+          "de": {
+            "lit": "Geheimnisse Gottes",
+            "dyn": "Geheimnisse Gottes"
+          },
+          "refs": [
+            "1nephi-2:16"
+          ]
+        },
+        {
+          "en": "highly favored of the Lord",
+          "enDyn": "deeply favored by the Lord",
+          "es": {
+            "lit": "altamente favorecido del Señor",
+            "dyn": "conté con el favor especial del Señor"
+          },
+          "pt": {
+            "lit": "altamente favorecido pelo Senhor",
+            "dyn": "altamente abençoado pelo Senhor"
+          },
+          "fr": {
+            "lit": "hautement favorisé du Seigneur",
+            "dyn": "bénéficié de la faveur particulière du Seigneur"
+          },
+          "it": {
+            "lit": "altamente favorito dal Signore",
+            "dyn": "profondamente favorito dal Signore"
+          },
+          "de": {
+            "lit": "vom Herrn hoch begünstigt",
+            "dyn": "vom Herrn reich gesegnet"
+          },
+          "refs": [
+            "1nephi-1:20",
+            "1nephi-2:19"
+          ]
+        }
+      ],
+      "translations": {
+        "en": {
+          "dyn": "I, Nephi, was born to good and noble parents, so I received an education in all of my father's learning. Although I faced many hardships throughout my life, I was always deeply favored by the Lord. Because I came to know so much about God's goodness and the mysteries of God, I am writing this record of what happened in my life.",
+          "note": "The archaic adjective 'goodly' (good, noble, exemplary) and the chained participles evoke the formal opening style of ancient records."
+        },
+        "es": {
+          "lit": "Yo, Nefi, habiendo nacido de buenos padres, fui por tanto instruido algo en toda la ciencia de mi padre; y habiendo visto muchas aflicciones en el curso de mis días, sin embargo, habiendo sido altamente favorecido del Señor en todos mis días; sí, habiendo tenido un gran conocimiento de la bondad y los misterios de Dios, por tanto hago un relato de mis hechos en mis días.",
+          "dyn": "Yo, Nefi, nací de padres buenos y ejemplares, por lo que recibí instrucción en toda la sabiduría y cultura de mi padre. Aunque sufrí muchas pruebas a lo largo de mi vida, siempre conté con el favor especial del Señor y llegué a conocer profundamente la bondad y los misterios de Dios; por eso escribo este relato de lo que viví en mi tiempo.",
+          "note": "El adjetivo arcaico 'goodly' ('buenos / nobles / ejemplares') y la construcción participial encadenada imitan el estilo solemne de apertura de anales antiguos."
+        },
+        "pt": {
+          "lit": "Eu, Néfi, tendo nascido de bons pais, fui, portanto, instruído em alguma medida em toda a ciência de meu pai; e tendo visto muitas aflições no decorrer de meus dias, contudo, tendo sido altamente favorecido pelo Senhor em todos os meus dias; sim, tendo tido um grande conhecimento da bondade e dos mistérios de Deus, portanto faço um registro de meus feitos em meus dias.",
+          "dyn": "Eu, Néfi, nasci de pais bons e exemplares, e por isso recebi instrução em toda a sabedoria e cultura de meu pai. Embora tenha enfrentado muitas provações ao longo da vida, sempre fui altamente abençoado pelo Senhor e alcancei profundo conhecimento da bondade e dos mistérios de Deus; por isso registro os acontecimentos dos meus dias.",
+          "note": "O adjetivo arcaico «goodly» e os particípios encadeados evocam o estilo solene de registros antigos."
+        },
+        "fr": {
+          "lit": "Moi, Néphi, étant né de bons parents, j'ai donc été instruit quelque peu dans toute la science de mon père ; et ayant vu beaucoup d'afflictions au cours de mes jours, néanmoins, ayant été hautement favorisé du Seigneur durant tous mes jours ; oui, ayant eu une grande connaissance de la bonté et des mystères de Dieu, c'est pourquoi je fais le récit de mes actes durant mes jours.",
+          "dyn": "Moi, Néphi, je suis né de parents bons et exemplaires, et j'ai ainsi reçu une formation dans tout le savoir de mon père. Bien que j'aie traversé de nombreuses épreuves au fil de ma vie, j'ai toujours bénéficié de la faveur particulière du Seigneur et acquis une profonde connaissance de la bonté et des mystères de Dieu ; c'est pourquoi je rédige le récit de ce que j'ai vécu.",
+          "note": "L'adjectif archaïque « goodly » et les participes liés évoquent le style solennel des annales anciennes."
+        },
+        "it": {
+          "lit": "Io, Nefi, essendo nato da buoni genitori, fui pertanto istruito alquanto in tutta la scienza di mio padre; e avendo veduto molte afflizioni nel corso dei miei giorni, nondimeno, essendo stato altamente favorito dal Signore in tutti i miei giorni; sì, avendo avuto una grande conoscenza della bontà e dei misteri di Dio, pertanto faccio un resoconto dei miei atti nei miei giorni.",
+          "dyn": "Io, Nefi, sono nato da genitori buoni ed esemplari, e per questo sono stato istruito in tutta la sapienza e la cultura di mio padre. Pur avendo affrontato molte afflizioni nel corso della mia vita, sono sempre stato profondamente favorito dal Signore e ho acquisito una grande conoscenza della bontà e dei misteri di Dio; perciò scrivo la cronaca delle mie vicende.",
+          "note": "L'aggettivo arcaico «goodly» e i participi concatenati richiamano lo stile solenne delle antiche cronache."
+        },
+        "de": {
+          "lit": "Ich, Nephi, da ich von guten Eltern geboren wurde, wurde darum einigermaßen in aller Gelehrsamkeit meines Vaters unterwiesen; und da ich viele Bedrängnisse im Laufe meiner Tage gesehen habe, dennoch aber vom Herrn hoch begünstigt wurde in allen meinen Tagen; ja, da ich eine große Erkenntnis der Güte und der Geheimnisse Gottes hatte, darum mache ich einen Bericht über meine Begebenheiten in meinen Tagen.",
+          "dyn": "Ich, Nephi, wurde als Kind rechtschaffener Eltern geboren und deshalb in der gesamten Bildung und Weisheit meines Vaters unterrichtet. Obwohl ich im Laufe meines Lebens viele Nöte erlebte, wurde ich doch all meine Tage vom Herrn reich gesegnet und erlangte tiefe Einsicht in die Güte und die Geheimnisse Gottes; darum verfasse ich diesen Bericht über mein Leben.",
+          "note": "Das altertümliche Adjektiv «goodly» und die Partizipketten erinnern an den Stil alter Aufzeichnungen."
+        }
+      }
+    },
+    {
+      "v": 2,
+      "en": "Yea, I make a record in the language of my father, which consists of the learning of the Jews and the language of the Egyptians.",
+      "refs": [
+        "titlepage-1:1",
+        "1nephi-1:17"
+      ],
+      "translations": {
+        "en": {
+          "dyn": "Yes, I am writing this record in my father's writing system, which combines the learning of the Jews with the language of the Egyptians."
+        },
+        "es": {
+          "lit": "Sí, hago un relato en el lenguaje de mi padre, que consiste en la ciencia de los judíos y el idioma de los egipcios.",
+          "dyn": "En efecto, escribo este registro en el sistema de escritura de mi padre, que combina la cultura de los judíos con el idioma de los egipcios."
+        },
+        "pt": {
+          "lit": "Sim, faço um registro na língua de meu pai, que consiste na ciência dos judeus e no idioma dos egípcios.",
+          "dyn": "Sim, escrevo este registro no sistema de escrita de meu pai, que reúne a cultura dos judeus e o idioma dos egípcios."
+        },
+        "fr": {
+          "lit": "Oui, je fais un récit dans la langue de mon père, qui consiste en la science des Juifs et la langue des Égyptiens.",
+          "dyn": "Oui, j'écris ces annales dans le système d'écriture de mon père, qui associe le savoir des Juifs à la langue des Égyptiens."
+        },
+        "it": {
+          "lit": "Sì, faccio un resoconto nella lingua di mio padre, che consiste nella scienza dei Giudei e nella lingua degli Egiziani.",
+          "dyn": "Sì, scrivo questo resoconto nel sistema di scrittura di mio padre, che unisce la cultura dei Giudei alla lingua degli Egiziani."
+        },
+        "de": {
+          "lit": "Ja, ich mache einen Bericht in der Sprache meines Vaters, die aus der Gelehrsamkeit der Juden und der Sprache der Ägypter besteht.",
+          "dyn": "Ja, ich verfasse diese Aufzeichnung in der Schrift meines Vaters, die das Wissen der Juden mit der Sprache der Ägypter verbindet."
+        }
+      }
+    },
+    {
+      "v": 3,
+      "en": "And I know that the record which I make is true; and I make it with mine own hand; and I make it according to my knowledge.",
+      "breakAfter": true,
+      "translations": {
+        "en": {
+          "dyn": "I know that the record I am making is true. I write it with my own hand, according to what I know."
+        },
+        "es": {
+          "lit": "Y sé que el relato que hago es verdadero; y lo hago con mi propia mano; y lo hago según mi conocimiento.",
+          "dyn": "Y sé con certeza que lo que escribo es verdadero; lo grabo con mi propia mano y de acuerdo con mi propio conocimiento."
+        },
+        "pt": {
+          "lit": "E sei que o registro que faço é verdadeiro; e faço-o com minha própria mão; e faço-o segundo o meu conhecimento.",
+          "dyn": "E sei com certeza que o registro que escrevo é verdadeiro; gravo-o com minhas próprias mãos e de acordo com o meu conhecimento."
+        },
+        "fr": {
+          "lit": "Et je sais que le récit que je fais est vrai ; et je le fais de ma propre main ; et je le fais selon ma connaissance.",
+          "dyn": "Et je sais avec certitude que le récit que je rédige est vrai ; je l'écris de ma propre main et selon ma connaissance."
+        },
+        "it": {
+          "lit": "E so che il resoconto che faccio è vero; e lo faccio di mia propria mano; e lo faccio secondo la mia conoscenza.",
+          "dyn": "E so per certo che la cronaca che scrivo è vera; la incido di mia propria mano e secondo la mia conoscenza."
+        },
+        "de": {
+          "lit": "Und ich weiß, dass der Bericht, den ich mache, wahr ist; und ich mache ihn mit meiner eigenen Hand; und ich mache ihn gemäß meiner Erkenntnis.",
+          "dyn": "Und ich weiß gewiss, dass der Bericht, den ich verfasse, wahr ist; ich schreibe ihn eigenhändig und nach meinem eigenen Wissen."
+        }
+      }
+    },
+    {
+      "v": 4,
+      "en": "For it came to pass in the commencement of the first year of the reign of Zedekiah, king of Judah, (my father, Lehi, having dwelt at Jerusalem in all his days); and in that same year there came many prophets, prophesying unto the people that they must repent, or the great city Jerusalem must be destroyed.",
+      "refs": [
+        "1nephi-1:13",
+        "1nephi-2:13"
+      ],
+      "translations": {
+        "en": {
+          "dyn": "At the beginning of the first year of the reign of King Zedekiah of Judah (my father, Lehi, had lived in Jerusalem his entire life), many prophets came that same year, warning the people that they had to repent or the great city of Jerusalem would be destroyed.",
+          "note": "Historical anchor: the first year of Zedekiah corresponds roughly to 597 BC."
+        },
+        "es": {
+          "lit": "Porque aconteció que al comienzo del primer año del reinado de Sedequías, rey de Judá (habiendo morado mi padre Lehi en Jerusalén todos sus días), en ese mismo año vinieron muchos profetas, profetizando al pueblo que debía arrepentirse, o la gran ciudad de Jerusalén debía ser destruida.",
+          "dyn": "Sucedió que al iniciar el primer año del reinado de Sedequías, rey de Judá —cuando mi padre, Lehi, había vivido en Jerusalén toda su vida—, llegaron muchos profetas a la ciudad advirtiendo a la gente que debía arrepentirse o, de lo contrario, la gran Jerusalén sería destruida.",
+          "note": "Referencia histórica precisa: el primer año de Sedequías corresponde aproximadamente al 597 a. C."
+        },
+        "pt": {
+          "lit": "Pois aconteceu que no começo do primeiro ano do reinado de Zedequias, rei de Judá (tendo meu pai, Leí, habitado em Jerusalém todos os seus dias), nesse mesmo ano vieram muitos profetas, profetizando ao povo que devia arrepender-se, ou a grande cidade de Jerusalém seria destruída.",
+          "dyn": "Aconteceu que no início do primeiro ano do reinado de Zedequias, rei de Judá —tendo meu pai, Leí, morado em Jerusalém durante toda a sua vida—, vieram muitos profetas anunciando ao povo que precisava se arrepender, ou a grande cidade de Jerusalém seria destruída.",
+          "note": "Marco histórico: o primeiro ano de Zedequias corresponde aproximadamente a 597 a.C."
+        },
+        "fr": {
+          "lit": "Car il arriva qu'au commencement de la première année du règne de Sédécias, roi de Juda (mon père, Léhi, ayant demeuré à Jérusalem durant tous ses jours), en cette même année vinrent beaucoup de prophètes, prophétisant au peuple qu'il devait se repentir, ou que la grande ville de Jérusalem serait détruite.",
+          "dyn": "Il arriva en effet qu'au début de la première année du règne de Sédécias, roi de Juda — alors que mon père, Léhi, avait habité Jérusalem toute sa vie —, de nombreux prophètes vinrent avertir le peuple qu'il devait se repentir, faute de quoi la grande ville de Jérusalem serait détruite.",
+          "note": "Repère historique : la première année de Sédécias correspond environ à 597 av. J.-C."
+        },
+        "it": {
+          "lit": "Poiché avvenne che al principio del primo anno del regno di Sedechia, re di Giuda (avendo mio padre, Lehi, dimorato a Gerusalemme per tutti i suoi giorni), in quello stesso anno vennero molti profeti, profetizzando al popolo che doveva pentirsi, oppure la grande città di Gerusalemme doveva essere distrutta.",
+          "dyn": "Accadde infatti che all'inizio del primo anno del regno di Sedechia, re di Giuda — quando mio padre, Lehi, aveva vissuto a Gerusalemme per tutta la vita —, giunsero molti profeti ad avvertire il popolo che doveva pentirsi, altrimenti la grande città di Gerusalemme sarebbe stata distrutta.",
+          "note": "Riferimento storico: il primo anno di Sedechia corrisponde indicativamente al 597 a.C."
+        },
+        "de": {
+          "lit": "Denn es begab sich im Anfang des ersten Jahres der Regierung Zedekias, des Königs von Juda (wobei mein Vater Lehi all seine Tage in Jerusalem gewohnt hatte), dass in demselben Jahr viele Propheten kamen und dem Volk prophezeiten, es müsse umkehren, sonst müsse die große Stadt Jerusalem zerstört werden.",
+          "dyn": "Es geschah nämlich zu Beginn des ersten Regierungsjahres Zedekias, des Königs von Juda — mein Vater Lehi hatte sein ganzes Leben lang in Jerusalem gewohnt —, dass im selben Jahr viele Propheten auftraten und dem Volk verkündeten, es müsse umkehren, sonst werde die große Stadt Jerusalem zerstört werden.",
+          "note": "Historischer Anker: Das erste Jahr Zedekias entspricht ungefähr 597 v. Chr."
+        }
+      }
+    },
+    {
+      "v": 5,
+      "en": "Wherefore it came to pass that my father, Lehi, as he went forth prayed unto the Lord, yea, even with all his heart, in behalf of his people.",
+      "translations": {
+        "en": {
+          "dyn": "So as my father, Lehi, went out on his way, he prayed to the Lord with all his heart on behalf of his people."
+        },
+        "es": {
+          "lit": "Por tanto aconteció que mi padre Lehi, mientras salía, oró al Señor, sí, con todo su corazón, a favor de su pueblo.",
+          "dyn": "Por ese motivo, mientras mi padre Lehi iba de camino, oró al Señor con toda el alma intercediendo por su pueblo."
+        },
+        "pt": {
+          "lit": "Portanto aconteceu que meu pai, Leí, enquanto seguia adiante, orou ao Senhor, sim, de todo o seu coração, em favor de seu povo.",
+          "dyn": "Por isso, enquanto meu pai, Leí, seguia seu caminho, orou ao Senhor de todo o coração em favor de seu povo."
+        },
+        "fr": {
+          "lit": "C'est pourquoi il arriva que mon père, Léhi, tandis qu'il s'en allait, pria le Seigneur, oui, de tout son cœur, en faveur de son peuple.",
+          "dyn": "C'est pourquoi mon père, Léhi, tout en marchant, pria le Seigneur de tout son cœur en faveur de son peuple."
+        },
+        "it": {
+          "lit": "Pertanto avvenne che mio padre, Lehi, mentre andava avanti, pregò il Signore, sì, con tutto il suo cuore, a favore del suo popolo.",
+          "dyn": "Perciò mio padre, Lehi, mentre era in cammino, pregò il Signore con tutto il cuore in favore del suo popolo."
+        },
+        "de": {
+          "lit": "Darum begab es sich, als mein Vater Lehi hinauszog, betete er zum Herrn, ja, von ganzem Herzen, für sein Volk.",
+          "dyn": "Darum betete mein Vater Lehi, während er unterwegs war, von ganzem Herzen zum Herrn für sein Volk."
+        }
+      }
+    },
+    {
+      "v": 6,
+      "en": "And it came to pass as he prayed unto the Lord, there came a pillar of fire and dwelt upon a rock before him; and he saw and heard much; and because of the things which he saw and heard he did quake and tremble exceedingly.",
+      "refs": [
+        "1nephi-1:8"
+      ],
+      "translations": {
+        "en": {
+          "dyn": "While he was praying to the Lord, a pillar of fire appeared and rested on a rock right in front of him. He saw and heard many extraordinary things, and what he experienced made him shake and tremble deeply."
+        },
+        "es": {
+          "lit": "Y aconteció que mientras oraba al Señor, vino una columna de fuego y se posó sobre una roca delante de él; y vio y oyó mucho; y a causa de las cosas que vio y oyó, tembló y se estremeció en extremo.",
+          "dyn": "Mientras oraba al Señor, apareció una columna de fuego que descendió y se posó sobre una roca frente a él; allí vio y escuchó cosas extraordinarias, y por lo que presenció y oyó se estremeció y tembló profundamente."
+        },
+        "pt": {
+          "lit": "E aconteceu que, enquanto orava ao Senhor, veio uma coluna de fogo e pousou sobre uma rocha diante dele; e ele viu e ouviu muito; e por causa das coisas que viu e ouviu, tremeu e estremeceu sobremaneira.",
+          "dyn": "Enquanto orava ao Senhor, surgiu uma coluna de fogo que pousou sobre uma rocha diante dele; ali viu e ouviu muitas coisas e, por tudo o que presenciou e ouviu, tremeu e estremeceu intensamente."
+        },
+        "fr": {
+          "lit": "Et il arriva que tandis qu'il priait le Seigneur, une colonne de feu vint se poser sur un rocher devant lui ; et il vit et entendit beaucoup de choses ; et à cause des choses qu'il vit et entendit, il frémit et trembla extrêmement.",
+          "dyn": "Tandis qu'il priait le Seigneur, une colonne de feu apparut et se posa sur un rocher devant lui ; il vit et entendit alors de grandes choses, et ce spectacle le fit frémir et trembler de tout son être."
+        },
+        "it": {
+          "lit": "E avvenne che mentre pregava il Signore, venne una colonna di fuoco e si posò su una roccia davanti a lui; ed egli vide e udì molto; e a motivo delle cose che vide e udì, tremò e rabbrividì grandemente.",
+          "dyn": "Mentre pregava il Signore, apparve una colonna di fuoco che si posò su una roccia davanti a lui; egli vide e udì molte cose e, per ciò che aveva visto e udito, tremò e fu scosso profondamente."
+        },
+        "de": {
+          "lit": "Und es begab sich, als er zum Herrn betete, kam eine Feuersäule und ließ sich auf einem Felsen vor ihm nieder; und er sah und hörte viel; und wegen der Dinge, die er sah und hörte, bebte und zitterte er überaus.",
+          "dyn": "Während er zum Herrn betete, erschien eine Feuersäule und ließ sich vor ihm auf einem Felsen nieder; er sah und hörte dort vieles, und wegen der Dinge, die er erblickte und vernahm, bebte und zitterte er am ganzen Leib."
+        }
+      }
+    },
+    {
+      "v": 7,
+      "en": "And it came to pass that he returned to his own house at Jerusalem; and he cast himself upon his bed, being overcome with the Spirit and the things which he had seen.",
+      "breakAfter": true,
+      "translations": {
+        "en": {
+          "dyn": "Afterward, he went back to his home in Jerusalem and collapsed onto his bed, overwhelmed by the Spirit and by everything he had seen."
+        },
+        "es": {
+          "lit": "Y aconteció que regresó a su propia casa en Jerusalén; y se arrojó sobre su lecho, vencido por el Espíritu y las cosas que había visto.",
+          "dyn": "Luego regresó a su casa en Jerusalén y se dejó caer en su cama, agotado por la intensidad del Espíritu y de todo lo que había contemplado."
+        },
+        "pt": {
+          "lit": "E aconteceu que retornou à sua própria casa em Jerusalém; e lançou-se sobre seu leito, vencido pelo Espírito e pelas coisas que havia visto.",
+          "dyn": "Depois voltou para sua casa em Jerusalém e lançou-se sobre a cama, dominado pelo Espírito e por tudo o que havia presenciado."
+        },
+        "fr": {
+          "lit": "Et il arriva qu'il retourna dans sa propre maison à Jérusalem ; et il se jeta sur son lit, accablé par l'Esprit et par les choses qu'il avait vues.",
+          "dyn": "Il rentra ensuite chez lui à Jérusalem et se jeta sur son lit, submergé par l'Esprit et par tout ce qu'il venait de voir."
+        },
+        "it": {
+          "lit": "E avvenne che ritornò nella propria casa a Gerusalemme; e si gettò sul suo letto, sopraffatto dallo Spirito e dalle cose che aveva veduto.",
+          "dyn": "Tornò poi a casa sua a Gerusalemme e si gettò sul letto, sopraffatto dallo Spirito e dalle cose che aveva visto."
+        },
+        "de": {
+          "lit": "Und es begab sich, dass er in sein eigenes Haus in Jerusalem zurückkehrte; und er warf sich auf sein Bett, überwältigt vom Geist und den Dingen, die er gesehen hatte.",
+          "dyn": "Daraufhin kehrte er in sein Haus in Jerusalem zurück und warf sich auf sein Bett, überwältigt vom Geist und von dem, was er geschaut hatte."
+        }
+      }
+    },
+    {
+      "v": 8,
+      "en": "And being thus overcome with the Spirit, he was carried away in a vision, even that he saw the heavens open, and he thought he saw God sitting upon his throne, surrounded with numberless concourses of angels in the attitude of singing and praising their God.",
+      "refs": [
+        "1nephi-1:14"
+      ],
+      "translations": {
+        "en": {
+          "dyn": "While he was overcome by the Spirit, he was carried away in a vision. He saw the heavens open, and he beheld God sitting on his throne, surrounded by countless throngs of angels singing and praising their God."
+        },
+        "es": {
+          "lit": "Y estando así vencido por el Espíritu, fue arrebatado en una visión, de modo que vio abrirse los cielos, y le pareció ver a Dios sentado sobre su trono, rodeado de innumerables concursos de ángeles en actitud de cantar y alabar a su Dios.",
+          "dyn": "Estando así envuelto por el Espíritu, fue llevado en una visión: vio abrirse los cielos y contempló a Dios sentado en su trono, rodeado de incontables multitudes de ángeles que cantaban y alababan a su Dios."
+        },
+        "pt": {
+          "lit": "E estando assim vencido pelo Espírito, foi arrebatado em uma visão, de modo que viu os céus se abrirem, e pareceu-lhe ver Deus sentado em seu trono, rodeado de incontáveis multidões de anjos em atitude de cantar e louvar a seu Deus.",
+          "dyn": "Assim dominado pelo Espírito, foi levado em visão: viu os céus se abrirem e contemplou Deus sentado em seu trono, cercado por incontáveis multidões de anjos que cantavam e louvavam ao seu Deus."
+        },
+        "fr": {
+          "lit": "Et étant ainsi accablé par l'Esprit, il fut ravi en vision, au point qu'il vit les cieux s'ouvrir, et il crut voir Dieu assis sur son trône, entouré d'innombrables assemblées d'anges dans l'attitude de chanter et de louer leur Dieu.",
+          "dyn": "Ainsi saisi par l'Esprit, il fut transporté en vision : il vit les cieux s'ouvrir et crut voir Dieu assis sur son trône, entouré de foules innombrables d'anges qui chantaient et louaient leur Dieu."
+        },
+        "it": {
+          "lit": "Ed essendo così sopraffatto dallo Spirito, fu rapito in visione, tanto che vide i cieli aprirsi, e gli parve di vedere Dio seduto sul suo trono, circondato da innumerevoli schiere di angeli in atteggiamento di cantare e lodare il loro Dio.",
+          "dyn": "Così sopraffatto dallo Spirito, fu rapito in visione: vide aprirsi i cieli e gli parve di vedere Dio seduto sul suo trono, circondato da schiere innumerevoli di angeli intenti a cantare e lodare il loro Dio."
+        },
+        "de": {
+          "lit": "Und da er so vom Geist überwältigt war, wurde er in einer Vision entrückt, sodass er die Himmel offen sah, und er meinte, Gott auf seinem Thron sitzen zu sehen, umgeben von zahllosen Scharen von Engeln in der Haltung, ihren Gott zu besingen und zu preisen.",
+          "dyn": "So vom Geist ergriffen, wurde er in einer Vision entrückt: Er sah den Himmel offen und erblickte Gott auf seinem Thron, umgeben von unzähligen Engelsscharen, die sangen und ihren Gott priesen."
+        }
+      }
+    },
+    {
+      "v": 9,
+      "en": "And it came to pass that he saw One descending out of the midst of heaven, and he beheld that his luster was above that of the sun at noon-day.",
+      "refs": [
+        "titlepage-1:3",
+        "1nephi-1:19"
+      ],
+      "translations": {
+        "en": {
+          "dyn": "Then he saw One descending from the center of heaven, shining brighter than the sun at noon."
+        },
+        "es": {
+          "lit": "Y aconteció que vio a Uno que descendía de en medio del cielo, y vio que su resplandor estaba por encima del del sol al mediodía.",
+          "dyn": "Entonces vio a Uno que descendía desde lo alto del cielo, cuyo brillo superaba el resplandor del sol al mediodía."
+        },
+        "pt": {
+          "lit": "E aconteceu que viu Um que descia do meio do céu, e viu que seu resplendor estava acima do brilho do sol ao meio-dia.",
+          "dyn": "Então viu Um que descia do meio do céu, e percebeu que seu brilho era mais intenso que o do sol ao meio-dia."
+        },
+        "fr": {
+          "lit": "Et il arriva qu'il vit Un qui descendait du milieu du ciel, et il vit que son éclat surpassait celui du soleil à midi.",
+          "dyn": "Il vit alors Quelqu'un descendre du milieu du ciel, dont l'éclat surpassait celui du soleil en plein midi."
+        },
+        "it": {
+          "lit": "E avvenne che vide Uno che scendeva di mezzo al cielo, e vide che il suo splendore superava quello del sole a mezzogiorno.",
+          "dyn": "Vide poi Uno scendere dal mezzo del cielo, il cui fulgore superava lo splendore del sole a mezzogiorno."
+        },
+        "de": {
+          "lit": "Und es begab sich, dass er Einen aus der Mitte des Himmels herabsteigen sah, und er erblickte, dass sein Glanz über dem der Sonne am Mittag lag.",
+          "dyn": "Da sah er Einen mitten aus dem Himmel herabsteigen, dessen Glanz heller strahlte als die Sonne zur Mittagszeit."
+        }
+      }
+    },
+    {
+      "v": 10,
+      "en": "And he also saw twelve others following him, and their brightness did exceed that of the stars in the firmament.",
+      "translations": {
+        "en": {
+          "dyn": "He also saw twelve others following him, and their brightness outshone the stars in the sky."
+        },
+        "es": {
+          "lit": "Y también vio a otros doce que lo seguían, y su fulgor excedía al de las estrellas en el firmamento.",
+          "dyn": "También vio a otros doce que lo seguían, y su luminosidad brillaba más que las estrellas del firmamento."
+        },
+        "pt": {
+          "lit": "E também viu outros doze que o seguiam, e o brilho deles excedia o das estrelas no firmamento.",
+          "dyn": "Viu também outros doze que o seguiam, e o fulgor deles superava o das estrelas no firmamento."
+        },
+        "fr": {
+          "lit": "Et il vit aussi douze autres qui le suivaient, et leur clarté surpassait celle des étoiles au firmament.",
+          "dyn": "Il vit également douze autres personnes qui le suivaient, dont l'éclat dépassait celui des étoiles du firmament."
+        },
+        "it": {
+          "lit": "E vide anche altri dodici che lo seguivano, e il loro fulgore superava quello delle stelle nel firmamento.",
+          "dyn": "Vide inoltre altri dodici che lo seguivano, la cui luce brillava più delle stelle nel firmamento."
+        },
+        "de": {
+          "lit": "Und er sah auch zwölf andere, die ihm folgten, und ihr Glanz übertraf den der Sterne am Firmament.",
+          "dyn": "Außerdem sah er zwölf weitere Gestalten, die ihm folgten, deren Leuchten heller war als die Sterne am Firmament."
+        }
+      }
+    },
+    {
+      "v": 11,
+      "en": "And they came down and went forth upon the face of the earth; and the first came and stood before my father, and gave unto him a book, and bade him that he should read.",
+      "translations": {
+        "en": {
+          "dyn": "They came down and moved across the earth. The first one stepped up in front of my father, handed him a book, and told him to read."
+        },
+        "es": {
+          "lit": "Y descendieron y salieron sobre la faz de la tierra; y el primero vino y se puso delante de mi padre, y le dio un libro, y le mandó que leyese.",
+          "dyn": "Descendieron y caminaron sobre la tierra; el primero de ellos se acercó, se detuvo frente a mi padre, le entregó un libro y le indicó que lo leyera."
+        },
+        "pt": {
+          "lit": "E desceram e foram sobre a face da terra; e o primeiro veio e pôs-se diante de meu pai, e deu-lhe um livro, e ordenou-lhe que lesse.",
+          "dyn": "Eles desceram e caminharam sobre a terra; o primeiro aproximou-se, parou diante de meu pai, entregou-lhe um livro e pediu-lhe que lesse."
+        },
+        "fr": {
+          "lit": "Et ils descendirent et s'avancèrent sur la face de la terre ; et le premier vint se tenir devant mon père, lui donna un livre et lui ordonna de lire.",
+          "dyn": "Ils descendirent et parcoururent la terre ; le premier s'avança, se tint devant mon père, lui remit un livre et lui dit de lire."
+        },
+        "it": {
+          "lit": "E scesero e andarono sulla faccia della terra; e il primo venne e si pose davanti a mio padre, e gli diede un libro, e gli comandò di leggere.",
+          "dyn": "Scesero e camminarono sulla terra; il primo si avvicinò, si fermò davanti a mio padre, gli porse un libro e gli disse di leggere."
+        },
+        "de": {
+          "lit": "Und sie kamen herab und zogen hin auf das Angesicht der Erde; und der Erste kam und trat vor meinen Vater und gab ihm ein Buch und gebot ihm, dass er lesen solle.",
+          "dyn": "Sie stiegen herab und gingen auf der Erde umher; der Erste trat vor meinen Vater, überreichte ihm ein Buch und forderte ihn auf zu lesen."
+        }
+      }
+    },
+    {
+      "v": 12,
+      "en": "And it came to pass that as he read, he was filled with the Spirit of the Lord.",
+      "translations": {
+        "en": {
+          "dyn": "As my father read, he was filled with the Spirit of the Lord."
+        },
+        "es": {
+          "lit": "Y aconteció que mientras leía, fue lleno del Espíritu del Señor.",
+          "dyn": "A medida que mi padre iba leyendo, quedó completamente lleno del Espíritu del Señor."
+        },
+        "pt": {
+          "lit": "E aconteceu que, enquanto lia, ficou cheio do Espírito do Senhor.",
+          "dyn": "À medida que lia, ficou repleto do Espírito do Senhor."
+        },
+        "fr": {
+          "lit": "Et il arriva que tandis qu'il lisait, il fut rempli de l'Esprit du Seigneur.",
+          "dyn": "Tandis qu'il lisait, il fut rempli de l'Esprit du Seigneur."
+        },
+        "it": {
+          "lit": "E avvenne che mentre leggeva, fu riempito dello Spirito del Signore.",
+          "dyn": "Mentre leggeva, fu ricolmo dello Spirito del Signore."
+        },
+        "de": {
+          "lit": "Und es begab sich, als er las, wurde er vom Geist des Herrn erfüllt.",
+          "dyn": "Während er las, wurde er vom Geist des Herrn erfüllt."
+        }
+      }
+    },
+    {
+      "v": 13,
+      "en": "And he read, saying: Wo, wo, unto Jerusalem, for I have seen thine abominations! Yea, and many things did my father read concerning Jerusalem—that it should be destroyed, and the inhabitants thereof; many should perish by the sword, and many should be carried away captive into Babylon.",
+      "refs": [
+        "1nephi-1:4",
+        "1nephi-2:13"
+      ],
+      "translations": {
+        "en": {
+          "dyn": "He read aloud: 'Woe, woe to Jerusalem, for I have seen your wickedness!' Indeed, my father read many things about Jerusalem—that the city and its people would be destroyed, that many would die by the sword, and that many others would be taken away as captives to Babylon."
+        },
+        "es": {
+          "lit": "Y leyó, diciendo: ¡Ay, ay de Jerusalén, porque he visto tus abominaciones! Sí, y muchas cosas leyó mi padre acerca de Jerusalén: que sería destruida, y sus habitantes; muchos perecerían a espada, y muchos serían llevados cautivos a Babilonia.",
+          "dyn": "Y leyó estas palabras: «¡Ay, ay de Jerusalén, porque he visto tus maldades!». Mi padre leyó muchas profecías sobre Jerusalén: que tanto la ciudad como sus habitantes serían destruidos, que muchos morirían a filo de espada y que muchos otros serían llevados prisioneros a Babilonia."
+        },
+        "pt": {
+          "lit": "E leu, dizendo: Ai, ai de Jerusalém, pois vi as tuas abominações! Sim, e muitas coisas leu meu pai acerca de Jerusalém — que seria destruída, e seus habitantes; muitos pereceriam à espada, e muitos seriam levados cativos para Babilônia.",
+          "dyn": "E leu estas palavras: «Ai, ai de Jerusalém, pois vi as tuas abominações!». Meu pai leu muitas profecias sobre Jerusalém: que a cidade e seus moradores seriam destruídos, que muitos morreriam à espada e que muitos outros seriam levados prisioneiros para a Babilônia."
+        },
+        "fr": {
+          "lit": "Et il lut, disant : Malheur, malheur à Jérusalem, car j'ai vu tes abominations ! Oui, et mon père lut beaucoup de choses concernant Jérusalem — qu'elle serait détruite, ainsi que ses habitants ; beaucoup périraient par l'épée, et beaucoup seraient emmenés captifs à Babylone.",
+          "dyn": "Et il lut ces paroles : « Malheur, malheur à Jérusalem, car j'ai vu tes abominations ! » Mon père lut bien d'autres prophéties sur Jérusalem : qu'elle serait détruite avec ses habitants, que beaucoup périraient par l'épée et que beaucoup d'autres seraient emmenés en captivité à Babylone."
+        },
+        "it": {
+          "lit": "E lesse, dicendo: Guai, guai a Gerusalemme, poiché ho veduto le tue abominazioni! Sì, e molte cose lesse mio padre riguardo a Gerusalemme — che sarebbe stata distrutta, e i suoi abitanti; molti sarebbero periti di spada, e molti sarebbero stati condotti prigionieri a Babilonia.",
+          "dyn": "E lesse queste parole: «Guai, guai a Gerusalemme, perché ho visto le tue abominazioni!». Mio padre lesse molte profezie su Gerusalemme: che la città e i suoi abitanti sarebbero stati distrutti, che molti sarebbero morti di spada e che molti altri sarebbero stati deportati prigionieri a Babilonia."
+        },
+        "de": {
+          "lit": "Und er las und sprach: Wehe, wehe Jerusalem, denn ich habe deine Gräuel gesehen! Ja, und vieles las mein Vater über Jerusalem — dass es zerstört werden würde samt seinen Bewohnern; viele würden durch das Schwert umkommen und viele würden nach Babylon in die Gefangenschaft weggeführt werden.",
+          "dyn": "Und er las die Worte: »Wehe, wehe über Jerusalem, denn ich habe deine Gräueltaten gesehen!« Vieles las mein Vater über Jerusalem: dass die Stadt mitsamt ihren Einwohnern zerstört werden würde, dass viele durch das Schwert umkommen und viele andere nach Babylon verschleppt werden würden."
+        }
+      }
+    },
+    {
+      "v": 14,
+      "en": "And it came to pass that when my father had read and seen many great and marvelous things, he did exclaim many things unto the Lord; such as: Great and marvelous are thy works, O Lord God Almighty! Thy throne is high in the heavens, and thy power, and goodness, and mercy are over all the inhabitants of the earth, and, because thou art merciful, thou wilt not suffer those who come unto thee that they shall perish!",
+      "refs": [
+        "1nephi-1:8",
+        "1nephi-1:20"
+      ],
+      "translations": {
+        "en": {
+          "dyn": "After reading and seeing so many great and wonderful things, my father cried out in praise to the Lord: 'Great and marvelous are your works, O Lord God Almighty! Your throne is high in the heavens, and your power, goodness, and mercy extend over everyone on earth. Because you are merciful, you will never let those who come to you perish!'"
+        },
+        "es": {
+          "lit": "Y aconteció que cuando mi padre hubo leído y visto muchas cosas grandes y maravillosas, exclamó muchas cosas al Señor, tales como: ¡Grandes y maravillosas son tus obras, oh Señor Dios Todopoderoso! Tu trono está alto en los cielos, y tu poder, y bondad, y misericordia están sobre todos los habitantes de la tierra; y porque eres misericordioso, no permitirás que perezcan los que vienen a ti.",
+          "dyn": "Cuando mi padre terminó de leer y contemplar tantas cosas grandiosas y admirables, prorrumpió en alabanzas al Señor diciendo: «¡Grandes y maravillosas son tus obras, oh Señor Dios Todopoderoso! Tu trono se alza en lo alto de los cielos, y tu poder, bondad y misericordia alcanzan a todos los habitantes de la tierra; y como eres compasivo, jamás permitirás que se pierdan quienes acuden a ti»."
+        },
+        "pt": {
+          "lit": "E aconteceu que, quando meu pai leu e viu muitas coisas grandes e maravilhosas, exclamou muitas coisas ao Senhor, tais como: Grandes e maravilhosas são as tuas obras, ó Senhor Deus Todo-Poderoso! O teu trono está alto nos céus, e o teu poder, e bondade, e misericórdia estão sobre todos os habitantes da terra; e, porque és misericordioso, não permitirás que pereçam os que vêm a ti!",
+          "dyn": "Quando meu pai terminou de ler e contemplar tantas coisas grandiosas e admiráveis, exclamou em louvor ao Senhor: «Grandes e maravilhosas são as tuas obras, ó Senhor Deus Todo-Poderoso! O teu trono está no alto dos céus, e o teu poder, bondade e misericórdia estendem-se sobre todos os habitantes da terra; e, por seres misericordioso, jamais permitirás que pereçam aqueles que vêm a ti!»"
+        },
+        "fr": {
+          "lit": "Et il arriva que lorsque mon père eut lu et vu beaucoup de choses grandes et merveilleuses, il s'exclama devant le Seigneur en disant beaucoup de choses, telles que : Grandes et merveilleuses sont tes œuvres, ô Seigneur Dieu Tout-Puissant ! Ton trône est élevé dans les cieux, et ta puissance, et ta bonté, et ta miséricorde s'étendent sur tous les habitants de la terre, et, parce que tu es miséricordieux, tu ne permettras pas que périssent ceux qui viennent à toi !",
+          "dyn": "Lorsque mon père eut lu et contemplé tant de choses grandes et merveilleuses, il s'écria devant le Seigneur : « Grandes et merveilleuses sont tes œuvres, ô Seigneur Dieu Tout-Puissant ! Ton trône s'élève au plus haut des cieux, et ta puissance, ta bonté et ta miséricorde embrassent tous les habitants de la terre ; et parce que tu es compatissant, tu ne laisseras jamais périr ceux qui viennent à toi ! »"
+        },
+        "it": {
+          "lit": "E avvenne che quando mio padre ebbe letto e veduto molte cose grandi e meravigliose, esclamò molte cose al Signore, quali: Grandi e meravigliose sono le tue opere, o Signore Dio Onnipotente! Il tuo trono è alto nei cieli, e il tuo potere, e bontà, e misericordia sono sopra tutti gli abitanti della terra, e, poiché sei misericordioso, non permetterai che periscano coloro che vengono a te!",
+          "dyn": "Quando mio padre ebbe letto e contemplato tante cose grandi e meravigliose, esclamò verso il Signore: «Grandi e meravigliose sono le tue opere, o Signore Dio Onnipotente! Il tuo trono è elevato nei cieli, e la tua potenza, bontà e misericordia si estendono su tutti gli abitanti della terra; e poiché sei misericordioso, non permetterai che periscano quanti vengono a te!»"
+        },
+        "de": {
+          "lit": "Und es begab sich, als mein Vater viele große und wunderbare Dinge gelesen und gesehen hatte, rief er vieles zum Herrn aus, wie: Groß und wunderbar sind deine Werke, o Herr, allmächtiger Gott! Dein Thron ist hoch in den Himmeln, und deine Macht und Güte und Barmherzigkeit sind über allen Bewohnern der Erde, und weil du barmherzig bist, wirst du nicht zulassen, dass jene zugrunde gehen, die zu dir kommen!",
+          "dyn": "Als mein Vater so viele große und wunderbare Dinge gelesen und geschaut hatte, rief er voller Ehrfurcht zum Herrn: »Groß und wunderbar sind deine Werke, o Herr, allmächtiger Gott! Dein Thron steht hoch in den Himmeln, und deine Macht, Güte und Barmherzigkeit walten über allen Bewohnern der Erde; und weil du barmherzig bist, wirst du niemals zulassen, dass jene verloren gehen, die zu dir kommen!«"
+        }
+      }
+    },
+    {
+      "v": 15,
+      "en": "And after this manner was the language of my father in the praising of his God; for his soul did rejoice, and his whole heart was filled, because of the things which he had seen, yea, which the Lord had shown unto him.",
+      "breakAfter": true,
+      "translations": {
+        "en": {
+          "dyn": "That is how my father praised his God. His soul was filled with joy, and his whole heart overflowed because of what the Lord had shown him."
+        },
+        "es": {
+          "lit": "Y de esta manera era el lenguaje de mi padre al alabar a su Dios; porque su alma se regocijaba, y todo su corazón estaba lleno, a causa de las cosas que había visto, sí, que el Señor le había mostrado.",
+          "dyn": "Así se expresaba mi padre al alabar a su Dios, pues su alma rebosaba de alegría y su corazón estaba colmado por todo lo que el Señor le había permitido ver."
+        },
+        "pt": {
+          "lit": "E desta maneira era a linguagem de meu pai ao louvar a seu Deus; pois sua alma se regozijava, e todo o seu coração estava cheio, por causa das coisas que havia visto, sim, que o Senhor lhe havia mostrado.",
+          "dyn": "Era assim que meu pai se expressava ao louvar a seu Deus, pois sua alma se alegrava e todo o seu coração transbordava por causa das coisas que o Senhor lhe havia mostrado."
+        },
+        "fr": {
+          "lit": "Et tel était le langage de mon père lorsqu'il louait son Dieu ; car son âme se réjouissait, et tout son cœur était rempli, à cause des choses qu'il avait vues, oui, que le Seigneur lui avait montrées.",
+          "dyn": "Telles étaient les paroles de mon père lorsqu'il louait son Dieu, car son âme exultait de joie et tout son cœur était comblé par tout ce que le Seigneur lui avait révélé."
+        },
+        "it": {
+          "lit": "E di questo tenore era il linguaggio di mio padre nel lodare il suo Dio; poiché la sua anima gioiva, e tutto il suo cuore era colmo, a motivo delle cose che aveva veduto, sì, che il Signore gli aveva mostrato.",
+          "dyn": "Questo era il linguaggio di mio padre nel lodare il suo Dio, poiché la sua anima esultava e tutto il suo cuore era colmo per ciò che il Signore gli aveva mostrato."
+        },
+        "de": {
+          "lit": "Und von dieser Art war die Sprache meines Vaters beim Preisen seines Gottes; denn seine Seele freute sich, und sein ganzes Herz war erfüllt wegen der Dinge, die er gesehen hatte, ja, die der Herr ihm gezeigt hatte.",
+          "dyn": "So klangen die Worte meines Vaters, als er seinen Gott pries; denn seine Seele jubelte und sein ganzes Herz war erfüllt von all dem, was der Herr ihm gezeigt hatte."
+        }
+      }
+    },
+    {
+      "v": 16,
+      "en": "And now I, Nephi, do not make a full account of the things which my father hath written, for he hath written many things which he saw in visions and in dreams; and he also hath written many things which he prophesied and spake unto his children, of which I shall not make a full account.",
+      "translations": {
+        "en": {
+          "dyn": "Now I, Nephi, am not going to give a full account of everything my father wrote. He recorded many things he saw in visions and dreams, as well as many prophecies and teachings he gave to his children, which I will not cover in full here."
+        },
+        "es": {
+          "lit": "Y ahora bien, yo, Nefi, no hago un relato completo de las cosas que mi padre ha escrito, porque ha escrito muchas cosas que vio en visiones y en sueños; y también ha escrito muchas cosas que profetizó y habló a sus hijos, de las cuales no haré un relato completo.",
+          "dyn": "Ahora bien, yo, Nefi, no voy a incluir aquí un resumen completo de todo lo que escribió mi padre, porque él anotó muchísimas experiencias que tuvo en visiones y sueños, además de muchas profecías y consejos que dio a sus hijos, que no detallaré por extenso."
+        },
+        "pt": {
+          "lit": "E agora eu, Néfi, não faço um relato completo das coisas que meu pai escreveu, pois ele escreveu muitas coisas que viu em visões e em sonhos; e também escreveu muitas coisas que profetizou e falou a seus filhos, das quais não farei um relato completo.",
+          "dyn": "Agora eu, Néfi, não faço um relato completo de tudo o que meu pai escreveu, pois ele registrou muitas coisas que viu em visões e sonhos, além de muitas profecias e palavras dirigidas aos seus filhos, que não relatarei por inteiro."
+        },
+        "fr": {
+          "lit": "Et maintenant, moi, Néphi, je ne fais pas un récit complet des choses que mon père a écrites, car il a écrit beaucoup de choses qu'il a vues en visions et en songes ; et il a aussi écrit beaucoup de choses qu'il a prophétisées et dites à ses enfants, dont je ne ferai pas un récit complet.",
+          "dyn": "Or moi, Néphi, je ne donne pas ici un compte rendu intégral de tout ce que mon père a écrit, car il a consigné bien des choses vues en visions et en songes, ainsi que de nombreuses prophéties et paroles adressées à ses enfants, que je ne rapporterai pas en entier."
+        },
+        "it": {
+          "lit": "E ora io, Nefi, non faccio un resoconto completo delle cose che mio padre ha scritto, poiché egli ha scritto molte cose che vide in visioni e in sogni; e ha anche scritto molte cose che profetizzò e disse ai suoi figli, delle quali non farò un resoconto completo.",
+          "dyn": "Ora io, Nefi, non faccio un resoconto completo di tutto ciò che mio padre ha scritto, poiché egli annotò molte cose viste in visioni e in sogni, oltre a molte profezie e parole rivolte ai suoi figli, che non riporterò per intero."
+        },
+        "de": {
+          "lit": "Und nun mache ich, Nephi, keinen vollständigen Bericht über die Dinge, die mein Vater geschrieben hat, denn er hat vieles geschrieben, was er in Visionen und in Träumen sah; und er hat auch vieles geschrieben, was er prophezeite und zu seinen Kindern sprach, worüber ich keinen vollständigen Bericht machen werde.",
+          "dyn": "Nun gebe ich, Nephi, keinen vollständigen Bericht über alles wieder, was mein Vater aufgeschrieben hat; denn er hat vieles festgehalten, was er in Visionen und Träumen schaute, und auch vieles, was er prophezeite und zu seinen Kindern sprach, was ich hier nicht ausführlich darlegen werde."
+        }
+      }
+    },
+    {
+      "v": 17,
+      "en": "But I shall make an account of my proceedings in my days. Behold, I make an abridgment of the record of my father, upon plates which I have made with mine own hands; wherefore, after I have abridged the record of my father then will I make an account of mine own life.",
+      "breakAfter": true,
+      "refs": [
+        "titlepage-1:1",
+        "1nephi-1:2"
+      ],
+      "translations": {
+        "en": {
+          "dyn": "Instead, I will write an account of the events of my own life. First, I am making a summary of my father's record on plates that I made with my own hands; once that summary is finished, I will tell my own story."
+        },
+        "es": {
+          "lit": "Mas haré un relato de mis hechos en mis días. He aquí, hago un compendio de los anales de mi padre sobre planchas que he hecho con mis propias manos; por tanto, después que haya compendiado los anales de mi padre, entonces haré un relato de mi propia vida.",
+          "dyn": "Más bien voy a escribir la historia de lo que sucedió en mi tiempo. Primero hago un resumen de los registros de mi padre sobre estas planchas que fabriqué con mis propias manos; y una vez terminado ese resumen, relataré los sucesos de mi propia vida."
+        },
+        "pt": {
+          "lit": "Mas farei um relato de meus feitos em meus dias. Eis que faço um resumo do registro de meu pai, sobre placas que fiz com minhas próprias mãos; portanto, depois de ter resumido o registro de meu pai, então farei um relato de minha própria vida.",
+          "dyn": "Mas farei um relato dos acontecimentos dos meus dias. Eis que faço um resumo dos registros de meu pai em placas que fabriquei com minhas próprias mãos; portanto, depois de resumir os registros de meu pai, escreverei o relato da minha própria vida."
+        },
+        "fr": {
+          "lit": "Mais je ferai le récit de mes actes durant mes jours. Voici, je fais un abrégé des annales de mon père sur des plaques que j'ai fabriquées de mes propres mains ; c'est pourquoi, après avoir abrégé les annales de mon père, je ferai alors le récit de ma propre vie.",
+          "dyn": "Mais je vais relater les événements de ma propre époque. Je rédige d'abord un résumé des annales de mon père sur des plaques que j'ai fabriquées de mes propres mains ; puis, une fois ce résumé achevé, j'écrirai le récit de ma propre vie."
+        },
+        "it": {
+          "lit": "Ma farò un resoconto dei miei atti nei miei giorni. Ecco, faccio un compendio degli annali di mio padre su tavole che ho fabbricato con le mie proprie mani; pertanto, dopo aver compendiato gli annali di mio padre, allora farò un resoconto della mia propria vita.",
+          "dyn": "Piuttosto scriverò la storia degli eventi dei miei giorni. Ecco, faccio un riassunto degli annali di mio padre su tavole che ho realizzato con le mie stesse mani; perciò, dopo aver riassunto gli annali di mio padre, narrerò la mia stessa vita."
+        },
+        "de": {
+          "lit": "Sondern ich werde einen Bericht über meine Begebenheiten in meinen Tagen machen. Siehe, ich mache einen Auszug aus dem Bericht meines Vaters auf Platten, die ich mit meinen eigenen Händen gemacht habe; darum werde ich, nachdem ich den Bericht meines Vaters gekürzt habe, einen Bericht über mein eigenes Leben machen.",
+          "dyn": "Vielmehr werde ich über die Ereignisse meiner eigenen Tage berichten. Siehe, ich verfasse eine Zusammenfassung der Aufzeichnungen meines Vaters auf Platten, die ich mit eigenen Händen angefertigt habe; und sobald ich den Bericht meines Vaters zusammengefasst habe, werde ich mein eigenes Leben beschreiben."
+        }
+      }
+    },
+    {
+      "v": 18,
+      "en": "Therefore, I would that ye should know, that after the Lord had shown so many marvelous things unto my father, Lehi, yea, concerning the destruction of Jerusalem, behold he went forth among the people, and began to prophesy and to declare unto them concerning the things which he had both seen and heard.",
+      "translations": {
+        "en": {
+          "dyn": "So I want you to know that after the Lord showed my father, Lehi, all those astonishing things about the destruction of Jerusalem, he went out among the people and began to prophesy and openly declare everything he had seen and heard."
+        },
+        "es": {
+          "lit": "Por tanto, quisiera que supieseis que después que el Señor hubo mostrado tantas cosas maravillosas a mi padre Lehi, sí, acerca de la destrucción de Jerusalén, he aquí que salió entre el pueblo y comenzó a profetizar y a declararles acerca de las cosas que había visto y oído.",
+          "dyn": "Quiero que sepan, pues, que después de que el Señor le mostró a mi padre Lehi tantas revelaciones asombrosas sobre la destrucción de Jerusalén, él salió en medio de la gente y comenzó a profetizar y anunciar abiertamente todo lo que había visto y escuchado."
+        },
+        "pt": {
+          "lit": "Portanto, quisera que soubésseis que, depois de o Senhor ter mostrado tantas coisas maravilhosas a meu pai, Leí, sim, acerca da destruição de Jerusalém, eis que ele saiu entre o povo e começou a profetizar e a declarar-lhes acerca das coisas que tinha visto e ouvido.",
+          "dyn": "Quero que saibam, portanto, que depois que o Senhor mostrou a meu pai, Leí, tantas coisas maravilhosas sobre a destruição de Jerusalém, ele saiu entre o povo e começou a profetizar e a anunciar tudo o que havia visto e ouvido."
+        },
+        "fr": {
+          "lit": "C'est pourquoi je voudrais que vous sachiez qu'après que le Seigneur eut montré tant de choses merveilleuses à mon père, Léhi, oui, concernant la destruction de Jérusalem, voici, il s'en alla parmi le peuple et commença à prophétiser et à leur déclarer les choses qu'il avait vues et entendues.",
+          "dyn": "Je veux donc que vous sachiez qu'après que le Seigneur eut révélé tant de choses merveilleuses à mon père, Léhi, au sujet de la destruction de Jérusalem, celui-ci alla parmi le peuple et se mit à prophétiser et à leur annoncer tout ce qu'il avait vu et entendu."
+        },
+        "it": {
+          "lit": "Pertanto, vorrei che sapeste che dopo che il Signore ebbe mostrato tante cose meravigliose a mio padre, Lehi, sì, riguardo alla distruzione di Gerusalemme, ecco, egli andò tra il popolo e cominciò a profetizzare e a dichiarare loro le cose che aveva veduto e udito.",
+          "dyn": "Vorrei dunque che sapeste che, dopo che il Signore ebbe mostrato tante cose meravigliose a mio padre, Lehi, riguardo alla distruzione di Gerusalemme, egli uscì in mezzo alla gente e cominciò a profetizzare e ad annunciare loro ciò che aveva visto e udito."
+        },
+        "de": {
+          "lit": "Darum möchte ich, dass ihr wisst, nachdem der Herr meinem Vater Lehi so viele wunderbare Dinge gezeigt hatte, ja, über die Zerstörung Jerusalems, siehe, da ging er unter das Volk hinaus und fing an zu prophezeien und ihnen die Dinge zu verkünden, die er sowohl gesehen als auch gehört hatte.",
+          "dyn": "Darum sollt ihr wissen: Nachdem der Herr meinem Vater Lehi so viele wunderbare Dinge über die Zerstörung Jerusalems gezeigt hatte, trat er unter das Volk und begann zu prophezeien und ihnen alles zu verkünden, was er gesehen und gehört hatte."
+        }
+      }
+    },
+    {
+      "v": 19,
+      "en": "And it came to pass that the Jews did mock him because of the things which he testified of them; for he truly testified of their wickedness and their abominations; and he testified that the things which he saw and heard, and also the things which he read in the book, manifested plainly of the coming of the Messiah, and also the redemption of the world.",
+      "refs": [
+        "titlepage-1:3",
+        "1nephi-1:9"
+      ],
+      "translations": {
+        "en": {
+          "dyn": "The people of Jerusalem mocked him because of what he testified about them, since he plainly called out their wickedness and sins. He also testified that what he had seen, heard, and read in the book clearly pointed to the coming of the Messiah and the redemption of the world."
+        },
+        "es": {
+          "lit": "Y aconteció que los judíos se burlaron de él a causa de las cosas que testificó de ellos; porque verdaderamente testificó de su iniquidad y sus abominaciones; y testificó que las cosas que vio y oyó, y también las cosas que leyó en el libro, manifestaban claramente la venida del Mesías, y también la redención del mundo.",
+          "dyn": "Pero los habitantes de Jerusalén se burlaron de él por lo que denunciaba acerca de ellos, ya que señalaba sin rodeos su maldad y sus pecados; además, testificaba que todo lo que había visto, oído y leído en aquel libro anunciaba con total claridad la venida del Mesías y la redención de la humanidad."
+        },
+        "pt": {
+          "lit": "E aconteceu que os judeus zombaram dele por causa das coisas que testificou a respeito deles; pois verdadeiramente testificou de sua iniquidade e de suas abominações; e testificou que as coisas que viu e ouviu, e também as coisas que leu no livro, manifestavam claramente a vinda do Messias e também a redenção do mundo.",
+          "dyn": "E aconteceu que os judeus zombaram dele por causa do que testificou a respeito deles, pois denunciava abertamente sua maldade e suas abominações; e testificou que tudo o que havia visto, ouvido e lido no livro anunciava claramente a vinda do Messias e também a redenção do mundo."
+        },
+        "fr": {
+          "lit": "Et il arriva que les Juifs se moquèrent de lui à cause des choses dont il témoignait à leur sujet ; car il témoigna véritablement de leur iniquité et de leurs abominations ; et il témoigna que les choses qu'il avait vues et entendues, et aussi les choses qu'il avait lues dans le livre, manifestaient clairement la venue du Messie, et aussi la rédemption du monde.",
+          "dyn": "Mais les Juifs se moquèrent de lui à cause de ce qu'il attestait à leur sujet, car il dénonçait sans détour leur méchanceté et leurs abominations ; et il témoignait que ce qu'il avait vu, entendu et lu dans le livre annonçait clairement la venue du Messie ainsi que la rédemption du monde."
+        },
+        "it": {
+          "lit": "E avvenne che i Giudei lo schernirono a motivo delle cose che egli testimoniò di loro; poiché testimoniò veracemente della loro iniquità e delle loro abominazioni; e testimoniò che le cose che aveva veduto e udito, e anche le cose che aveva letto nel libro, manifestavano chiaramente la venuta del Messia, e anche la redenzione del mondo.",
+          "dyn": "Ma i Giudei lo derisero per ciò che testimoniava sul loro conto, poiché denunciava apertamente la loro malvagità e le loro abominazioni; e testimoniava che ciò che aveva visto, udito e letto nel libro annunciava con chiarezza la venuta del Messia e anche la redenzione del mondo."
+        },
+        "de": {
+          "lit": "Und es begab sich, dass die Juden seiner spotteten wegen der Dinge, die er über sie bezeugte; denn er bezeugte wahrhaftig ihre Übeltaten und ihre Gräuel; und er bezeugte, dass die Dinge, die er sah und hörte, und auch die Dinge, die er in dem Buch las, deutlich das Kommen des Messias und auch die Erlösung der Welt kundtaten.",
+          "dyn": "Doch die Juden verspotteten ihn wegen dessen, was er über sie bezeugte, denn er prangerte ihre Bosheit und ihre Gräueltaten ungeschminkt an; und er bezeugte, dass alles, was er gesehen, gehört und in dem Buch gelesen hatte, unmissverständlich das Kommen des Messias sowie die Erlösung der Welt ankündigte."
+        }
+      }
+    },
+    {
+      "v": 20,
+      "en": "And when the Jews heard these things they were angry with him; yea, even as with the prophets of old, whom they had cast out, and stoned, and slain; and they also sought his life, that they might take it away. But behold, I, Nephi, will show unto you that the tender mercies of the Lord are over all those whom he hath chosen, because of their faith, to make them mighty even unto the power of deliverance.",
+      "breakAfter": true,
+      "refs": [
+        "1nephi-2:1",
+        "1nephi-2:13",
+        "1nephi-2:19"
+      ],
+      "inlineRefs": [
+        {
+          "en": "sought his life",
+          "enDyn": "tried to take his life",
+          "es": {
+            "lit": "buscaron su vida",
+            "dyn": "buscar la manera de quitarle la vida"
+          },
+          "pt": {
+            "lit": "buscaram a sua vida",
+            "dyn": "procurar tirar-lhe a vida"
+          },
+          "fr": {
+            "lit": "cherchèrent aussi sa vie",
+            "dyn": "cherchèrent eux aussi à lui ôter la vie"
+          },
+          "it": {
+            "lit": "cercarono anche la sua vita",
+            "dyn": "cercarono anche di togliergli la vita"
+          },
+          "de": {
+            "lit": "trachteten ihm auch nach dem Leben",
+            "dyn": "trachteten ihm nach dem Leben"
+          },
+          "refs": [
+            "1nephi-2:1",
+            "1nephi-2:13"
+          ]
+        },
+        {
+          "en": "tender mercies of the Lord",
+          "enDyn": "tender mercies of the Lord",
+          "es": {
+            "lit": "entrañables misericordias del Señor",
+            "dyn": "tiernas misericordias del Señor"
+          },
+          "pt": {
+            "lit": "ternas misericórdias do Senhor",
+            "dyn": "ternas misericórdias do Senhor"
+          },
+          "fr": {
+            "lit": "tendres miséricordes du Seigneur",
+            "dyn": "tendres miséricordes du Seigneur"
+          },
+          "it": {
+            "lit": "tenere misericordie del Signore",
+            "dyn": "tenere misericordie del Signore"
+          },
+          "de": {
+            "lit": "liebevolle Barmherzigkeit des Herrn",
+            "dyn": "liebevolle Barmherzigkeit des Herrn"
+          },
+          "refs": [
+            "1nephi-1:14",
+            "1nephi-2:19"
+          ]
+        }
+      ],
+      "translations": {
+        "en": {
+          "dyn": "When the people heard this, they grew furious with him—just as they had with the earlier prophets whom they drove out, stoned, and killed—and they tried to take his life. But I, Nephi, will show you that the tender mercies of the Lord rest on all those he has chosen because of their faith, making them strong enough to be delivered.",
+          "note": "Thesis statement of 1 Nephi: 'the tender mercies of the Lord... to make them mighty even unto the power of deliverance'."
+        },
+        "es": {
+          "lit": "Y cuando los judíos oyeron estas cosas, se enojaron con él; sí, tal como con los profetas de la antigüedad, a quienes habían echado fuera, y apedreado, y matado; y también buscaron su vida para quitársela. Mas he aquí, yo, Nefi, os mostraré que las entrañables misericordias del Señor están sobre todos aquellos a quienes él ha escogido, a causa de su fe, para hacerlos poderosos hasta tener el poder de liberación.",
+          "dyn": "Al oír estas palabras, los judíos se enfurecieron contra él, tal como habían hecho con los antiguos profetas a quienes expulsaron, apedrearon y mataron; y empezaron a buscar la manera de quitarle la vida. Sin embargo, yo, Nefi, les demostraré que las tiernas misericordias del Señor acompañan a todos los que él elige por su fe, haciéndolos fuertes al punto de darles el poder de ser librados.",
+          "note": "Cláusula tesis de todo el libro de 1 Nefi: 'the tender mercies of the Lord... to make them mighty even unto the power of deliverance'."
+        },
+        "pt": {
+          "lit": "E quando os judeus ouviram estas coisas, iraram-se contra ele; sim, tal como com os profetas da antiguidade, a quem haviam expulsado, e apedrejado, e matado; e também buscaram a sua vida para tirar-lha. Mas eis que eu, Néfi, vos mostrarei que as ternas misericórdias do Senhor estão sobre todos aqueles a quem ele escolheu, por causa de sua fé, para torná-los poderosos até o poder de libertação.",
+          "dyn": "Ao ouvirem essas palavras, os judeus ficaram furiosos com ele, exatamente como haviam feito com os antigos profetas, a quem expulsaram, apedrejaram e mataram; e passaram a procurar tirar-lhe a vida. Mas eis que eu, Néfi, mostrarei a vocês que as ternas misericórdias do Senhor acompanham todos aqueles que ele escolhe por causa de sua fé, tornando-os fortes até alcançarem o poder de libertação.",
+          "note": "Tese de 1 Néfi: «as ternas misericórdias do Senhor... para torná-los poderosos até o poder de libertação»."
+        },
+        "fr": {
+          "lit": "Et lorsque les Juifs entendirent ces choses, ils furent irrités contre lui ; oui, tout comme envers les prophètes d'autrefois, qu'ils avaient chassés, et lapidés, et tués ; et ils cherchèrent aussi sa vie, afin de la lui ôter. Mais voici, moi, Néphi, je vous montrerai que les tendres miséricordes du Seigneur sont sur tous ceux qu'il a choisis, à cause de leur foi, pour les rendre puissants jusqu'au pouvoir de délivrance.",
+          "dyn": "En entendant ces paroles, les Juifs s'emportèrent contre lui, tout comme envers les prophètes d'autrefois qu'ils avaient chassés, lapidés et tués ; et ils cherchèrent eux aussi à lui ôter la vie. Mais moi, Néphi, je vais vous montrer que les tendres miséricordes du Seigneur reposent sur tous ceux qu'il a choisis en raison de leur foi, afin de les rendre forts jusqu'à leur donner le pouvoir d'être délivrés.",
+          "note": "Thèse de 1 Néphi : « les tendres miséricordes du Seigneur... jusqu'au pouvoir de délivrance »."
+        },
+        "it": {
+          "lit": "E quando i Giudei udirono queste cose, si adirarono con lui; sì, proprio come con i profeti antichi, che avevano scacciato, e lapidato, e ucciso; e cercarono anche la sua vita, per togliergliela. Ma ecco, io, Nefi, vi mostrerò che le tenere misericordie del Signore sono sopra tutti coloro che egli ha scelto, a motivo della loro fede, per renderli potenti fino al potere di liberazione.",
+          "dyn": "Quando i Giudei udirono queste parole, si infuriarono contro di lui, proprio come avevano fatto con gli antichi profeti che avevano cacciato, lapidato e ucciso; e cercarono anche di togliergli la vita. Ma ecco, io, Nefi, vi dimostrerò che le tenere misericordie del Signore vegliano su tutti coloro che egli ha scelto per la loro fede, rendendoli forti fino al potere della liberazione.",
+          "note": "Tesi di 1 Nefi: «le tenere misericordie del Signore... fino al potere di liberazione»."
+        },
+        "de": {
+          "lit": "Und als die Juden diese Dinge hörten, wurden sie zornig auf ihn; ja, ebenso wie auf die Propheten vor alters, die sie hinausgeworfen und gesteinigt und getötet hatten; und sie trachteten ihm auch nach dem Leben, um es ihm zu nehmen. Doch siehe, ich, Nephi, werde euch zeigen, dass die liebevolle Barmherzigkeit des Herrn über allen waltet, die er erwählt hat, um ihres Glaubens willen, um sie mächtig zu machen bis hin zur Macht der Befreiung.",
+          "dyn": "Als die Juden dies hörten, wurden sie zornig auf ihn, genau wie einst auf die alten Propheten, die sie hinausgeworfen, gesteinigt und getötet hatten; und sie trachteten ihm nach dem Leben, um ihn umzubringen. Doch siehe, ich, Nephi, werde euch zeigen, dass die liebevolle Barmherzigkeit des Herrn über allen ruht, die er wegen ihres Glaubens erwählt hat, um sie stark zu machen bis hin zur Kraft der Errettung.",
+          "note": "Leitgedanke von 1 Nephi: «die liebevolle Barmherzigkeit des Herrn... bis hin zur Macht der Befreiung»."
+        }
+      }
+    }
+  ]
+}

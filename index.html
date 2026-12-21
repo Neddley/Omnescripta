@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Omnescripta — Todas las Escrituras, en lenguaje moderno</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./assets/css/tokens.css" />
+  <link rel="stylesheet" href="./assets/css/app.css" />
+
+</head>
+<body class="theme-light min-h-screen flex flex-col">
+
+  <!-- Barra de progreso de lectura -->
+  <div class="reading-progress-track" aria-hidden="true">
+    <div id="readingProgressBar" class="reading-progress-fill"></div>
+  </div>
+
+  <!-- Encabezado Fijo Compacto -->
+  <header id="mainAppHeader" class="app-header sticky top-0 z-40 px-3 sm:px-6 py-2.5 shadow-sm">
+    <div class="max-w-7xl mx-auto">
+      <!-- Fila 1: Marca, Concordancias, Idioma y Botón Desplegable Móvil -->
+      <div class="flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
+        <div class="flex items-center gap-2.5 min-w-0 flex-1">
+          <!-- Logo Liahona (esfera de bronce de curiosa hechura con husos) -->
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded-xl shadow-sm shrink-0 border border-amber-500/40 bg-gradient-to-br from-amber-50 via-amber-100 to-amber-200 dark:from-slate-800 dark:via-slate-800 dark:to-amber-950/60" title="Omnescripta — Liahona" role="img" aria-label="Logo Liahona">
+            <svg viewBox="0 0 64 64" class="w-7 h-7" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <defs>
+                <radialGradient id="liahonaBrass" cx="35%" cy="30%" r="70%">
+                  <stop offset="0%" stop-color="#fde68a" />
+                  <stop offset="50%" stop-color="#d97706" />
+                  <stop offset="100%" stop-color="#78350f" />
+                </radialGradient>
+                <linearGradient id="liahonaRing" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#fef3c7" />
+                  <stop offset="50%" stop-color="#b45309" />
+                  <stop offset="100%" stop-color="#451a03" />
+                </linearGradient>
+              </defs>
+              <!-- Esfera exterior de bronce -->
+              <circle cx="32" cy="32" r="26" fill="url(#liahonaBrass)" stroke="url(#liahonaRing)" stroke-width="2.5" />
+              <!-- Anillos ornamentales -->
+              <circle cx="32" cy="32" r="20.5" stroke="#fef3c7" stroke-width="1.2" stroke-opacity="0.85" />
+              <ellipse cx="32" cy="32" rx="20.5" ry="9" stroke="#fef3c7" stroke-width="1" stroke-opacity="0.7" transform="rotate(-25 32 32)" />
+              <ellipse cx="32" cy="32" rx="20.5" ry="9" stroke="#78350f" stroke-width="1" stroke-opacity="0.45" transform="rotate(25 32 32)" />
+              <!-- Banda divisoria central -->
+              <path d="M8.5 32 H55.5" stroke="#fef3c7" stroke-width="1.2" stroke-opacity="0.75" />
+              <!-- Puntos cardinales sutiles -->
+              <circle cx="32" cy="11.5" r="1.5" fill="#fef3c7" />
+              <circle cx="32" cy="52.5" r="1.5" fill="#fef3c7" />
+              <circle cx="11.5" cy="32" r="1.5" fill="#fef3c7" />
+              <circle cx="52.5" cy="32" r="1.5" fill="#fef3c7" />
+              <!-- Apertura circular interior (ventana) -->
+              <circle cx="32" cy="32" r="11" fill="#1e293b" fill-opacity="0.82" stroke="#fde68a" stroke-width="1.6" />
+              <!-- Dos husos indicadores (Liahona) -->
+              <polygon points="32,22 34.4,32 32,33.5 29.6,32" fill="#fde68a" />
+              <polygon points="32,33.5 34.4,32 32,42 29.6,32" fill="#92400e" />
+              <polygon points="23.5,27.5 32.5,31.2 31.5,33.2" fill="#fcd34d" fill-opacity="0.85" />
+              <!-- Eje central -->
+              <circle cx="32" cy="32" r="2.2" fill="#fef3c7" stroke="#78350f" stroke-width="0.9" />
+            </svg>
+          </span>
+          <div class="hidden sm:block min-w-0 truncate">
+            <h1 id="ui-app-title" class="text-sm sm:text-base font-bold tracking-tight truncate">Omnescripta</h1>
+            <p id="ui-app-subtitle" class="text-xs opacity-75 truncate">Todas las Escrituras, en lenguaje moderno</p>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-end gap-1.5 sm:gap-2 shrink-0 max-w-full">
+          <!-- Herramientas de estudio (visibles en escritorio >=1024px; en móvil viven en la barra secundaria) -->
+          <div class="hidden lg:flex items-center gap-2">
+            <button id="btnOpenBookmarks" type="button" title="Marcadores" aria-label="Marcadores" class="min-h-[40px] px-2.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium subtle-box hover:opacity-90 flex items-center gap-1.5 whitespace-nowrap shrink-0 cursor-pointer">
+              <span aria-hidden="true">🔖</span>
+              <span id="ui-bookmarks-btn">Marcadores</span>
+              <span id="bookmarksCountBadge" class="text-[10px] px-1.5 py-0.2 rounded-full font-bold" style="background-color: var(--accent-soft); color: var(--accent);">0</span>
+            </button>
+
+            <button id="btnToggleAudio" type="button" title="Escuchar capítulo" aria-label="Escuchar capítulo" class="min-h-[40px] px-2.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium subtle-box hover:opacity-90 flex items-center gap-1.5 whitespace-nowrap shrink-0 cursor-pointer">
+              <span id="audioBtnIcon" aria-hidden="true">🔊</span>
+              <span id="ui-audio-btn">Escuchar</span>
+            </button>
+
+            <button id="btnOpenConcIndex" type="button" title="Concordancias" aria-label="Concordancias" class="min-h-[40px] px-2.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium subtle-box hover:opacity-90 flex items-center gap-1.5 whitespace-nowrap shrink-0 cursor-pointer">
+              <span aria-hidden="true">📖</span>
+              <span id="ui-conc-btn">Concordancias</span>
+            </button>
+          </div>
+
+          <!-- Botón Buscador Global (siempre accesible en 1 toque) -->
+          <button id="btnOpenSearch" type="button" title="Buscar" aria-label="Buscar" class="min-w-[44px] min-h-[44px] lg:min-w-0 lg:min-h-[40px] px-2.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium subtle-box hover:opacity-90 flex items-center justify-center gap-1.5 whitespace-nowrap shrink-0 cursor-pointer">
+            <span aria-hidden="true">🔍</span>
+            <span id="ui-search-btn" class="hidden sm:inline">Buscar</span>
+          </button>
+
+          <!-- Selector de Idioma EN + FIGS + PT -->
+          <select id="langSelector" aria-label="Idioma" class="custom-select min-h-[44px] lg:min-h-[40px] rounded-lg px-2 py-1.5 text-xs sm:text-sm font-semibold cursor-pointer">
+            <option value="en">EN • English</option>
+            <option value="es">ES • Español</option>
+            <option value="pt">PT • Português</option>
+            <option value="fr">FR • Français</option>
+            <option value="it">IT • Italiano</option>
+            <option value="de">DE • Deutsch</option>
+          </select>
+
+          <!-- Botón Opciones (solo visible hasta 1024px) -->
+          <button id="btnToggleDrawer" type="button" aria-expanded="false" aria-controls="controlsDrawer" class="lg:hidden relative min-h-[44px] px-3 py-1.5 rounded-lg text-xs font-semibold bg-blue-600 text-white flex items-center gap-1 cursor-pointer">
+            <span id="ui-options-btn">Opciones</span>
+            <span id="drawerChevron" class="text-[10px]">▼</span>
+            <span id="drawerFilterDot" class="hidden absolute -top-1 -right-1 w-2.5 h-2.5 rounded-full bg-amber-400 border border-white"></span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Fila 2: Filtro por Obra/Volumen, Libro y Capítulo -->
+      <div id="navSelectorsRow" class="mt-2 grid grid-cols-1 sm:grid-cols-3 gap-2">
+        <select id="volumeSelector" aria-label="Volumen" class="custom-select rounded-lg px-2.5 py-1.5 text-xs sm:text-sm font-semibold w-full truncate cursor-pointer"></select>
+        <select id="bookSelector" aria-label="Libro" class="custom-select rounded-lg px-2.5 py-1.5 text-xs sm:text-sm font-medium w-full truncate cursor-pointer"></select>
+        <select id="chapterSelector" aria-label="Capítulo" class="custom-select rounded-lg px-2.5 py-1.5 text-xs sm:text-sm font-medium w-full truncate cursor-pointer"></select>
+      </div>
+
+      <!-- Cajón Desplegable de Herramientas de Estudio -->
+      <div id="controlsDrawer" class="controls-drawer">
+        <!-- Accesos rápidos en móvil/tablet (<1024px) con área táctil >=44px -->
+        <div class="lg:hidden grid grid-cols-3 gap-1.5 pb-2.5 mb-2 border-b border-slate-200/70 dark:border-slate-700/70">
+          <button id="btnOpenBookmarksMobile" type="button" class="min-h-[44px] px-2 py-1.5 rounded-lg text-xs font-medium subtle-box flex items-center justify-center gap-1.5 cursor-pointer">
+            <span aria-hidden="true">🔖</span>
+            <span id="ui-bookmarks-btn-mob" class="truncate">Marcadores</span>
+            <span id="bookmarksCountBadgeMob" class="text-[10px] px-1.5 rounded-full font-bold" style="background-color: var(--accent-soft); color: var(--accent);">0</span>
+          </button>
+          <button id="btnToggleAudioMobile" type="button" class="min-h-[44px] px-2 py-1.5 rounded-lg text-xs font-medium subtle-box flex items-center justify-center gap-1.5 cursor-pointer">
+            <span id="audioBtnIconMob" aria-hidden="true">🔊</span>
+            <span id="ui-audio-btn-mob" class="truncate">Escuchar</span>
+          </button>
+          <button id="btnOpenConcIndexMobile" type="button" class="min-h-[44px] px-2 py-1.5 rounded-lg text-xs font-medium subtle-box flex items-center justify-center gap-1.5 cursor-pointer">
+            <span aria-hidden="true">📖</span>
+            <span id="ui-conc-btn-mob" class="truncate">Concordancias</span>
+          </button>
+        </div>
+        <div class="controls-bar-inner pt-2.5 mt-2 flex flex-wrap items-center justify-between gap-2.5 text-xs">
+          <!-- Columnas activas y extras (pills) -->
+          <div class="flex flex-wrap items-center gap-1.5 sm:gap-2">
+            <label class="toggle-pill cursor-pointer select-none">
+              <input type="checkbox" id="chkColEn" checked class="sr-only" />
+              <span class="pill-face">
+                <span class="pill-dot" aria-hidden="true"></span>
+                <span id="ui-chk-en">Original (1920)</span>
+              </span>
+            </label>
+            <label id="wrapChkColLit" class="toggle-pill cursor-pointer select-none">
+              <input type="checkbox" id="chkColLit" checked class="sr-only" />
+              <span class="pill-face">
+                <span class="pill-dot" aria-hidden="true"></span>
+                <span id="ui-chk-lit">Literal</span>
+              </span>
+            </label>
+            <label class="toggle-pill cursor-pointer select-none">
+              <input type="checkbox" id="chkColDyn" checked class="sr-only" />
+              <span class="pill-face">
+                <span class="pill-dot" aria-hidden="true"></span>
+                <span id="ui-chk-dyn">Dinámica</span>
+              </span>
+            </label>
+
+            <span class="toolbar-divider hidden sm:inline-block mx-0.5" aria-hidden="true"></span>
+
+            <label class="toggle-pill cursor-pointer select-none">
+              <input type="checkbox" id="chkNotes" checked class="sr-only" />
+              <span class="pill-face">
+                <span class="pill-dot" aria-hidden="true"></span>
+                <span id="ui-chk-notes">Notas</span>
+              </span>
+            </label>
+            <label class="toggle-pill cursor-pointer select-none">
+              <input type="checkbox" id="chkRefs" checked class="sr-only" />
+              <span class="pill-face">
+                <span class="pill-dot" aria-hidden="true"></span>
+                <span id="ui-chk-refs">Referencias</span>
+              </span>
+            </label>
+            <label class="toggle-pill cursor-pointer select-none">
+              <input type="checkbox" id="chkChanges" checked class="sr-only" />
+              <span class="pill-face">
+                <span class="pill-dot" aria-hidden="true"></span>
+                <span id="ui-chk-changes">Qué cambió</span>
+              </span>
+            </label>
+          </div>
+
+          <!-- Fuente y Tema (controles segmentados) -->
+          <div class="flex flex-wrap items-center gap-2">
+            <div class="segmented-group" role="group" aria-label="Tamaño de texto">
+              <button id="btnFontDec" type="button" class="segmented-btn font-semibold" title="Reducir letra">A-</button>
+              <button id="btnFontInc" type="button" class="segmented-btn font-semibold" title="Aumentar letra">A+</button>
+            </div>
+
+            <div class="segmented-group" role="group" aria-label="Densidad">
+              <button type="button" data-density-btn="comfortable" id="ui-density-comf" class="segmented-btn">Amplio</button>
+              <button type="button" data-density-btn="compact" id="ui-density-comp" class="segmented-btn">Compacto</button>
+            </div>
+
+            <div class="segmented-group" role="group" aria-label="Tema">
+              <button type="button" data-theme-btn="light" id="ui-theme-light" class="segmented-btn">Claro</button>
+              <button type="button" data-theme-btn="sepia" id="ui-theme-sepia" class="segmented-btn">Sepia</button>
+              <button type="button" data-theme-btn="dark" id="ui-theme-dark" class="segmented-btn">Oscuro</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Flechas Flotantes Laterales en Escritorio (>= 1025px) -->
+  <button id="desktopPrevBtn" type="button" class="desktop-nav-arrow desktop-nav-left" aria-label="Anterior">‹</button>
+  <button id="desktopNextBtn" type="button" class="desktop-nav-arrow desktop-nav-right" aria-label="Siguiente">›</button>
+
+  <!-- Área Principal de Lectura (con soporte de gestos táctiles en móvil/tablet) -->
+  <main id="readerTouchArea" class="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-6 lg:px-16 py-5">
+    <!-- Encabezado del Capítulo Actual -->
+    <div class="mb-5 text-center">
+      <div id="resumeReadingWrap" class="mb-2.5 hidden flex justify-center">
+        <button id="btnResumeReading" type="button" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold subtle-box hover:border-blue-500 cursor-pointer transition shadow-2xs">
+          <span aria-hidden="true">↪</span>
+          <span id="ui-resume-label">Continuar lectura:</span>
+          <span id="resumeReadingTarget" style="color: var(--accent-soft-text);"></span>
+        </button>
+      </div>
+      <div class="mb-2 flex items-center justify-center gap-1.5 flex-wrap">
+        <button id="btnOpenChapterMap" type="button" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider cursor-pointer hover:opacity-85 transition" style="background-color: var(--accent-soft); color: var(--accent-soft-text);">
+          <span id="chapterBadge"></span>
+          <span aria-hidden="true" class="text-[10px] opacity-80">▾</span>
+        </button>
+      </div>
+      <h2 id="chapterTitle" class="text-lg sm:text-2xl font-bold max-w-3xl mx-auto leading-snug"></h2>
+      <div class="mt-2 flex items-center justify-center gap-2">
+        <button id="btnToggleChapterRead" type="button" class="read-status-btn px-3 py-1 rounded-full text-xs subtle-box cursor-pointer inline-flex items-center gap-1.5 transition">
+          <span id="readStatusIcon" aria-hidden="true">○</span>
+          <span id="ui-mark-read-btn">Marcar como leído</span>
+        </button>
+      </div>
+      <p id="swipeHintMobile" class="lg:hidden text-[11px] opacity-60 mt-1.5">Desliza ← o → para cambiar de capítulo</p>
+
+      <!-- Selector de modo de vista: Comparativo / Lectura continua -->
+      <div class="mt-4 inline-flex items-center p-1 rounded-xl subtle-box text-xs font-semibold gap-1" role="group" aria-label="Modo de vista">
+        <button id="btnModeCompare" type="button" data-view-mode="compare" class="mode-switch-btn active px-3 py-1.5 rounded-lg cursor-pointer flex items-center gap-1.5">
+          <span aria-hidden="true">▤</span>
+          <span id="ui-mode-compare">Comparativo</span>
+        </button>
+        <button id="btnModeReading" type="button" data-view-mode="reading" class="mode-switch-btn px-3 py-1.5 rounded-lg cursor-pointer flex items-center gap-1.5 opacity-80 hover:opacity-100">
+          <span aria-hidden="true">¶</span>
+          <span id="ui-mode-reading">Lectura continua</span>
+        </button>
+      </div>
+
+      <!-- Tarjeta colapsable de Contexto Histórico -->
+      <div id="chapterContextWrap" class="mt-4 max-w-3xl mx-auto hidden">
+        <details id="chapterContextDetails" class="context-card shadow-2xs">
+          <summary>
+            <span class="flex items-center gap-2">
+              <span aria-hidden="true">🏛️</span>
+              <span id="ui-context-title">Contexto histórico y literario</span>
+            </span>
+            <span class="context-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <div id="chapterContextBody" class="p-4 text-xs sm:text-sm leading-relaxed space-y-3"></div>
+        </details>
+      </div>
+    </div>
+
+    <!-- Encabezados de Columnas en Escritorio -->
+    <div id="columnHeadersGrid" class="hidden md:grid gap-4 mb-3 px-4 py-2.5 rounded-xl subtle-box text-xs font-bold uppercase tracking-wider">
+      <div id="colHeaderEn">Original (English 1920)</div>
+      <div id="colHeaderLit">Traducción Literal</div>
+      <div id="colHeaderDyn">Adaptación Dinámica</div>
+    </div>
+
+    <!-- Barra flotante de reproducción TTS (visible cuando hay audio activo o pausado) -->
+    <div id="ttsControlBar" class="hidden mb-4 max-w-2xl mx-auto px-3.5 py-2 rounded-xl subtle-box shadow-xs flex flex-wrap items-center justify-between gap-2 text-xs">
+      <div class="flex items-center gap-2">
+        <button id="btnAudioPauseResume" type="button" class="min-h-[34px] px-3 py-1 rounded-lg font-semibold bg-blue-600 text-white cursor-pointer flex items-center gap-1.5">
+          <span id="audioPauseIcon" aria-hidden="true">⏸</span>
+          <span id="ui-audio-pause-btn">Pausar</span>
+        </button>
+        <button id="btnAudioBarStop" type="button" class="min-h-[34px] px-2.5 py-1 rounded-lg font-medium custom-select cursor-pointer">
+          <span id="ui-audio-bar-stop">Detener</span>
+        </button>
+        <span id="ttsVerseIndicator" class="font-semibold opacity-80"></span>
+      </div>
+      <div class="segmented-group" role="group" aria-label="Velocidad de lectura">
+        <button type="button" data-tts-rate="0.85" class="segmented-btn font-semibold">0.85×</button>
+        <button type="button" data-tts-rate="1" class="segmented-btn font-semibold">1×</button>
+        <button type="button" data-tts-rate="1.15" class="segmented-btn font-semibold">1.15×</button>
+      </div>
+    </div>
+
+    <!-- Banner de estado de carga/error de datos (preparado para carga modular JSON) -->
+    <div id="dataStatusBanner" class="hidden mb-4 max-w-2xl mx-auto p-4 rounded-2xl verse-card border-amber-500/50 text-center space-y-2.5">
+      <p id="dataStatusMessage" class="text-sm font-medium"></p>
+      <button id="btnRetryDataLoad" type="button" class="min-h-[40px] px-4 py-1.5 rounded-xl text-xs font-semibold bg-blue-600 text-white cursor-pointer">
+        <span id="ui-retry-load-btn">Reintentar</span>
+      </button>
+    </div>
+
+    <!-- Contenedor de Versículos -->
+    <div id="versesContainer" class="space-y-4"></div>
+
+    <!-- Pie de Navegación Contextual del Capítulo -->
+    <nav id="chapterFooterNav" aria-label="Navegación del capítulo" class="mt-8 pt-5 border-t border-slate-200/70 dark:border-slate-700/70 grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+      <button id="footerPrevBtn" type="button" class="min-h-[44px] px-4 py-2.5 rounded-xl subtle-box text-xs sm:text-sm font-semibold flex items-center justify-center sm:justify-start gap-2 cursor-pointer hover:opacity-90 disabled:opacity-40 disabled:cursor-not-allowed transition">
+        <span aria-hidden="true">←</span>
+        <span id="footerPrevLabel" class="truncate">Anterior</span>
+      </button>
+
+      <button id="footerMarkReadBtn" type="button" class="read-status-btn min-h-[44px] px-4 py-2.5 rounded-xl subtle-box text-xs sm:text-sm font-semibold flex items-center justify-center gap-1.5 cursor-pointer hover:opacity-90 transition">
+        <span id="footerReadIcon" aria-hidden="true">○</span>
+        <span id="footerReadLabel">Marcar como leído</span>
+      </button>
+
+      <button id="footerNextBtn" type="button" class="min-h-[44px] px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold flex items-center justify-center sm:justify-end gap-2 cursor-pointer hover:opacity-90 disabled:opacity-40 disabled:cursor-not-allowed transition" style="background-color: var(--accent-soft); color: var(--accent-soft-text);">
+        <span id="footerNextLabel" class="truncate">Siguiente</span>
+        <span aria-hidden="true">→</span>
+      </button>
+    </nav>
+  </main>
+
+  <!-- Pie de Página -->
+  <footer class="py-5 px-4 text-center text-xs opacity-75 border-t border-slate-200/60 dark:border-slate-800 space-y-1.5">
+    <p id="ui-footer-text">Texto base en inglés: Edición de dominio público (1920) • Traducciones comparativas FIGS + PT</p>
+    <p id="ui-footer-disclaimer" class="max-w-3xl mx-auto text-[11px] opacity-85 leading-relaxed">Aviso legal: Omnescripta es un proyecto independiente y gratuito basado en textos en dominio público. No está afiliado, patrocinado ni respaldado por La Iglesia de Jesucristo de los Santos de los Últimos Días.</p>
+  </footer>
+
+  <!-- Toast Flotante -->
+  <div id="toastNotification" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-xl bg-slate-900 text-white text-xs sm:text-sm font-medium shadow-xl opacity-0 pointer-events-none transition-opacity duration-200"></div>
+
+  <!-- Modal 1: Índice Global de Concordancias (Temático y Léxico) -->
+  <div id="conc-index-overlay" role="dialog" aria-modal="true" aria-labelledby="ui-conc-modal-title" class="fixed inset-0 z-50 hidden bg-black/60 backdrop-blur-xs flex items-center justify-center p-3 sm:p-5">
+    <div class="verse-card w-full max-w-3xl max-h-[86vh] rounded-2xl shadow-2xl flex flex-col overflow-hidden">
+      <div class="px-4 sm:px-6 py-3.5 border-b border-slate-200 dark:border-slate-700 flex items-center justify-between gap-2">
+        <div>
+          <h3 id="ui-conc-modal-title" class="text-base sm:text-lg font-bold">Índice de Concordancias</h3>
+          <p id="ui-conc-modal-sub" class="text-xs opacity-75">Explora temas doctrinales, personajes y conceptos clave</p>
+        </div>
+        <button id="btnCloseConcIndex" type="button" aria-label="Cerrar" class="w-10 h-10 rounded-lg subtle-box font-bold cursor-pointer">✕</button>
+      </div>
+
+      <div class="p-3 sm:px-6 border-b border-slate-200 dark:border-slate-700 space-y-2.5">
+        <div class="flex items-center gap-1.5" role="tablist">
+          <button id="btnTabConcordance" type="button" data-conc-tab="concordance" class="conc-tab-btn active" role="tab">
+            <span id="ui-tab-conc">Concordancias</span>
+          </button>
+          <button id="btnTabGlossary" type="button" data-conc-tab="glossary" class="conc-tab-btn" role="tab">
+            <span id="ui-tab-glossary">Glosario de arcaísmos</span>
+          </button>
+        </div>
+        <input id="concSearchInput" type="text" placeholder="Filtrar tema o palabra..." class="w-full custom-select rounded-xl px-3.5 py-2 text-sm" />
+        <div id="concCategoryPills" class="flex flex-wrap gap-1.5 text-xs">
+          <button type="button" data-conc-cat="all" class="conc-cat-btn px-3 py-1 rounded-full font-semibold bg-blue-600 text-white">Todos</button>
+          <button type="button" data-conc-cat="doctrine" class="conc-cat-btn px-3 py-1 rounded-full font-medium subtle-box">Doctrina y Promesas</button>
+          <button type="button" data-conc-cat="people" class="conc-cat-btn px-3 py-1 rounded-full font-medium subtle-box">Personajes</button>
+          <button type="button" data-conc-cat="places" class="conc-cat-btn px-3 py-1 rounded-full font-medium subtle-box">Lugares y Objetos</button>
+        </div>
+      </div>
+
+      <div id="concIndexList" class="p-4 sm:px-6 overflow-y-auto space-y-3 flex-1"></div>
+    </div>
+  </div>
+
+  <!-- Modal: Buscador Global de Texto -->
+  <div id="global-search-overlay" role="dialog" aria-modal="true" aria-labelledby="ui-search-modal-title" class="fixed inset-0 z-50 hidden bg-black/60 backdrop-blur-xs flex items-center justify-center p-3 sm:p-5">
+    <div class="verse-card w-full max-w-3xl max-h-[86vh] rounded-2xl shadow-2xl flex flex-col overflow-hidden">
+      <div class="px-4 sm:px-6 py-3.5 border-b border-slate-200 dark:border-slate-700 flex items-center justify-between gap-2">
+        <div>
+          <h3 id="ui-search-modal-title" class="text-base sm:text-lg font-bold">Buscar en las Escrituras</h3>
+          <p id="ui-search-modal-sub" class="text-xs opacity-75">Encuentra palabras o frases en el texto original y en tu idioma</p>
+        </div>
+        <button id="btnCloseSearchModal" type="button" aria-label="Cerrar" class="w-10 h-10 rounded-lg subtle-box font-bold cursor-pointer">✕</button>
+      </div>
+
+      <div class="p-3 sm:px-6 border-b border-slate-200 dark:border-slate-700 space-y-2.5">
+        <div class="relative">
+          <input id="globalSearchInput" type="search" placeholder="Escribe una palabra o frase..." class="w-full custom-select rounded-xl px-3.5 py-2.5 text-sm pr-10" autocomplete="off" />
+        </div>
+        <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+          <div class="flex flex-wrap gap-1.5">
+            <button type="button" data-search-scope="all" class="search-scope-btn px-3 py-1 rounded-full font-semibold bg-blue-600 text-white">Todo</button>
+            <button type="button" data-search-scope="lang" class="search-scope-btn px-3 py-1 rounded-full font-medium subtle-box">Idioma actual</button>
+            <button type="button" data-search-scope="en" class="search-scope-btn px-3 py-1 rounded-full font-medium subtle-box">Original (1920)</button>
+          </div>
+          <span id="globalSearchCount" class="opacity-70 font-medium"></span>
+        </div>
+      </div>
+
+      <div id="globalSearchResults" class="p-4 sm:px-6 overflow-y-auto space-y-3 flex-1"></div>
+    </div>
+  </div>
+
+  <!-- Modal 2: Overlay de Vista Previa de Referencias Cruzadas -->
+  <div id="refs-modal-overlay" role="dialog" aria-modal="true" aria-labelledby="refsModalTitle" class="fixed inset-0 hidden bg-black/60 backdrop-blur-xs flex items-center justify-center p-3 sm:p-5" style="z-index: 75;">
+    <div class="verse-card w-full max-w-2xl max-h-[84vh] rounded-2xl shadow-2xl flex flex-col overflow-hidden">
+      <div class="px-4 sm:px-6 py-3.5 border-b border-slate-200 dark:border-slate-700 flex items-center justify-between gap-2">
+        <div>
+          <h3 id="refsModalTitle" class="text-base sm:text-lg font-bold">Referencias Cruzadas</h3>
+          <p id="refsModalSubtitle" class="text-xs opacity-75">Toca una tarjeta si deseas navegar hacia ese pasaje</p>
+        </div>
+        <button id="btnCloseRefsModal" type="button" aria-label="Cerrar" class="w-10 h-10 rounded-lg subtle-box font-bold cursor-pointer">✕</button>
+      </div>
+      <div id="refsModalBody" class="p-4 sm:px-6 overflow-y-auto space-y-3 flex-1"></div>
+    </div>
+  </div>
+
+
+  <!-- Modal: Marcadores y Capítulos Leídos -->
+  <div id="bookmarks-modal-overlay" role="dialog" aria-modal="true" aria-labelledby="ui-bm-modal-title" class="fixed inset-0 z-50 hidden bg-black/60 backdrop-blur-xs flex items-center justify-center p-3 sm:p-5">
+    <div class="verse-card w-full max-w-3xl max-h-[86vh] rounded-2xl shadow-2xl flex flex-col overflow-hidden">
+      <div class="px-4 sm:px-6 py-3.5 border-b border-slate-200 dark:border-slate-700 flex items-center justify-between gap-2">
+        <div>
+          <h3 id="ui-bm-modal-title" class="text-base sm:text-lg font-bold">Marcadores y Lectura</h3>
+          <p id="ui-bm-modal-sub" class="text-xs opacity-75">Tus versículos guardados y capítulos completados en este dispositivo</p>
+        </div>
+        <button id="btnCloseBookmarksModal" type="button" aria-label="Cerrar" class="w-10 h-10 rounded-lg subtle-box font-bold cursor-pointer">✕</button>
+      </div>
+
+      <div class="p-3 sm:px-6 border-b border-slate-200 dark:border-slate-700 flex items-center justify-between gap-2 flex-wrap">
+        <div class="flex items-center gap-1.5" role="tablist">
+          <button id="btnBmTabSaved" type="button" data-bm-tab="saved" class="conc-tab-btn active" role="tab">
+            <span id="ui-bm-tab-saved">Versículos guardados</span>
+          </button>
+          <button id="btnBmTabRead" type="button" data-bm-tab="read" class="conc-tab-btn" role="tab">
+            <span id="ui-bm-tab-read">Capítulos leídos</span>
+          </button>
+        </div>
+        <div class="flex items-center gap-1.5 flex-wrap">
+          <button id="btnExportBackup" type="button" class="min-h-[36px] px-2.5 py-1.5 rounded-lg text-xs font-semibold subtle-box hover:opacity-90 cursor-pointer inline-flex items-center gap-1">
+            <span aria-hidden="true">⬇</span>
+            <span id="ui-export-btn">Exportar</span>
+          </button>
+          <button id="btnImportBackup" type="button" class="min-h-[36px] px-2.5 py-1.5 rounded-lg text-xs font-semibold subtle-box hover:opacity-90 cursor-pointer inline-flex items-center gap-1">
+            <span aria-hidden="true">⬆</span>
+            <span id="ui-import-btn">Importar</span>
+          </button>
+          <input id="inputImportBackup" type="file" accept="application/json,.json" class="hidden" />
+          <button id="btnShareCurrentLink" type="button" class="min-h-[36px] px-2.5 py-1.5 rounded-lg text-xs font-semibold subtle-box hover:opacity-90 cursor-pointer inline-flex items-center gap-1">
+            <span aria-hidden="true">🔗</span>
+            <span id="ui-share-link-btn">Copiar enlace directo</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="bookmarksModalBody" class="p-4 sm:px-6 overflow-y-auto space-y-3 flex-1"></div>
+    </div>
+  </div>
+
+  <!-- Modal: Índice Visual de Libros y Capítulos -->
+  <div id="chapter-map-overlay" role="dialog" aria-modal="true" aria-labelledby="ui-map-modal-title" class="fixed inset-0 z-50 hidden bg-black/60 backdrop-blur-xs flex items-center justify-center p-3 sm:p-5">
+    <div class="verse-card w-full max-w-3xl max-h-[86vh] rounded-2xl shadow-2xl flex flex-col overflow-hidden">
+      <div class="px-4 sm:px-6 py-3.5 border-b border-slate-200 dark:border-slate-700 flex items-center justify-between gap-2">
+        <div>
+          <h3 id="ui-map-modal-title" class="text-base sm:text-lg font-bold">Índice de Libros y Capítulos</h3>
+          <p id="ui-map-modal-sub" class="text-xs opacity-75">Salta directamente a cualquier capítulo y revisa tu avance</p>
+        </div>
+        <button id="btnCloseChapterMap" type="button" aria-label="Cerrar" class="w-10 h-10 rounded-lg subtle-box font-bold cursor-pointer">✕</button>
+      </div>
+      <div id="chapterMapBody" class="p-4 sm:px-6 overflow-y-auto space-y-4 flex-1"></div>
+    </div>
+  </div>
+
+  <!-- Modal: Nota Personal del Versículo -->
+  <div id="note-editor-overlay" role="dialog" aria-modal="true" aria-labelledby="ui-note-modal-title" class="fixed inset-0 z-50 hidden bg-black/60 backdrop-blur-xs flex items-center justify-center p-3 sm:p-5">
+    <div class="verse-card w-full max-w-lg rounded-2xl shadow-2xl flex flex-col overflow-hidden">
+      <div class="px-4 sm:px-6 py-3.5 border-b border-slate-200 dark:border-slate-700 flex items-center justify-between gap-2">
+        <div>
+          <h3 id="ui-note-modal-title" class="text-base font-bold">Nota personal</h3>
+          <p id="noteEditorRefLabel" class="text-xs font-semibold" style="color: var(--accent-soft-text);"></p>
+        </div>
+        <button id="btnCloseNoteEditor" type="button" aria-label="Cerrar" class="w-10 h-10 rounded-lg subtle-box font-bold cursor-pointer">✕</button>
+      </div>
+      <div class="p-4 sm:px-6 space-y-3">
+        <textarea id="noteEditorTextarea" rows="4" class="w-full custom-select rounded-xl p-3 text-sm leading-relaxed" placeholder="Escribe tu reflexión o apunte de estudio..."></textarea>
+        <div class="flex items-center justify-between gap-2">
+          <button id="btnDeletePersonalNote" type="button" class="min-h-[40px] px-3 py-1.5 rounded-lg text-xs font-semibold subtle-box hover:opacity-85 cursor-pointer">
+            <span id="ui-note-delete-btn">Eliminar nota</span>
+          </button>
+          <button id="btnSavePersonalNote" type="button" class="min-h-[40px] px-4 py-1.5 rounded-lg text-xs font-semibold bg-blue-600 text-white hover:opacity-90 cursor-pointer">
+            <span id="ui-note-save-btn">Guardar nota</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+    <script type="module" src="./assets/js/main.js"></script>
+
+
+</body>
+</html>

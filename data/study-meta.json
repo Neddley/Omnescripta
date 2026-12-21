@@ -1,0 +1,947 @@
+{
+  "concordance_index": [
+    {
+      "id": "jesus-christ",
+      "category": "doctrine",
+      "terms": {
+        "en": "Jesus Christ, the Christ and Eternal God",
+        "es": "Jesucristo, el Cristo y Dios Eterno",
+        "pt": "Jesus Cristo, o Cristo e Deus Eterno",
+        "fr": "Jésus-Christ, le Christ et Dieu Éternel",
+        "it": "Gesù Cristo, il Cristo e Dio Eterno",
+        "de": "Jesus Christus, der Christus und Ewige Gott"
+      },
+      "refs": [
+        "titlepage-1:3",
+        "testimonies-1:2",
+        "1nephi-1:9",
+        "1nephi-1:19"
+      ]
+    },
+    {
+      "id": "tender-mercies",
+      "category": "doctrine",
+      "terms": {
+        "en": "Tender mercies and deliverance of the Lord",
+        "es": "Entrañables misericordias y liberación del Señor",
+        "pt": "Ternas misericórdias e libertação do Senhor",
+        "fr": "Tendres miséricordes et délivrance du Seigneur",
+        "it": "Tenere misericordie e liberazione del Signore",
+        "de": "Liebevolle Barmherzigkeit und Befreiung des Herrn"
+      },
+      "refs": [
+        "1nephi-1:14",
+        "1nephi-1:20",
+        "1nephi-2:1",
+        "1nephi-2:19"
+      ]
+    },
+    {
+      "id": "promised-land",
+      "category": "doctrine",
+      "terms": {
+        "en": "Land of promise (obedience and prosperity)",
+        "es": "Tierra de promisión (obediencia y prosperidad)",
+        "pt": "Terra de promissão (obediência e prosperidade)",
+        "fr": "Terre de promission (obéissance et prospérité)",
+        "it": "Terra di promessa (obbedienza e prosperità)",
+        "de": "Verheißenes Land (Gehorsam und Gedeihen)"
+      },
+      "refs": [
+        "1nephi-0:2",
+        "1nephi-2:20",
+        "1nephi-2:21",
+        "1nephi-2:22"
+      ]
+    },
+    {
+      "id": "rebellion-curse",
+      "category": "doctrine",
+      "terms": {
+        "en": "Rebellion, hardness of heart, and separation from the Lord",
+        "es": "Rebelión, dureza de corazón y separación del Señor",
+        "pt": "Rebelião, dureza de coração e separação do Senhor",
+        "fr": "Rébellion, dureté de cœur et séparation du Seigneur",
+        "it": "Ribellione, durezza di cuore e separazione dal Signore",
+        "de": "Auflehnung, Herzenshärte und Trennung vom Herrn"
+      },
+      "refs": [
+        "1nephi-2:11",
+        "1nephi-2:12",
+        "1nephi-2:21",
+        "1nephi-2:23",
+        "1nephi-2:24"
+      ]
+    },
+    {
+      "id": "lehi",
+      "category": "people",
+      "terms": {
+        "en": "Lehi (prophet in Jerusalem and patriarch in the wilderness)",
+        "es": "Lehi (profeta en Jerusalén y patriarca en el desierto)",
+        "pt": "Leí (profeta em Jerusalém e patriarca no deserto)",
+        "fr": "Léhi (prophète à Jérusalem et patriarche au désert)",
+        "it": "Lehi (profeta a Gerusalemme e patriarca nel deserto)",
+        "de": "Lehi (Prophet in Jerusalem und Patriarch in der Wildnis)"
+      },
+      "refs": [
+        "1nephi-1:4",
+        "1nephi-1:6",
+        "1nephi-1:8",
+        "1nephi-1:18",
+        "1nephi-2:1",
+        "1nephi-2:4",
+        "1nephi-2:14"
+      ]
+    },
+    {
+      "id": "nephi",
+      "category": "people",
+      "terms": {
+        "en": "Nephi (chronicler, faith, and calling as ruler and teacher)",
+        "es": "Nefi (cronista, fe y llamamiento como gobernante y maestro)",
+        "pt": "Néfi (cronista, fé e chamado como governante e mestre)",
+        "fr": "Néphi (chroniqueur, foi et appel comme dirigeant et instructeur)",
+        "it": "Nefi (cronista, fede e chiamata come governante e maestro)",
+        "de": "Nephi (Chronist, Glaube und Berufung als Herrscher und Lehrer)"
+      },
+      "refs": [
+        "1nephi-1:1",
+        "1nephi-1:2",
+        "1nephi-1:17",
+        "1nephi-2:16",
+        "1nephi-2:19",
+        "1nephi-2:22"
+      ]
+    },
+    {
+      "id": "laman-lemuel",
+      "category": "people",
+      "terms": {
+        "en": "Laman and Lemuel (murmuring and Lehi's counsel)",
+        "es": "Lamán y Lemuel (murmuración y consejo de Lehi)",
+        "pt": "Lamã e Lemuel (murmuração e conselho de Leí)",
+        "fr": "Laman et Lémuel (murmures et conseil de Léhi)",
+        "it": "Laman e Lemuele (mormorii e consiglio di Lehi)",
+        "de": "Laman und Lemuel (Murren und Rat Lehis)"
+      },
+      "refs": [
+        "1nephi-2:5",
+        "1nephi-2:9",
+        "1nephi-2:10",
+        "1nephi-2:11",
+        "1nephi-2:18"
+      ]
+    },
+    {
+      "id": "plates-records",
+      "category": "places",
+      "terms": {
+        "en": "Plates, engravings, and sacred records",
+        "es": "Planchas, grabados y anales sagrados",
+        "pt": "Placas, gravações e registros sagrados",
+        "fr": "Plaques, gravures et annales sacrées",
+        "it": "Tavole, incisioni e annali sacri",
+        "de": "Platten, Gravierungen und heilige Aufzeichnungen"
+      },
+      "refs": [
+        "titlepage-1:1",
+        "testimonies-1:2",
+        "testimonies-2:2",
+        "1nephi-1:2",
+        "1nephi-1:17"
+      ]
+    },
+    {
+      "id": "jerusalem-wilderness",
+      "category": "places",
+      "terms": {
+        "en": "Jerusalem, the Red Sea, and the valley of Lemuel",
+        "es": "Jerusalén, el Mar Rojo y el valle de Lemuel",
+        "pt": "Jerusalém, o Mar Vermelho e o vale de Lemuel",
+        "fr": "Jérusalem, la mer Rouge et la vallée de Lémuel",
+        "it": "Gerusalemme, il Mar Rosso e la valle di Lemuele",
+        "de": "Jerusalem, das Rote Meer und das Tal Lemuel"
+      },
+      "refs": [
+        "1nephi-1:4",
+        "1nephi-1:13",
+        "1nephi-2:4",
+        "1nephi-2:5",
+        "1nephi-2:6",
+        "1nephi-2:8"
+      ]
+    }
+  ],
+  "glossary_index": [
+    {
+      "term": "Wherefore",
+      "type": "archaism",
+      "modern": {
+        "en": "Therefore / For this reason",
+        "es": "Por lo tanto / Por esta razón",
+        "pt": "Portanto / Por essa razão",
+        "fr": "C'est pourquoi / Donc",
+        "it": "Pertanto / Perciò",
+        "de": "Darum / Deshalb"
+      },
+      "desc": {
+        "en": "Early modern English connective signaling a logical conclusion or consequence of what was just stated.",
+        "es": "Conector clásico del inglés antiguo que introduce una conclusión o consecuencia directa de lo dicho antes.",
+        "pt": "Conector clássico que introduz uma conclusão ou consequência direta do que foi afirmado antes.",
+        "fr": "Connecteur ancien introduisant une conclusion ou une conséquence logique de ce qui précède.",
+        "it": "Connettivo antico che introduce una conclusione o conseguenza diretta di quanto precede.",
+        "de": "Älteres Bindewort für eine logische Schlussfolgerung aus dem zuvor Gesagten."
+      },
+      "refs": [
+        "titlepage-1:2",
+        "1nephi-1:5",
+        "1nephi-1:17"
+      ]
+    },
+    {
+      "term": "It came to pass",
+      "type": "hebraism",
+      "modern": {
+        "en": "It happened / Then / Later",
+        "es": "Sucedió / Entonces / Con el tiempo",
+        "pt": "Aconteceu / Então / Depois",
+        "fr": "Il arriva / Puis / Alors",
+        "it": "Avvenne / Poi / Allora",
+        "de": "Es begab sich / Dann / Daraufhin"
+      },
+      "desc": {
+        "en": "Mirrors the Hebrew narrative marker 'wayehi' (וַיְהִי), used to transition between scenes or introduce a new event. Modern English often simplifies it to 'then' or omits it when flow is clearer.",
+        "es": "Refleja el marcador narrativo hebreo 'wayehi' (וַיְהִי), empleado para avanzar de escena o iniciar un nuevo episodio. En versiones modernas suele resumirse como 'entonces' o integrarse en la acción.",
+        "pt": "Reflete o marcador narrativo hebraico 'wayehi' (וַיְהִי), usado para mudar de cena ou iniciar um novo evento.",
+        "fr": "Reflète le marqueur narratif hébreu 'wayehi' (וַיְהִי), utilisé pour passer d'une scène à une autre.",
+        "it": "Rispecchia il marcatore narrativo ebraico 'wayehi' (וַיְהִי), usato per passare a un nuovo episodio.",
+        "de": "Entspricht dem hebräischen Erzählmarker 'wayehi' (וַיְהִי), der Szenenwechsel einleitet."
+      },
+      "refs": [
+        "1nephi-1:4",
+        "1nephi-1:6",
+        "1nephi-2:1"
+      ]
+    },
+    {
+      "term": "Stiffneckedness",
+      "type": "hebraism",
+      "modern": {
+        "en": "Stubbornness / Willful resistance",
+        "es": "Terquedad / Obstinación",
+        "pt": "Teimosia / Obstinação",
+        "fr": "Obstination / Entêtement",
+        "it": "Ostinazione / Caparbietà",
+        "de": "Sturheit / Halsstarrigkeit"
+      },
+      "desc": {
+        "en": "Lit. 'having a stiff neck,' an agricultural metaphor describing an ox that refuses to turn its neck or submit to a yoke. In scripture it denotes persistent resistance to God's counsel.",
+        "es": "Lit. 'dura cerviz': metáfora agrícola de un buey que endurece el cuello y se resiste al yugo. En las Escrituras describe la obstinación voluntaria frente al consejo divino.",
+        "pt": "Lit. 'pescoço duro': metáfora agrícola de um boi que resiste ao jugo, indicando teimosia diante do conselho divino.",
+        "fr": "Lit. 'raideur de cou' : métaphore d'un bœuf refusant le joug, désignant le refus obstiné des conseils divins.",
+        "it": "Lett. 'collo duro': metafora di un bue che si rifiuta di piegarsi al giogo, cioè resistenza ostinata a Dio.",
+        "de": "Wörtlich 'halsstarrig': Bild eines Ochsen, der sich dem Joch widersetzt — Sinnbild für bewusste Sturheit."
+      },
+      "refs": [
+        "1nephi-2:11"
+      ]
+    },
+    {
+      "term": "Tender mercies",
+      "type": "idiom",
+      "modern": {
+        "en": "Compassionate care / Tender mercy",
+        "es": "Tierna misericordia / Compasión fiel",
+        "pt": "Terna misericórdia / Compaixão fiel",
+        "fr": "Tendre miséricorde / Compassion fidèle",
+        "it": "Tenera misericordia / Compassione fedele",
+        "de": "Liebevolle Barmherzigkeit / Fürsorge"
+      },
+      "desc": {
+        "en": "Echoes Hebrew 'rachamim' (רַחֲמִים), a plural noun rooted in compassion and deep familial affection. In 1 Nephi 1:20 it expresses God's attentive protection that delivers the faithful.",
+        "es": "Evoca el término hebreo 'rachamim' (רַחֲמִים), ligado a la compasión profunda y el afecto familiar. En 1 Nefi 1:20 resume la protección fiel de Dios que libra a quienes confían en Él.",
+        "pt": "Evoca o hebraico 'rachamim' (רַחֲמִים), ligado à compaixão profunda e ao cuidado fiel de Deus.",
+        "fr": "Évoque l'hébreu 'rachamim' (רַחֲמִים), exprimant la compassion profonde et la protection fidèle de Dieu.",
+        "it": "Richiama l'ebraico 'rachamim' (רַחֲמִים), legato alla compassione profonda e alla protezione divina.",
+        "de": "Erinnert an hebräisch 'rachamim' (רַחֲמִים) — tiefes Erbarmen und treue göttliche Bewahrung."
+      },
+      "refs": [
+        "1nephi-1:20"
+      ]
+    },
+    {
+      "term": "Inasmuch as",
+      "type": "archaism",
+      "modern": {
+        "en": "As long as / To the extent that",
+        "es": "En la medida en que / Mientras",
+        "pt": "Na medida em que / Enquanto",
+        "fr": "Dans la mesure où / Tant que",
+        "it": "Nella misura in cui / Finché",
+        "de": "In dem Maße wie / Solange"
+      },
+      "desc": {
+        "en": "Conditional connector frequently used in covenant promises: blessings are proportional to ongoing obedience rather than a one-time event.",
+        "es": "Conector condicional muy común en promesas de convenio: indica que la bendición es proporcional a la fidelidad continua.",
+        "pt": "Conector condicional típico das promessas de convênio, indicando proporcionalidade à obediência contínua.",
+        "fr": "Connecteur conditionnel soulignant que la promesse dépend d'une fidélité continue.",
+        "it": "Connettivo condizionale che collega la benedizione a una fedeltà costante.",
+        "de": "Bedingungsausdruck für Bundesverheißungen, der auf fortlaufenden Gehorsam hinweist."
+      },
+      "refs": [
+        "1nephi-2:20",
+        "1nephi-2:21",
+        "1nephi-2:22"
+      ]
+    },
+    {
+      "term": "Goodly",
+      "type": "archaism",
+      "modern": {
+        "en": "Good and noble / Exemplary",
+        "es": "Buenos y nobles / Ejemplares",
+        "pt": "Bons e exemplares",
+        "fr": "Bons et nobles / Exemplaires",
+        "it": "Buoni ed esemplari",
+        "de": "Rechtschaffen / Vorbildlich"
+      },
+      "desc": {
+        "en": "Old English/KJV adjective meaning admirable, well-formed, or morally worthy. In 1 Nephi 1:1 it praises Lehi and Sariah's character and upbringing.",
+        "es": "Adjetivo arcaico que expresa nobleza, integridad o calidad admirable; en 1 Nefi 1:1 destaca la calidad moral y educativa de Lehi y Saríah.",
+        "pt": "Adjetivo arcaico que destaca retidão moral e boa formação.",
+        "fr": "Adjectif ancien soulignant la bonté morale et la noblesse de caractère.",
+        "it": "Aggettivo arcaico che sottolinea integrità morale e bontà.",
+        "de": "Veraltetes Adjektiv für edel, rechtschaffen oder vortrefflich."
+      },
+      "refs": [
+        "1nephi-1:1"
+      ]
+    },
+    {
+      "term": "Hath / Spake / Taketh",
+      "type": "archaism",
+      "modern": {
+        "en": "Has / Spoke / Takes",
+        "es": "Ha / Habló / Toma",
+        "pt": "Tem / Falou / Toma",
+        "fr": "A / Parla / Prend",
+        "it": "Ha / Parlò / Prende",
+        "de": "Hat / Sprach / Nimmt"
+      },
+      "desc": {
+        "en": "Early modern English verb inflections inherited from the 1611 King James Bible style. Modern dynamic text replaces them with standard contemporary verbs.",
+        "es": "Conjugaciones verbales del inglés temprano heredadas del estilo de la Biblia King James de 1611. La versión dinámica las actualiza al uso actual.",
+        "pt": "Flexões verbais arcaicas do inglês clássico herdadas do estilo da Bíblia King James.",
+        "fr": "Formes verbales anglaises anciennes héritées du style de la Bible King James.",
+        "it": "Forme verbali inglesi antiche ereditate dalla Bibbia di Re Giacomo.",
+        "de": "Frühneuenglische Verbformen aus dem Stil der King-James-Bibel."
+      },
+      "refs": [
+        "titlepage-1:3",
+        "1nephi-0:2",
+        "1nephi-2:1"
+      ]
+    },
+    {
+      "term": "Words of soberness",
+      "type": "idiom",
+      "modern": {
+        "en": "Calm seriousness / Sound judgment",
+        "es": "Total seriedad y mesura",
+        "pt": "Total seriedade e prudência",
+        "fr": "Calme gravité et mesure",
+        "it": "Piena serietà e lucidità",
+        "de": "Besonnene und ernste Worte"
+      },
+      "desc": {
+        "en": "Biblical expression (cf. Acts 26:25) signifying clear-minded, restrained, and honest testimony—the opposite of emotional exaggeration.",
+        "es": "Expresión bíblica (cf. Hechos 26:25) que describe un testimonio lúcido, equilibrado y honesto, lejos de toda exageración.",
+        "pt": "Expressão bíblica (cf. Atos 26:25) que indica um testemunho lúcido e equilibrado.",
+        "fr": "Expression biblique (cf. Actes 26:25) désignant un témoignage posé, lucide et sincère.",
+        "it": "Espressione biblica (cf. Atti 26:25) che indica lucidità ed equilibrio nella testimonianza.",
+        "de": "Biblische Wendung (vgl. Apostelgeschichte 26,25) für besonnenes, ehrliches Zeugnis."
+      },
+      "refs": [
+        "testimonies-1:2",
+        "testimonies-2:2"
+      ]
+    },
+    {
+      "term": "Hefted",
+      "type": "archaism",
+      "modern": {
+        "en": "Lifted to feel the weight",
+        "es": "Sopesado / Sentido el peso",
+        "pt": "Sopesado / Sentido o peso",
+        "fr": "Soupesé / Évalué le poids",
+        "it": "Soppesato / Sentito il peso",
+        "de": "Das Gewicht gespürt / Gewogen"
+      },
+      "desc": {
+        "en": "Regional/older English verb meaning to lift something specifically to gauge its physical weight, emphasizing the Eight Witnesses' tactile experience.",
+        "es": "Verbo que significa levantar algo para calcular su peso real, subrayando el contacto físico directo de los Ocho Testigos.",
+        "pt": "Verbo que expressa levantar algo para sentir seu peso físico real.",
+        "fr": "Verbe désignant le fait de soulever un objet pour en apprécier le poids réel.",
+        "it": "Verbo che indica sollevare un oggetto per valutarne il peso reale.",
+        "de": "Bedeutet, etwas anzuheben, um sein tatsächliches Gewicht zu spüren."
+      },
+      "refs": [
+        "testimonies-2:2"
+      ]
+    }
+  ],
+  "chapter_context": {
+    "titlepage-1": {
+      "date": {
+        "en": "c. AD 421 (published 1830)",
+        "es": "h. 421 d. C. (publicado en 1830)",
+        "pt": "c. 421 d.C. (publicado em 1830)",
+        "fr": "v. 421 apr. J.-C. (publié en 1830)",
+        "it": "c. 421 d.C. (pubblicato nel 1830)",
+        "de": "ca. 421 n. Chr. (erschienen 1830)"
+      },
+      "author": {
+        "en": "Moroni",
+        "es": "Moroni",
+        "pt": "Morôni",
+        "fr": "Moroni",
+        "it": "Moroni",
+        "de": "Moroni"
+      },
+      "setting": {
+        "en": "Final plates of the record",
+        "es": "Últimas láminas del compendio",
+        "pt": "Últimas folhas do registro",
+        "fr": "Derniers feuillets du récit",
+        "it": "Ultime lamine del resoconto",
+        "de": "Letzte Blätter der Aufzeichnung"
+      },
+      "summary": {
+        "en": "Moroni wrote this title page on the very last leaf of the plates to state the book's origin, audience, and central purpose: testifying that Jesus is the Christ.",
+        "es": "Moroni redactó esta portada en la última lámina del registro para presentar el origen del libro, a quién va dirigido y su propósito central: testificar que Jesús es el Cristo.",
+        "pt": "Morôni escreveu esta página de rosto na última folha do registro para apresentar a origem, o público e o propósito central da obra.",
+        "fr": "Moroni a rédigé cette page de titre sur le dernier feuillet afin d'exposer l'origine, les destinataires et le but central du livre.",
+        "it": "Moroni scrisse questo frontespizio sull'ultima lamina per presentare l'origine, i destinatari e lo scopo centrale dell'opera.",
+        "de": "Moroni verfasste diese Titelseite auf dem letzten Blatt, um Herkunft, Zielgruppe und Hauptzweck des Buches zusammenzufassen."
+      }
+    },
+    "testimonies-1": {
+      "date": {
+        "en": "June 1829",
+        "es": "Junio de 1829",
+        "pt": "Junho de 1829",
+        "fr": "Juin 1829",
+        "it": "Giugno 1829",
+        "de": "Juni 1829"
+      },
+      "author": {
+        "en": "Oliver Cowdery, David Whitmer, Martin Harris",
+        "es": "Oliver Cowdery, David Whitmer y Martin Harris",
+        "pt": "Oliver Cowdery, David Whitmer e Martin Harris",
+        "fr": "Oliver Cowdery, David Whitmer et Martin Harris",
+        "it": "Oliver Cowdery, David Whitmer e Martin Harris",
+        "de": "Oliver Cowdery, David Whitmer und Martin Harris"
+      },
+      "setting": {
+        "en": "Fayette, New York",
+        "es": "Fayette, Nueva York",
+        "pt": "Fayette, Nova York",
+        "fr": "Fayette, New York",
+        "it": "Fayette, New York",
+        "de": "Fayette, New York"
+      },
+      "summary": {
+        "en": "A formal joint affidavit signed by three witnesses who state they saw the plates and engravings displayed by an angel and heard a divine voice confirming the translation.",
+        "es": "Declaración formal conjunta de tres testigos que afirman haber visto las planchas y sus grabados mostrados por un ángel, y oído la voz divina confirmando la traducción.",
+        "pt": "Declaração formal conjunta de três testemunhas que afirmam ter visto as placas e gravações mostradas por um anjo.",
+        "fr": "Déclaration solennelle conjointe de trois témoins affirmant avoir vu les plaques et leurs gravures présentées par un ange.",
+        "it": "Dichiarazione formale congiunta di tre testimoni che affermano di aver visto le tavole e le incisioni mostrate da un angelo.",
+        "de": "Gemeinsame Erklärung dreier Zeugen, die berichten, die Platten und Gravierungen durch einen Engel gesehen zu haben."
+      }
+    },
+    "testimonies-2": {
+      "date": {
+        "en": "June 1829",
+        "es": "Junio de 1829",
+        "pt": "Junho de 1829",
+        "fr": "Juin 1829",
+        "it": "Giugno 1829",
+        "de": "Juni 1829"
+      },
+      "author": {
+        "en": "Eight Witnesses (Whitmer, Smith, and Page families)",
+        "es": "Ocho testigos (familias Whitmer, Smith y Page)",
+        "pt": "Oito testemunhas (famílias Whitmer, Smith e Page)",
+        "fr": "Huit témoins (familles Whitmer, Smith et Page)",
+        "it": "Otto testimoni (famiglie Whitmer, Smith e Page)",
+        "de": "Acht Zeugen (Familien Whitmer, Smith und Page)"
+      },
+      "setting": {
+        "en": "Manchester, New York",
+        "es": "Manchester, Nueva York",
+        "pt": "Manchester, Nova York",
+        "fr": "Manchester, New York",
+        "it": "Manchester, New York",
+        "de": "Manchester, New York"
+      },
+      "summary": {
+        "en": "A second joint witness statement emphasizing physical inspection: the eight signatories testify they saw, held, and lifted the metallic leaves themselves.",
+        "es": "Segunda declaración conjunta centrada en la inspección física: los ocho firmantes afirman haber visto, palpado y sopesado las láminas metálicas con sus propias manos.",
+        "pt": "Segunda declaração conjunta focada na inspeção física direta das placas metálicas pelos oito signatários.",
+        "fr": "Seconde déclaration conjointe mettant l'accent sur l'examen physique direct des plaques par les huit signataires.",
+        "it": "Seconda dichiarazione congiunta incentrata sull'esame fisico diretto delle lamine metalliche.",
+        "de": "Zweite gemeinsame Erklärung mit Schwerpunkt auf der unmittelbaren körperlichen Prüfung der Platten."
+      }
+    },
+    "1nephi-0": {
+      "date": {
+        "en": "c. 570 BC (retrospective summary)",
+        "es": "h. 570 a. C. (sumario retrospectivo)",
+        "pt": "c. 570 a.C. (resumo retrospectivo)",
+        "fr": "v. 570 av. J.-C. (résumé rétrospectif)",
+        "it": "c. 570 a.C. (sommario retrospettivo)",
+        "de": "ca. 570 v. Chr. (Rückblick)"
+      },
+      "author": {
+        "en": "Nephi, son of Lehi",
+        "es": "Nefi, hijo de Lehi",
+        "pt": "Néfi, filho de Leí",
+        "fr": "Néphi, fils de Léhi",
+        "it": "Nefi, figlio di Lehi",
+        "de": "Nephi, Sohn Lehis"
+      },
+      "setting": {
+        "en": "Small plates of Nephi (land of Nephi)",
+        "es": "Planchas menores de Nefi (tierra de Nefi)",
+        "pt": "Placas menores de Néfi",
+        "fr": "Petites plaques de Néphi",
+        "it": "Piccole tavole di Nefi",
+        "de": "Kleine Platten Nephis"
+      },
+      "summary": {
+        "en": "Nephi's own brief table of contents previewing the entire exodus of his family from Jerusalem to the sea and across the ocean to a promised land.",
+        "es": "Breve índice escrito por el propio Nefi que adelanta todo el recorrido de su familia desde Jerusalén hasta el mar y su travesía hacia una tierra prometida.",
+        "pt": "Breve sumário escrito pelo próprio Néfi antecipando toda a jornada de sua família desde Jerusalém até a terra prometida.",
+        "fr": "Bref sommaire rédigé par Néphi lui-même annonçant tout le périple familial de Jérusalem jusqu'à la terre promise.",
+        "it": "Breve sommario scritto dallo stesso Nefi che anticipa l'intero viaggio da Gerusalemme alla terra promessa.",
+        "de": "Kurze Inhaltsübersicht von Nephi selbst über den gesamten Auszug seiner Familie von Jerusalem bis ins verheißene Land."
+      }
+    },
+    "1nephi-1": {
+      "date": {
+        "en": "c. 600–597 BC",
+        "es": "h. 600–597 a. C.",
+        "pt": "c. 600–597 a.C.",
+        "fr": "v. 600–597 av. J.-C.",
+        "it": "c. 600–597 a.C.",
+        "de": "ca. 600–597 v. Chr."
+      },
+      "author": {
+        "en": "Nephi (abridging Lehi's record)",
+        "es": "Nefi (resumiendo el registro de Lehi)",
+        "pt": "Néfi (resumindo o registro de Leí)",
+        "fr": "Néphi (résumant le récit de Léhi)",
+        "it": "Nefi (riassumendo il registro di Lehi)",
+        "de": "Nephi (Auszug aus Lehis Bericht)"
+      },
+      "setting": {
+        "en": "Jerusalem, first year of King Zedekiah",
+        "es": "Jerusalén, primer año del rey Sedequías",
+        "pt": "Jerusalém, primeiro ano do rei Zedequias",
+        "fr": "Jérusalem, première année du roi Sédécias",
+        "it": "Gerusalemme, primo anno del re Sedechia",
+        "de": "Jerusalem, erstes Jahr König Zedekias"
+      },
+      "summary": {
+        "en": "Set shortly before the Babylonian destruction of Jerusalem, this chapter introduces Nephi's purpose in writing and recounts Lehi's call as a prophet through a vision of God's throne, a heavenly book, and the coming Messiah.",
+        "es": "Ambientado poco antes de la destrucción babilónica de Jerusalén, este capítulo presenta el propósito de Nefi al escribir y relata el llamamiento profético de Lehi mediante la visión del trono celestial, el libro profético y la venida del Mesías.",
+        "pt": "Situado pouco antes da destruição babilônica de Jerusalém, este capítulo apresenta o propósito de Néfi e o chamado profético de Leí.",
+        "fr": "Situé peu avant la destruction babylonienne de Jérusalem, ce chapitre présente le but de Néphi et l'appel prophétique de Léhi.",
+        "it": "Ambientato poco prima della distruzione babilonese di Gerusalemme, presenta lo scopo di Nefi e la chiamata profetica di Lehi.",
+        "de": "Kurz vor der babylonischen Zerstörung Jerusalems angesiedelt, führt dieses Kapitel Nephis Absicht und Lehis Prophetenberufung ein."
+      }
+    },
+    "1nephi-2": {
+      "date": {
+        "en": "c. 597 BC",
+        "es": "h. 597 a. C.",
+        "pt": "c. 597 a.C.",
+        "fr": "v. 597 av. J.-C.",
+        "it": "c. 597 a.C.",
+        "de": "ca. 597 v. Chr."
+      },
+      "author": {
+        "en": "Nephi, son of Lehi",
+        "es": "Nefi, hijo de Lehi",
+        "pt": "Néfi, filho de Leí",
+        "fr": "Néphi, fils de Léhi",
+        "it": "Nefi, figlio di Lehi",
+        "de": "Nephi, Sohn Lehis"
+      },
+      "setting": {
+        "en": "Wilderness near the Red Sea (Valley of Lemuel)",
+        "es": "Desierto cerca del Mar Rojo (valle de Lemuel)",
+        "pt": "Deserto perto do Mar Vermelho (vale de Lemuel)",
+        "fr": "Désert près de la mer Rouge (vallée de Lémuel)",
+        "it": "Deserto presso il Mar Rosso (valle di Lemuele)",
+        "de": "Wildnis am Roten Meer (Tal Lemuel)"
+      },
+      "summary": {
+        "en": "Warned in a dream, Lehi leaves his wealth and home behind to lead his family into the wilderness. Contrasting responses emerge immediately: Laman and Lemuel murmur, while young Nephi prays and receives personal confirmation and a covenant promise.",
+        "es": "Advertido en un sueño, Lehi abandona su casa y riquezas para internarse en el desierto. De inmediato surgen respuestas opuestas: Lamán y Lemuel murmuran, mientras el joven Nefi ora y recibe confirmación personal junto con la promesa del convenio.",
+        "pt": "Avisado em sonho, Leí deixa sua casa e bens rumo ao deserto. Surgem respostas opostas entre Lamã e Lemuel e o jovem Néfi.",
+        "fr": "Averti en songe, Léhi quitte sa maison et ses biens vers le désert. Deux attitudes s'opposent : les murmures de Laman et Lémuel face à la prière de Néphi.",
+        "it": "Avvisato in sogno, Lehi lascia casa e beni verso il deserto. Emergono reazioni opposte tra Laman e Lemuele e il giovane Nefi.",
+        "de": "Im Traum gewarnt, zieht Lehi mit seiner Familie in die Wildnis. Laman und Lemuel murren, während Nephi betet und persönliche Bestätigung erhält."
+      }
+    }
+  },
+  "verse_changes": {
+    "titlepage-1:2": [
+      {
+        "old": "Wherefore",
+        "new": "This book is / Therefore",
+        "why": {
+          "en": "archaic connective to clear opening",
+          "es": "conector arcaico por apertura clara",
+          "pt": "conector arcaico por abertura clara",
+          "fr": "connecteur archaïque vers une ouverture claire",
+          "it": "connettivo arcaico verso un'apertura chiara",
+          "de": "archaisches Bindewort zu klarer Einleitung"
+        }
+      },
+      {
+        "old": "hid up unto the Lord",
+        "new": "hidden under the Lord's care",
+        "why": {
+          "en": "idiom updated to natural phrasing",
+          "es": "expresión antigua por sentido natural",
+          "pt": "expressão antiga por frase natural",
+          "fr": "expression ancienne vers un tour naturel",
+          "it": "espressione antica verso un senso naturale",
+          "de": "alte Wendung zu natürlicher Formulierung"
+        }
+      }
+    ],
+    "titlepage-1:3": [
+      {
+        "old": "hath done",
+        "new": "has done",
+        "why": {
+          "en": "17th-c. verb form to modern",
+          "es": "terminación verbal antigua por forma actual",
+          "pt": "forma verbal antiga pela atual",
+          "fr": "forme verbale ancienne vers le moderne",
+          "it": "forma verbale antica verso quella attuale",
+          "de": "alte Verbform zur modernen Form"
+        }
+      },
+      {
+        "old": "ye may be found",
+        "new": "you may stand",
+        "why": {
+          "en": "archaic 'ye' to standard 'you'",
+          "es": "pronombre arcaico 'ye' por 'you'",
+          "pt": "pronome arcaico 'ye' por 'you'",
+          "fr": "pronom archaïque 'ye' remplacé par 'you'",
+          "it": "pronome arcaico 'ye' sostituito da 'you'",
+          "de": "archaisches 'ye' durch 'you' ersetzt"
+        }
+      }
+    ],
+    "testimonies-1:2": [
+      {
+        "old": "unto whom",
+        "new": "who receive",
+        "why": {
+          "en": "formal archaic relative to direct",
+          "es": "giro formal antiguo por redacción directa",
+          "pt": "giro formal antigo por redação direta",
+          "fr": "tournure formelle ancienne vers un style direct",
+          "it": "giro formale antico verso una frase diretta",
+          "de": "formelles Relativpronomen zu direkter Aussage"
+        }
+      },
+      {
+        "old": "words of soberness",
+        "new": "calm seriousness",
+        "why": {
+          "en": "biblical idiom clarified",
+          "es": "modismo bíblico aclarado en sentido",
+          "pt": "expressão bíblica esclarecida",
+          "fr": "expression biblique clarifiée",
+          "it": "modo di dire biblico chiarito",
+          "de": "biblische Wendung im Sinn geklärt"
+        }
+      }
+    ],
+    "testimonies-2:2": [
+      {
+        "old": "hefted",
+        "new": "felt their weight",
+        "why": {
+          "en": "older weight verb to clear action",
+          "es": "verbo antiguo de peso por acción clara",
+          "pt": "verbo antigo de peso por ação clara",
+          "fr": "verbe ancien de poids vers une action claire",
+          "it": "verbo antico di peso verso un'azione chiara",
+          "de": "älteres Gewichtsverb zu klarer Handlung"
+        }
+      },
+      {
+        "old": "curious workmanship",
+        "new": "remarkably fine craftsmanship",
+        "why": {
+          "en": "'curious' meant intricate, not strange",
+          "es": "'curious' significaba primoroso, no raro",
+          "pt": "'curious' significava primoroso, não estranho",
+          "fr": "'curious' signifiait raffiné, pas étrange",
+          "it": "'curious' significava raffinato, non strano",
+          "de": "'curious' bedeutete kunstvoll, nicht seltsam"
+        }
+      }
+    ],
+    "1nephi-0:2": [
+      {
+        "old": "prophesieth / taketh / buildeth",
+        "new": "prophesies / takes / builds",
+        "why": {
+          "en": "historical -eth endings to modern present",
+          "es": "desinencias '-eth' por presente actual",
+          "pt": "terminações '-eth' pelo presente atual",
+          "fr": "terminaisons '-eth' vers le présent moderne",
+          "it": "desinenze '-eth' verso il presente attuale",
+          "de": "Endungen '-eth' zur heutigen Gegenwart"
+        }
+      }
+    ],
+    "1nephi-1:1": [
+      {
+        "old": "goodly parents",
+        "new": "good and noble parents",
+        "why": {
+          "en": "archaic adjective 'goodly' clarified",
+          "es": "adjetivo arcaico 'goodly' aclarado",
+          "pt": "adjetivo arcaico 'goodly' esclarecido",
+          "fr": "adjectif archaïque 'goodly' clarifié",
+          "it": "aggettivo arcaico 'goodly' chiarito",
+          "de": "archaisches Adjektiv 'goodly' geklärt"
+        }
+      },
+      {
+        "old": "highly favored of",
+        "new": "deeply favored by",
+        "why": {
+          "en": "archaic preposition 'of' to 'by'",
+          "es": "preposición antigua 'of' por 'by'",
+          "pt": "preposição antiga 'of' por 'by'",
+          "fr": "préposition ancienne 'of' vers 'by'",
+          "it": "preposizione antica 'of' verso 'by'",
+          "de": "alte Präposition 'of' zu 'by'"
+        }
+      }
+    ],
+    "1nephi-1:4": [
+      {
+        "old": "it came to pass",
+        "new": {
+          "en": "(integrated directly)",
+          "es": "(integrado directamente)",
+          "pt": "(integrado diretamente)",
+          "fr": "(intégré directement)",
+          "it": "(integrato direttamente)",
+          "de": "(direkt integriert)"
+        },
+        "why": {
+          "en": "hebraism 'wayehi' streamlined for flow",
+          "es": "hebraísmo 'wayehi' aligerado para fluir",
+          "pt": "hebraísmo 'wayehi' simplificado para fluir",
+          "fr": "hébraïsme 'wayehi' allégé pour la fluidité",
+          "it": "ebraismo 'wayehi' alleggerito per scorrere",
+          "de": "Hebraismus 'wayehi' für besseren Fluss gestrafft"
+        }
+      },
+      {
+        "old": "in all his days",
+        "new": "his entire life",
+        "why": {
+          "en": "idiom to modern phrasing",
+          "es": "expresión bíblica por sentido cotidiano",
+          "pt": "expressão bíblica por frase cotidiana",
+          "fr": "tournure biblique vers un langage courant",
+          "it": "espressione biblica verso il linguaggio comune",
+          "de": "biblische Wendung zu heutigem Sprachgebrauch"
+        }
+      }
+    ],
+    "1nephi-1:13": [
+      {
+        "old": "Wo, wo, unto",
+        "new": "Woe, woe to",
+        "why": {
+          "en": "spelling and preposition updated",
+          "es": "ortografía y preposición actualizadas",
+          "pt": "ortografia e preposição atualizadas",
+          "fr": "orthographe et préposition actualisées",
+          "it": "ortografia e preposizione aggiornate",
+          "de": "Rechtschreibung und Präposition aktualisiert"
+        }
+      }
+    ],
+    "1nephi-1:14": [
+      {
+        "old": "thou art / wilt not suffer",
+        "new": "you are / will never let",
+        "why": {
+          "en": "'thou' and 'suffer' (= permit) updated",
+          "es": "'thou' y 'suffer' (= permitir) actualizados",
+          "pt": "'thou' e 'suffer' (= permitir) atualizados",
+          "fr": "'thou' et 'suffer' (= permettre) actualisés",
+          "it": "'thou' e 'suffer' (= permettere) aggiornati",
+          "de": "'thou' und 'suffer' (= zulassen) aktualisiert"
+        }
+      }
+    ],
+    "1nephi-1:19": [
+      {
+        "old": "did mock him",
+        "new": "mocked him",
+        "why": {
+          "en": "periphrastic 'did' removed",
+          "es": "construcción perifrástica 'did' simplificada",
+          "pt": "construção perifrástica 'did' simplificada",
+          "fr": "périphrase 'did' supprimée",
+          "it": "perifrasi 'did' semplificata",
+          "de": "Umschreibung mit 'did' entfernt"
+        }
+      }
+    ],
+    "1nephi-1:20": [
+      {
+        "old": "unto the power of deliverance",
+        "new": "strong enough to be delivered",
+        "why": {
+          "en": "dense clause unpacked for clarity",
+          "es": "cláusula densa desplegada con claridad",
+          "pt": "frase densa explicada com clareza",
+          "fr": "proposition dense développée avec clarté",
+          "it": "proposizione densa chiarita",
+          "de": "verdichteter Satz klar entfaltet"
+        }
+      }
+    ],
+    "1nephi-2:1": [
+      {
+        "old": "Blessed art thou",
+        "new": "You are blessed",
+        "why": {
+          "en": "archaic 'art thou' to modern",
+          "es": "tratamiento arcaico 'art thou' modernizado",
+          "pt": "forma arcaica 'art thou' modernizada",
+          "fr": "formule archaïque 'art thou' modernisée",
+          "it": "forma arcaica 'art thou' modernizzata",
+          "de": "archaisches 'art thou' modernisiert"
+        }
+      }
+    ],
+    "1nephi-2:4": [
+      {
+        "old": "save it were",
+        "new": "except",
+        "why": {
+          "en": "archaic exception phrase to 'except'",
+          "es": "locución de excepción antigua por 'except'",
+          "pt": "expressão de exceção antiga por 'except'",
+          "fr": "locution d'exception ancienne vers 'except'",
+          "it": "locuzione d'eccezione antica verso 'except'",
+          "de": "alte Ausnahmewendung zu 'except'"
+        }
+      }
+    ],
+    "1nephi-2:9": [
+      {
+        "old": "O that thou mightest be",
+        "new": "Oh, I wish you could be",
+        "why": {
+          "en": "optative 'mightest' to modern wish",
+          "es": "deseo optativo 'mightest' en forma actual",
+          "pt": "desejo optativo 'mightest' em forma atual",
+          "fr": "souhait optatif 'mightest' modernisé",
+          "it": "desiderio ottativo 'mightest' modernizzato",
+          "de": "Wunschform 'mightest' modernisiert"
+        }
+      }
+    ],
+    "1nephi-2:11": [
+      {
+        "old": "stiffneckedness",
+        "new": "stubbornness",
+        "why": {
+          "en": "hebraic yoke metaphor clarified",
+          "es": "metáfora hebrea del yugo explicada",
+          "pt": "metáfora hebraica do jugo explicada",
+          "fr": "métaphore hébraïque du joug clarifiée",
+          "it": "metafora ebraica del giogo chiarita",
+          "de": "hebräische Jochmetapher erklärt"
+        }
+      }
+    ],
+    "1nephi-2:14": [
+      {
+        "old": "durst not utter",
+        "new": "unable to argue back",
+        "why": {
+          "en": "archaic 'durst' (= dared) updated",
+          "es": "verbo arcaico 'durst' (= atreverse) aclarado",
+          "pt": "verbo arcaico 'durst' (= ousar) esclarecido",
+          "fr": "verbe archaïque 'durst' (= oser) clarifié",
+          "it": "verbo arcaico 'durst' (= osare) chiarito",
+          "de": "archaisches 'durst' (= wagen) geklärt"
+        }
+      }
+    ],
+    "1nephi-2:19": [
+      {
+        "old": "lowliness of heart",
+        "new": "a humble heart",
+        "why": {
+          "en": "poetic abstract noun to clear adjective",
+          "es": "sustantivo abstracto poético por adjetivo",
+          "pt": "substantivo abstrato poético por adjetivo",
+          "fr": "nom abstrait poétique vers un adjectif clair",
+          "it": "sostantivo astratto poetico verso un aggettivo",
+          "de": "poetisches Abstraktum zu klarem Adjektiv"
+        }
+      }
+    ],
+    "1nephi-2:20": [
+      {
+        "old": "inasmuch as ye shall keep",
+        "new": "as long as you keep",
+        "why": {
+          "en": "archaic covenant connector updated",
+          "es": "conector condicional de convenio actualizado",
+          "pt": "conector condicional de convênio atualizado",
+          "fr": "connecteur d'alliance archaïque actualisé",
+          "it": "connettivo di alleanza arcaico aggiornato",
+          "de": "archaischer Bundeskonnektor aktualisiert"
+        }
+      }
+    ],
+    "1nephi-2:23": [
+      {
+        "old": "a sore curse",
+        "new": "a severe curse",
+        "why": {
+          "en": "older sense of 'sore' (= severe) updated",
+          "es": "sentido antiguo de 'sore' (= severo) aclarado",
+          "pt": "sentido antigo de 'sore' (= severo) esclarecido",
+          "fr": "sens ancien de 'sore' (= sévère) clarifié",
+          "it": "senso antico di 'sore' (= severo) chiarito",
+          "de": "älterer Sinn von 'sore' (= schwer) geklärt"
+        }
+      }
+    ]
+  }
+}

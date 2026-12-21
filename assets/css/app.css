@@ -1,0 +1,637 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  transition: background-color 0.25s ease, color 0.25s ease;
+  overflow-x: hidden;
+}
+
+.app-header {
+  background-color: var(--bg-header);
+  border-bottom: 1px solid var(--border-color);
+  backdrop-filter: blur(10px);
+  transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.25s ease;
+  will-change: transform;
+}
+
+@media (max-width: 1024px) {
+  .app-header.header-hidden {
+    transform: translateY(-100%);
+  }
+}
+
+.reading-progress-track {
+  position: fixed;
+  top: 50%;
+  right: 4px;
+  transform: translateY(-50%);
+  width: 4px;
+  height: min(56vh, 360px);
+  border-radius: 9999px;
+  z-index: 32;
+  pointer-events: none;
+  background-color: var(--border-color);
+  opacity: 0.72;
+  transition: opacity 0.2s ease;
+}
+
+@media (min-width: 640px) {
+  .reading-progress-track {
+    right: 10px;
+  }
+}
+
+@media (min-width: 1025px) {
+  .reading-progress-track {
+    right: max(50px, calc((100vw - 80rem) / 2 + 50px));
+  }
+}
+
+.reading-progress-fill {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  width: 100%;
+  height: 0%;
+  border-radius: 9999px;
+  background-color: var(--accent);
+  transition: height 0.12s ease-out, opacity 0.2s ease;
+}
+
+.verse-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.25s ease;
+}
+
+.verse-card.highlight-target {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.25);
+}
+
+.verse-text {
+  font-family: 'Merriweather', Georgia, serif;
+  font-size: var(--font-size-verse);
+  line-height: 1.72;
+  white-space: pre-line;
+}
+
+/* Resaltado interactivo de concordancias dentro del texto del versículo */
+.conc-inline-link {
+  display: inline;
+  font: inherit;
+  line-height: inherit;
+  text-align: inherit;
+  border: none;
+  background-color: var(--accent-soft);
+  color: var(--accent);
+  border-bottom: 2px dotted var(--accent);
+  border-radius: 4px;
+  padding: 1px 4px;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.conc-inline-link:hover,
+.conc-inline-link:focus-visible {
+  background-color: var(--accent);
+  color: #ffffff;
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+button:focus-visible,
+select:focus-visible,
+input:focus-visible,
+summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.personal-note-box {
+  background-color: var(--accent-soft);
+  border-left: 3px solid var(--accent);
+  border-radius: 0.65rem;
+  padding: 0.55rem 0.75rem;
+  font-size: 0.76rem;
+  line-height: 1.5;
+}
+
+/* Cuadrícula responsiva pura (sin recalcular window.innerWidth en JS) */
+.verse-cols-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+}
+
+@media (min-width: 768px) {
+  .verse-cols-grid[data-cols="2"] {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .verse-cols-grid[data-cols="3"] {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.subtle-box {
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border-color);
+}
+
+select, button, input {
+  font-family: 'Inter', sans-serif;
+}
+
+.custom-select {
+  background-color: var(--bg-card);
+  color: var(--text-main);
+  border: 1px solid var(--border-color);
+}
+
+/* Cajón desplegable móvil / tablet */
+.controls-drawer {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: max-height 0.3s ease, opacity 0.2s ease, padding 0.2s ease;
+}
+
+.controls-drawer.open {
+  max-height: 780px;
+  opacity: 1;
+  padding-top: 0.65rem;
+  padding-bottom: 0.35rem;
+}
+
+@media (min-width: 1025px) {
+  .controls-drawer {
+    max-height: none !important;
+    opacity: 1 !important;
+    overflow: visible !important;
+    padding-top: 0.65rem;
+  }
+}
+
+/* Flechas flotantes laterales en escritorio (>= 1025px) */
+.desktop-nav-arrow {
+  position: fixed;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 35;
+  width: 46px;
+  height: 76px;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--bg-card);
+  color: var(--text-main);
+  border: 1px solid var(--border-color);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 1.75rem;
+  font-weight: 600;
+}
+
+@media (min-width: 1025px) {
+  .desktop-nav-arrow {
+    display: flex;
+  }
+}
+
+.desktop-nav-arrow:hover:not(:disabled) {
+  background-color: var(--accent);
+  color: #ffffff;
+  border-color: var(--accent);
+  transform: translateY(-50%) scale(1.05);
+}
+
+.desktop-nav-arrow:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.desktop-nav-left {
+  left: 12px;
+  border-radius: 14px;
+}
+
+.desktop-nav-right {
+  right: 12px;
+  border-radius: 14px;
+}
+
+/* Animación de transición de capítulo */
+@keyframes slideFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.chapter-animate {
+  animation: slideFadeIn 0.25s ease-out;
+}
+
+mark.search-hit {
+  background-color: #fde047;
+  color: #1e293b;
+  border-radius: 3px;
+  padding: 0 2px;
+}
+
+body.theme-dark mark.search-hit {
+  background-color: #ca8a04;
+  color: #ffffff;
+}
+
+/* Modo lectura continua: punto seguido y punto aparte */
+.reading-mode-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  font-family: 'Merriweather', Georgia, serif;
+  font-size: calc(var(--font-size-verse) * 1.05);
+  line-height: 1.88;
+}
+
+.reading-para {
+  margin: 0 0 1.15rem 0;
+  text-indent: 0;
+}
+
+.reading-para:last-child {
+  margin-bottom: 0;
+}
+
+.reading-para--block {
+  white-space: pre-line;
+}
+
+.reading-verse-inline {
+  border-radius: 5px;
+  padding: 1px 2px;
+  transition: background-color 0.35s ease, box-shadow 0.35s ease;
+}
+
+.reading-verse-inline.highlight-target {
+  background-color: var(--accent-soft);
+  box-shadow: 0 0 0 2px var(--accent);
+}
+
+.reading-verse-num {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.72em;
+  font-weight: 700;
+  color: var(--accent);
+  vertical-align: super;
+  margin-right: 0.25rem;
+  margin-left: 0.15rem;
+  user-select: none;
+  opacity: 0.9;
+}
+
+.mode-switch-btn {
+  transition: background-color 0.18s ease, color 0.18s ease;
+}
+
+.mode-switch-btn.active {
+  background-color: var(--accent);
+  color: #ffffff;
+}
+
+/* Nuevo diseño del menú de vista: chips / pills interactivos */
+.controls-bar-inner {
+  border-top: 1px solid var(--border-color);
+}
+
+.toggle-pill {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.toggle-pill .pill-face {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.34rem 0.72rem;
+  border-radius: 9999px;
+  border: 1px solid var(--border-color);
+  background-color: transparent;
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1.1;
+  transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease, box-shadow 0.16s ease, transform 0.12s ease;
+}
+
+.toggle-pill:hover .pill-face {
+  border-color: var(--accent);
+  color: var(--text-main);
+}
+
+.toggle-pill:active .pill-face {
+  transform: scale(0.97);
+}
+
+.toggle-pill .pill-dot {
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 9999px;
+  background-color: var(--border-color);
+  transition: background-color 0.16s ease, transform 0.16s ease;
+  flex-shrink: 0;
+}
+
+.toggle-pill input:checked + .pill-face {
+  background-color: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent-soft-text);
+  font-weight: 600;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.06);
+}
+
+.toggle-pill input:checked + .pill-face .pill-dot {
+  background-color: var(--accent);
+  transform: scale(1.1);
+}
+
+.toggle-pill input:focus-visible + .pill-face {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.toolbar-divider {
+  width: 1px;
+  height: 1.25rem;
+  background-color: var(--border-color);
+  flex-shrink: 0;
+}
+
+.segmented-group {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px;
+  border-radius: 0.75rem;
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border-color);
+  gap: 2px;
+}
+
+.segmented-btn {
+  padding: 0.28rem 0.6rem;
+  border-radius: 0.55rem;
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.segmented-btn:hover {
+  color: var(--text-main);
+}
+
+/* Pestañas del modal de Concordancias / Glosario */
+.conc-tab-btn {
+  padding: 0.42rem 0.9rem;
+  border-radius: 0.65rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  border: 1px solid transparent;
+  color: var(--text-muted);
+  background: transparent;
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+
+.conc-tab-btn:hover {
+  color: var(--text-main);
+}
+
+.conc-tab-btn.active {
+  background-color: var(--accent-soft);
+  color: var(--accent-soft-text);
+  border-color: var(--accent);
+}
+
+/* Tarjeta colapsable de Contexto Histórico */
+.context-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 1rem;
+  overflow: hidden;
+  text-align: left;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.context-card summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 0.65rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-main);
+  user-select: none;
+}
+
+.context-card summary::-webkit-details-marker {
+  display: none;
+}
+
+.context-card[open] summary {
+  border-bottom: 1px solid var(--border-color);
+  background-color: var(--bg-subtle);
+}
+
+.context-chevron {
+  transition: transform 0.2s ease;
+  font-size: 0.7rem;
+  opacity: 0.7;
+}
+
+.context-card[open] .context-chevron {
+  transform: rotate(180deg);
+}
+
+/* Panel "Qué cambió y por qué" */
+.changes-panel {
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border-color);
+  border-left: 3px solid var(--accent);
+  border-radius: 0.75rem;
+  padding: 0.65rem 0.85rem;
+  font-size: 0.75rem;
+  line-height: 1.55;
+}
+
+.change-chip {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.28rem 0.6rem;
+  border-radius: 0.5rem;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  font-size: 0.72rem;
+  line-height: 1.4;
+}
+
+.change-old {
+  text-decoration: line-through;
+  opacity: 0.65;
+}
+
+.change-arrow {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.change-new {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.change-why {
+  opacity: 0.85;
+  font-style: italic;
+}
+
+.change-why::before {
+  content: "— ";
+  font-style: normal;
+  opacity: 0.55;
+}
+
+/* Botón de audio en el encabezado */
+.audio-btn-playing {
+  background-color: var(--accent) !important;
+  color: #ffffff !important;
+  border-color: var(--accent) !important;
+}
+
+/* Marcadores de versículo y estado de capítulo leído */
+.bookmark-btn.bookmarked {
+  background-color: var(--accent-soft);
+  color: var(--accent);
+  border-color: var(--accent);
+  font-weight: 600;
+  opacity: 1;
+}
+
+.verse-card.is-bookmarked {
+  border-left: 3px solid var(--accent);
+}
+
+.read-status-btn.is-read {
+  background-color: var(--accent-soft);
+  color: var(--accent-soft-text);
+  border-color: var(--accent);
+  font-weight: 600;
+}
+
+/* Resaltado activo durante lectura en voz alta versículo por versículo */
+.verse-card.audio-speaking {
+  border-color: var(--accent);
+  background-color: var(--accent-soft);
+  box-shadow: 0 0 0 2px var(--accent);
+}
+
+.reading-verse-inline.audio-speaking {
+  background-color: var(--accent-soft);
+  color: var(--accent-soft-text);
+  box-shadow: 0 0 0 2px var(--accent);
+}
+
+/* Grupo compacto de acciones en tarjeta de versículo */
+.verse-action-group {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 0.6rem;
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-subtle);
+  overflow: hidden;
+}
+
+.verse-action-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.28rem;
+  padding: 0.32rem 0.55rem;
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.verse-action-btn:hover {
+  color: var(--text-main);
+  background-color: rgba(148, 163, 184, 0.14);
+}
+
+.verse-action-btn.bookmarked {
+  background-color: var(--accent-soft);
+  color: var(--accent-soft-text);
+  font-weight: 600;
+}
+
+.verse-action-sep {
+  width: 1px;
+  height: 1rem;
+  background-color: var(--border-color);
+}
+
+/* Densidad compacta de estudio */
+body.density-compact .verse-card {
+  padding: 0.75rem 1rem;
+}
+
+body.density-compact .verse-text {
+  line-height: 1.48;
+}
+
+body.density-compact #versesContainer {
+  gap: 0.6rem;
+}
+
+body.density-compact #versesContainer > * + * {
+  margin-top: 0.6rem;
+}
+
+body.density-compact .reading-mode-card {
+  padding: 1.25rem 1.5rem;
+  line-height: 1.65;
+}
+
+body.density-compact .reading-para {
+  margin-bottom: 0.75rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

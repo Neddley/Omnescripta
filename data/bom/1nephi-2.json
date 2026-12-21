@@ -1,0 +1,986 @@
+{
+  "book_id": "1nephi",
+  "chapter": 2,
+  "titles": {
+    "en": "Lehi takes his family into the wilderness by the Red Sea; Laman and Lemuel murmur; Nephi seeks the Lord",
+    "es": "Lehi lleva a su familia al desierto junto al Mar Rojo; Lamán y Lemuel murmuran; Nefi busca al Señor",
+    "pt": "Leí leva sua família ao deserto junto ao Mar Vermelho; Lamã e Lemuel murmuram; Néfi busca o Senhor",
+    "fr": "Léhi emmène sa famille dans le désert près de la mer Rouge ; Laman et Lémuel murmurent ; Néphi cherche le Seigneur",
+    "it": "Lehi conduce la sua famiglia nel deserto presso il Mar Rosso; Laman e Lemuele mormorano; Nefi cerca il Signore",
+    "de": "Lehi führt seine Familie in die Wildnis am Roten Meer; Laman und Lemuel murren; Nephi sucht den Herrn"
+  },
+  "verses": [
+    {
+      "v": 1,
+      "en": "For behold, it came to pass that the Lord spake unto my father, yea, even in a dream, and said unto him: Blessed art thou Lehi, because of the things which thou hast done; and because thou hast been faithful and declared unto this people the things which I commanded thee, behold, they seek to take away thy life.",
+      "refs": [
+        "1nephi-1:20",
+        "1nephi-2:2"
+      ],
+      "translations": {
+        "en": {
+          "dyn": "Then the Lord spoke to my father in a dream and said: 'You are blessed, Lehi, because of what you have done. Because you have been faithful and told this people what I commanded you, they are now trying to kill you.'"
+        },
+        "es": {
+          "lit": "Porque he aquí, aconteció que el Señor habló a mi padre, sí, en un sueño, y le dijo: Bendito eres, Lehi, por las cosas que has hecho; y porque has sido fiel y has declarado a este pueblo las cosas que te mandé, he aquí, buscan quitarte la vida.",
+          "dyn": "Sucedió que el Señor le habló a mi padre en un sueño y le dijo: «Bendito seas, Lehi, por todo lo que has hecho; como has sido fiel y has anunciado a este pueblo lo que te ordené, ahora buscan quitarte la vida»."
+        },
+        "pt": {
+          "lit": "Pois eis que aconteceu que o Senhor falou a meu pai, sim, em um sonho, e disse-lhe: Bendito és tu, Leí, por causa das coisas que fizeste; e porque foste fiel e declaraste a este povo as coisas que te ordenei, eis que procuram tirar-te a vida.",
+          "dyn": "Pois aconteceu que o Senhor falou a meu pai em sonho e lhe disse: «Abençoado és tu, Leí, pelo que fizeste; porque foste fiel e anunciaste a este povo o que te ordenei, eis que procuram tirar-te a vida»."
+        },
+        "fr": {
+          "lit": "Car voici, il arriva que le Seigneur parla à mon père, oui, en songe, et lui dit : Tu es béni, Léhi, à cause des choses que tu as faites ; et parce que tu as été fidèle et as déclaré à ce peuple les choses que je t'ai commandées, voici, ils cherchent à t'ôter la vie.",
+          "dyn": "Il arriva que le Seigneur parla à mon père en songe et lui dit : « Tu es béni, Léhi, pour ce que tu as accompli ; parce que tu as été fidèle et as annoncé à ce peuple ce que je t'avais ordonné, voici qu'ils cherchent à t'ôter la vie. »"
+        },
+        "it": {
+          "lit": "Poiché ecco, avvenne che il Signore parlò a mio padre, sì, in sogno, e gli disse: Benedetto sei tu, Lehi, a motivo delle cose che hai fatto; e poiché sei stato fedele e hai dichiarato a questo popolo le cose che ti ho comandato, ecco, essi cercano di toglierti la vita.",
+          "dyn": "Accadde infatti che il Signore parlò a mio padre in sogno e gli disse: «Benedetto sei tu, Lehi, per ciò che hai compiuto; poiché sei stato fedele e hai annunciato a questo popolo ciò che ti ho comandato, ecco, cercano di toglierti la vita»."
+        },
+        "de": {
+          "lit": "Denn siehe, es begab sich, dass der Herr zu meinem Vater sprach, ja, in einem Traum, und zu ihm sagte: Gesegnet bist du, Lehi, wegen der Dinge, die du getan hast; und weil du treu gewesen bist und diesem Volk die Dinge verkündet hast, die ich dir geboten habe, siehe, trachten sie danach, dir das Leben zu nehmen.",
+          "dyn": "Denn siehe, der Herr sprach im Traum zu meinem Vater und sagte zu ihm: »Gesegnet bist du, Lehi, für alles, was du getan hast; weil du treu gewesen bist und diesem Volk verkündet hast, was ich dir aufgetragen habe, trachten sie dir nun nach dem Leben.«"
+        }
+      }
+    },
+    {
+      "v": 2,
+      "en": "And it came to pass that the Lord commanded my father, even in a dream, that he should take his family and depart into the wilderness.",
+      "refs": [
+        "1nephi-0:2",
+        "1nephi-2:4"
+      ],
+      "translations": {
+        "en": {
+          "dyn": "In that dream, the Lord commanded my father to take his family and leave for the wilderness."
+        },
+        "es": {
+          "lit": "Y aconteció que el Señor mandó a mi padre, en un sueño, que tomase a su familia y partiese hacia el desierto.",
+          "dyn": "Entonces el Señor le ordenó a mi padre en ese sueño que reuniera a su familia y partiera hacia el desierto."
+        },
+        "pt": {
+          "lit": "E aconteceu que o Senhor ordenou a meu pai, em um sonho, que tomasse sua família e partisse para o deserto.",
+          "dyn": "E aconteceu que o Senhor ordenou a meu pai, em sonho, que reunisse sua família e partisse para o deserto."
+        },
+        "fr": {
+          "lit": "Et il arriva que le Seigneur commanda à mon père, en songe, de prendre sa famille et de partir dans le désert.",
+          "dyn": "Le Seigneur ordonna alors à mon père, en songe, de prendre sa famille et de partir dans le désert."
+        },
+        "it": {
+          "lit": "E avvenne che il Signore comandò a mio padre, in sogno, di prendere la sua famiglia e di partire nel deserto.",
+          "dyn": "E il Signore comandò a mio padre, in sogno, di prendere con sé la sua famiglia e di incamminarsi nel deserto."
+        },
+        "de": {
+          "lit": "Und es begab sich, dass der Herr meinem Vater in einem Traum gebot, er solle seine Familie nehmen und in die Wildnis ziehen.",
+          "dyn": "Da gebot der Herr meinem Vater im Traum, seine Familie zu nehmen und in die Wildnis aufzubrechen."
+        }
+      }
+    },
+    {
+      "v": 3,
+      "en": "And it came to pass that he was obedient unto the word of the Lord, wherefore he did as the Lord commanded him.",
+      "breakAfter": true,
+      "translations": {
+        "en": {
+          "dyn": "He obeyed the word of the Lord and did exactly what the Lord commanded him."
+        },
+        "es": {
+          "lit": "Y aconteció que fue obediente a la palabra del Señor, por lo cual hizo como el Señor le mandó.",
+          "dyn": "Mi padre obedeció de inmediato la palabra del Señor e hizo exactamente lo que le había ordenado."
+        },
+        "pt": {
+          "lit": "E aconteceu que ele foi obediente à palavra do Senhor, pelo que fez como o Senhor lhe ordenara.",
+          "dyn": "Ele obedeceu prontamente à palavra do Senhor e fez exatamente o que lhe fora ordenado."
+        },
+        "fr": {
+          "lit": "Et il arriva qu'il fut obéissant à la parole du Seigneur, c'est pourquoi il fit comme le Seigneur le lui avait commandé.",
+          "dyn": "Il obéit aussitôt à la parole du Seigneur et fit exactement ce que le Seigneur lui avait ordonné."
+        },
+        "it": {
+          "lit": "E avvenne che egli fu obbediente alla parola del Signore, per cui fece come il Signore gli aveva comandato.",
+          "dyn": "Egli obbedì prontamente alla parola del Signore e fece esattamente quanto gli era stato comandato."
+        },
+        "de": {
+          "lit": "Und es begab sich, dass er dem Wort des Herrn gehorsam war, weshalb er tat, wie der Herr ihm geboten hatte.",
+          "dyn": "Er gehorchte dem Wort des Herrn und tat genau das, was der Herr ihm geboten hatte."
+        }
+      }
+    },
+    {
+      "v": 4,
+      "en": "And it came to pass that he departed into the wilderness. And he left his house, and the land of his inheritance, and his gold, and his silver, and his precious things, and took nothing with him, save it were his family, and provisions, and tents, and departed into the wilderness.",
+      "refs": [
+        "1nephi-2:11"
+      ],
+      "translations": {
+        "en": {
+          "dyn": "So he left for the wilderness, leaving behind his house, his inherited land, his gold, his silver, and his valuables. He took nothing with him except his family, supplies, and tents."
+        },
+        "es": {
+          "lit": "Y aconteció que partió hacia el desierto. Y dejó su casa, y la tierra de su herencia, y su oro, y su plata, y sus cosas preciosas, y no llevó nada consigo, salvo su familia, y provisiones, y tiendas, y partió hacia el desierto.",
+          "dyn": "Así partió hacia el desierto, dejando atrás su casa, las tierras de su herencia, su oro, su plata y todos sus bienes valiosos; no llevó nada consigo excepto a su familia, provisiones y tiendas de campaña."
+        },
+        "pt": {
+          "lit": "E aconteceu que partiu para o deserto. E deixou sua casa, e a terra de sua herança, e seu ouro, e sua prata, e suas coisas preciosas, e nada levou consigo, salvo sua família, e provisões, e tendas, e partiu para o deserto.",
+          "dyn": "Partiu então para o deserto, deixando para trás sua casa, a terra de sua herança, seu ouro, sua prata e seus bens preciosos; não levou nada consigo, a não ser sua família, provisões e tendas."
+        },
+        "fr": {
+          "lit": "Et il arriva qu'il partit dans le désert. Et il laissa sa maison, et la terre de son héritage, et son or, et son argent, et ses choses précieuses, et n'emporta rien avec lui, si ce n'est sa famille, et des provisions, et des tentes, et partit dans le désert.",
+          "dyn": "Il partit donc dans le désert, abandonnant sa maison, ses terres patrimoniales, son or, son argent et ses biens précieux ; il n'emporta rien avec lui, hormis sa famille, des vivres et des tentes."
+        },
+        "it": {
+          "lit": "E avvenne che partì nel deserto. E lasciò la sua casa, e la terra della sua eredità, e il suo oro, e il suo argento, e le sue cose preziose, e non prese nulla con sé, salvo la sua famiglia, e provviste, e tende, e partì nel deserto.",
+          "dyn": "Partì così nel deserto, lasciando la propria casa, la terra della sua eredità, l'oro, l'argento e ogni cosa preziosa; non portò nulla con sé tranne la sua famiglia, provviste e tende."
+        },
+        "de": {
+          "lit": "Und es begab sich, dass er in die Wildnis zog. Und er verließ sein Haus und das Land seines Erbteils und sein Gold und sein Silber und seine kostbaren Dinge und nahm nichts mit sich außer seiner Familie und Vorräten und Zelten und zog in die Wildnis.",
+          "dyn": "So zog er in die Wildnis hinaus und ließ sein Haus, seinen ererbten Grundbesitz, sein Gold, sein Silber und alle Kostbarkeiten zurück; er nahm nichts mit sich außer seiner Familie, Proviant und Zelten."
+        }
+      }
+    },
+    {
+      "v": 5,
+      "en": "And he came down by the borders near the shore of the Red Sea; and he traveled in the wilderness in the borders which are nearer the Red Sea; and he did travel in the wilderness with his family, which consisted of my mother, Sariah, and my elder brothers, who were Laman, Lemuel, and Sam.",
+      "translations": {
+        "en": {
+          "dyn": "He traveled down toward the region near the Red Sea and journeyed through the wilderness close to its shore with his family: my mother, Sariah, and my older brothers, Laman, Lemuel, and Sam."
+        },
+        "es": {
+          "lit": "Y descendió por las fronteras cerca de la costa del Mar Rojo; y viajó por el desierto en las fronteras que están más cerca del Mar Rojo; y viajó por el desierto con su familia, que consistía en mi madre Saríah y mis hermanos mayores, que eran Lamán, Lemuel y Sam.",
+          "dyn": "Descendió hacia la región cercana a la costa del Mar Rojo y avanzó por el desierto bordeando esa zona junto con toda su familia: mi madre, Saríah, y mis hermanos mayores, Lamán, Lemuel y Sam."
+        },
+        "pt": {
+          "lit": "E desceu pelas fronteiras perto da costa do Mar Vermelho; e viajou pelo deserto nas fronteiras que estão mais perto do Mar Vermelho; e viajou pelo deserto com sua família, que consistia em minha mãe, Saria, e meus irmãos mais velhos, que eram Lamã, Lemuel e Sam.",
+          "dyn": "Desceu pela região próxima à costa do Mar Vermelho e viajou pelo deserto acompanhando essa margem com sua família, formada por minha mãe, Saria, e meus irmãos mais velhos: Lamã, Lemuel e Sam."
+        },
+        "fr": {
+          "lit": "Et il descendit par les frontières près du rivage de la mer Rouge ; et il voyagea dans le désert dans les frontières qui sont plus proches de la mer Rouge ; et il voyagea dans le désert avec sa famille, qui se composait de ma mère, Sariah, et de mes frères aînés, qui étaient Laman, Lémuel et Sam.",
+          "dyn": "Il descendit vers les régions bordant le rivage de la mer Rouge et avança dans le désert le long de cette côte avec sa famille, composée de ma mère, Sariah, et de mes frères aînés, Laman, Lémuel et Sam."
+        },
+        "it": {
+          "lit": "E scese lungo i confini vicino alla riva del Mar Rosso; e viaggiò nel deserto nei confini che sono più vicini al Mar Rosso; e viaggiò nel deserto con la sua famiglia, che consisteva di mia madre, Saria, e dei miei fratelli maggiori, che erano Laman, Lemuele e Sam.",
+          "dyn": "Scese lungo le regioni vicine alla riva del Mar Rosso e camminò nel deserto costeggiando quel tratto insieme alla sua famiglia, composta da mia madre, Saria, e dai miei fratelli maggiori, Laman, Lemuele e Sam."
+        },
+        "de": {
+          "lit": "Und er zog hinab an den Grenzen nahe dem Ufer des Roten Meeres; und er reiste in der Wildnis in den Grenzgebieten, die näher am Roten Meer liegen; und er reiste in der Wildnis mit seiner Familie, die aus meiner Mutter Saria und meinen älteren Brüdern bestand, welche Laman, Lemuel und Sam waren.",
+          "dyn": "Er zog hinab in das Gebiet nahe dem Ufer des Roten Meeres und wanderte durch die Wildnis entlang der Küstenregion zusammen mit seiner Familie: meiner Mutter Saria und meinen älteren Brüdern Laman, Lemuel und Sam."
+        }
+      }
+    },
+    {
+      "v": 6,
+      "en": "And it came to pass that when he had traveled three days in the wilderness, he pitched his tent in a valley by the side of a river of water.",
+      "refs": [
+        "1nephi-0:2",
+        "1nephi-2:8"
+      ],
+      "translations": {
+        "en": {
+          "dyn": "After three days of traveling through the wilderness, he pitched his tent in a valley next to a river."
+        },
+        "es": {
+          "lit": "Y aconteció que cuando hubo viajado tres días por el desierto, plantó su tienda en un valle junto a un río de agua.",
+          "dyn": "Después de caminar tres días por el desierto, acampó levantando su tienda en un valle a la orilla de un río."
+        },
+        "pt": {
+          "lit": "E aconteceu que, quando havia viajado três dias pelo deserto, armou sua tenda em um vale ao lado de um rio de água.",
+          "dyn": "Depois de viajar três dias pelo deserto, armou sua tenda em um vale à margem de um rio."
+        },
+        "fr": {
+          "lit": "Et il arriva que lorsqu'il eut voyagé trois jours dans le désert, il dressa sa tente dans une vallée au bord d'une rivière d'eau.",
+          "dyn": "Après avoir marché trois jours dans le désert, il dressa sa tente dans une vallée au bord d'une rivière."
+        },
+        "it": {
+          "lit": "E avvenne che quando ebbe viaggiato tre giorni nel deserto, piantò la sua tenda in una valle accanto a un fiume d'acqua.",
+          "dyn": "Dopo aver camminato tre giorni nel deserto, piantò la sua tenda in una valle lungo la riva di un fiume."
+        },
+        "de": {
+          "lit": "Und es begab sich, als er drei Tage in der Wildnis gereist war, schlug er sein Zelt in einem Tal an der Seite eines Wasserflusses auf.",
+          "dyn": "Nachdem er drei Tage durch die Wildnis gewandert war, schlug er sein Zelt in einem Tal am Ufer eines Flusses auf."
+        }
+      }
+    },
+    {
+      "v": 7,
+      "en": "And it came to pass that he built an altar of stones, and made an offering unto the Lord, and gave thanks unto the Lord our God.",
+      "breakAfter": true,
+      "translations": {
+        "en": {
+          "dyn": "There he built an altar out of stones, made an offering to the Lord, and gave thanks to the Lord our God."
+        },
+        "es": {
+          "lit": "Y aconteció que edificó un altar de piedras, e hizo una ofrenda al Señor, y dio gracias al Señor nuestro Dios.",
+          "dyn": "Allí construyó un altar de piedras, presentó una ofrenda al Señor y expresó su gratitud al Señor nuestro Dios."
+        },
+        "pt": {
+          "lit": "E aconteceu que edificou um altar de pedras, e fez uma oferta ao Senhor, e deu graças ao Senhor nosso Deus.",
+          "dyn": "Ali construiu um altar de pedras, apresentou uma oferta ao Senhor e deu graças ao Senhor nosso Deus."
+        },
+        "fr": {
+          "lit": "Et il arriva qu'il bâtit un autel de pierres, et fit une offrande au Seigneur, et rendit grâces au Seigneur notre Dieu.",
+          "dyn": "Il bâtit alors un autel de pierres, présenta une offrande au Seigneur et rendit grâce au Seigneur notre Dieu."
+        },
+        "it": {
+          "lit": "E avvenne che costruì un altare di pietre, e fece un'offerta al Signore, e rese grazie al Signore nostro Dio.",
+          "dyn": "Lì costruì un altare di pietre, presentò un'offerta al Signore e rese grazie al Signore nostro Dio."
+        },
+        "de": {
+          "lit": "Und es begab sich, dass er einen Altar aus Steinen baute und dem Herrn ein Opfer darbrachte und dem Herrn, unserem Gott, dankte.",
+          "dyn": "Dort errichtete er einen Altar aus Steinen, brachte dem Herrn ein Opfer dar und dankte dem Herrn, unserem Gott."
+        }
+      }
+    },
+    {
+      "v": 8,
+      "en": "And it came to pass that he called the name of the river, Laman, and it emptied into the Red Sea; and the valley was in the borders near the mouth thereof.",
+      "refs": [
+        "1nephi-2:9",
+        "1nephi-2:10"
+      ],
+      "translations": {
+        "en": {
+          "dyn": "He named the river Laman. It flowed into the Red Sea, and the valley lay near its mouth."
+        },
+        "es": {
+          "lit": "Y aconteció que llamó el nombre del río Lamán, y desembocaba en el Mar Rojo; y el valle estaba en las fronteras cerca de su desembocadura.",
+          "dyn": "Puso al río el nombre de Lamán —el cual desembocaba en el Mar Rojo—, y el valle se encontraba precisamente cerca de su desembocadura."
+        },
+        "pt": {
+          "lit": "E aconteceu que chamou o nome do rio de Lamã, e ele desaguava no Mar Vermelho; e o vale ficava nas fronteiras perto da sua foz.",
+          "dyn": "Deu ao rio o nome de Lamã, o qual desaguava no Mar Vermelho; e o vale situava-se bem próximo à sua foz."
+        },
+        "fr": {
+          "lit": "Et il arriva qu'il donna à la rivière le nom de Laman, et elle se jetait dans la mer Rouge ; et la vallée se trouvait dans les frontières près de son embouchure.",
+          "dyn": "Il nomma cette rivière Laman — elle se jetait dans la mer Rouge — et la vallée s'étendait tout près de son embouchure."
+        },
+        "it": {
+          "lit": "E avvenne che chiamò il nome del fiume Laman, ed esso sfociava nel Mar Rosso; e la valle era nei confini vicino alla sua foce.",
+          "dyn": "Diede al fiume il nome di Laman — che sfociava nel Mar Rosso — e la valle si trovava proprio vicino alla sua foce."
+        },
+        "de": {
+          "lit": "Und es begab sich, dass er den Namen des Flusses Laman nannte, und er mündete in das Rote Meer; und das Tal lag in den Grenzgebieten nahe dessen Mündung.",
+          "dyn": "Er nannte den Fluss Laman — dieser mündete in das Rote Meer —, und das Tal lag unmittelbar nahe seiner Mündung."
+        }
+      }
+    },
+    {
+      "v": 9,
+      "en": "And when my father saw that the waters of the river emptied into the fountain of the Red Sea, he spake unto Laman, saying: O that thou mightest be like unto this river, continually running into the fountain of all righteousness!",
+      "refs": [
+        "1nephi-2:8",
+        "1nephi-2:10"
+      ],
+      "translations": {
+        "en": {
+          "dyn": "When my father watched the river empty into the Red Sea, he spoke to Laman: 'Oh, I wish you could be like this river, continually flowing into the source of all righteousness!'",
+          "note": "Hebrew poetic parallelism: Lehi uses two lasting landmarks of the camp (the flowing river and the steadfast valley) as moral metaphors for his two oldest sons."
+        },
+        "es": {
+          "lit": "Y cuando mi padre vio que las aguas del río desembocaban en la fuente del Mar Rojo, habló a Lamán, diciendo: ¡Oh, si fueses semejante a este río, corriendo continuamente hacia la fuente de toda rectitud!",
+          "dyn": "Al contemplar cómo las aguas del río fluían hacia el inmenso Mar Rojo, mi padre le habló a Lamán y le dijo: «¡Ojalá fueras como este río, fluyendo sin cesar hacia la fuente de toda justicia!».",
+          "note": "Paralelismo poético hebreo: Lehi toma los dos rasgos físicos permanentes del campamento (el río constante y el valle firme) como metáforas morales para sus dos hijos mayores."
+        },
+        "pt": {
+          "lit": "E quando meu pai viu que as águas do rio desaguavam na fonte do Mar Vermelho, falou a Lamã, dizendo: Oh, pudesses tu ser semelhante a este rio, correndo continuamente para a fonte de toda retidão!",
+          "dyn": "Ao ver que as águas do rio corriam para a imensidão do Mar Vermelho, meu pai disse a Lamã: «Quem dera fosses como este rio, fluindo continuamente para a fonte de toda retidão!».",
+          "note": "Paralelismo poético hebraico: Leí usa o rio contínuo e o vale firme como metáforas morais."
+        },
+        "fr": {
+          "lit": "Et lorsque mon père vit que les eaux de la rivière se jetaient dans la source de la mer Rouge, il parla à Laman, disant : Oh, puisses-tu être semblable à cette rivière, coulant continuellement vers la source de toute justice !",
+          "dyn": "En voyant les eaux de la rivière se déverser dans l'immensité de la mer Rouge, mon père s'adressa à Laman : « Ah, puisses-tu être semblable à cette rivière, coulant sans relâche vers la source de toute justice ! »",
+          "note": "Parallélisme poétique hébraïque : Léhi emploie la rivière continue et la vallée ferme comme métaphores."
+        },
+        "it": {
+          "lit": "E quando mio padre vide che le acque del fiume sfociavano nella fonte del Mar Rosso, parlò a Laman, dicendo: Oh, potessi tu essere simile a questo fiume, che scorre continuamente verso la fonte di ogni rettitudine!",
+          "dyn": "Quando mio padre vide che le acque del fiume confluivano nel grande Mar Rosso, disse a Laman: «Oh, fossi tu simile a questo fiume, che scorre senza sosta verso la fonte di ogni rettitudine!».",
+          "note": "Parallelismo poetico ebraico: Lehi usa il fiume continuo e la valle salda come metafore morali."
+        },
+        "de": {
+          "lit": "Und als mein Vater sah, dass die Wasser des Flusses in die Quelle des Roten Meeres mündeten, sprach er zu Laman und sagte: O dass du diesem Fluss gleichen möchtest, der beständig in die Quelle aller Rechtschaffenheit fließt!",
+          "dyn": "Als mein Vater sah, wie die Wasser des Flusses in die Weite des Roten Meeres strömten, sagte er zu Laman: »Ach, wärst du doch wie dieser Fluss, der unaufhörlich der Quelle aller Rechtschaffenheit entgegenströmt!«",
+          "note": "Hebräischer Parallelismus: Lehi nutzt den stetigen Fluss und das feste Tal als moralische Bilder."
+        }
+      }
+    },
+    {
+      "v": 10,
+      "en": "And he also spake unto Lemuel: O that thou mightest be like unto this valley, firm and steadfast, and immovable in keeping the commandments of the Lord!",
+      "breakAfter": true,
+      "refs": [
+        "1nephi-2:9"
+      ],
+      "translations": {
+        "en": {
+          "dyn": "He also spoke to Lemuel: 'Oh, I wish you could be like this valley—firm, steady, and unshakable in keeping the Lord's commandments!'"
+        },
+        "es": {
+          "lit": "Y también habló a Lemuel: ¡Oh, si fueses semejante a este valle, firme y constante, e inconmovible en guardar los mandamientos del Señor!",
+          "dyn": "Y también le dijo a Lemuel: «¡Ojalá fueras como este valle: firme, constante e inamovible en obedecer los mandamientos del Señor!»."
+        },
+        "pt": {
+          "lit": "E também falou a Lemuel: Oh, pudesses tu ser semelhante a este vale, firme e constante, e inabalável em guardar os mandamentos do Senhor!",
+          "dyn": "E disse também a Lemuel: «Quem dera fosses como este vale: firme, constante e inabalável em guardar os mandamentos do Senhor!»."
+        },
+        "fr": {
+          "lit": "Et il parla aussi à Lémuel : Oh, puisses-tu être semblable à cette vallée, ferme et constante, et inébranlable à garder les commandements du Seigneur !",
+          "dyn": "Il dit également à Lémuel : « Ah, puisses-tu être semblable à cette vallée : ferme, constant et inébranlable dans l'observation des commandements du Seigneur ! »"
+        },
+        "it": {
+          "lit": "E parlò anche a Lemuele: Oh, potessi tu essere simile a questa valle, saldo e costante, e irremovibile nell'osservare i comandamenti del Signore!",
+          "dyn": "E disse anche a Lemuele: «Oh, fossi tu simile a questa valle: saldo, costante e incrollabile nell'osservare i comandamenti del Signore!»."
+        },
+        "de": {
+          "lit": "Und er sprach auch zu Lemuel: O dass du diesem Tal gleichen möchtest, fest und standhaft und unerschütterlich im Halten der Gebote des Herrn!",
+          "dyn": "Und zu Lemuel sagte er: »Ach, wärst du doch wie dieses Tal: fest, standhaft und unerschütterlich darin, die Gebote des Herrn zu halten!«"
+        }
+      }
+    },
+    {
+      "v": 11,
+      "en": "Now this he spake because of the stiffneckedness of Laman and Lemuel; for behold they did murmur in many things against their father, because he was a visionary man, and had led them out of the land of Jerusalem, to leave the land of their inheritance, and their gold, and their silver, and their precious things, to perish in the wilderness. And this they said he had done because of the foolish imaginations of his heart.",
+      "refs": [
+        "1nephi-2:4",
+        "1nephi-2:12",
+        "1nephi-2:18"
+      ],
+      "inlineRefs": [
+        {
+          "en": "stiffneckedness",
+          "enDyn": "stubbornness",
+          "es": {
+            "lit": "dura cerviz",
+            "dyn": "terquedad"
+          },
+          "pt": {
+            "lit": "obstinação",
+            "dyn": "teimosia"
+          },
+          "fr": {
+            "lit": "roideur de cou",
+            "dyn": "obstination"
+          },
+          "it": {
+            "lit": "caparbietà",
+            "dyn": "ostinazione"
+          },
+          "de": {
+            "lit": "Halsstarrigkeit",
+            "dyn": "Sturheit"
+          },
+          "refs": [
+            "1nephi-2:12",
+            "1nephi-2:18"
+          ]
+        },
+        {
+          "en": "leave the land of their inheritance",
+          "enDyn": "give up their inherited land",
+          "es": {
+            "lit": "dejar la tierra de su herencia",
+            "dyn": "abandonar sus tierras"
+          },
+          "pt": {
+            "lit": "deixarem a terra de sua herança",
+            "dyn": "abandonar Jerusalém, suas terras"
+          },
+          "fr": {
+            "lit": "laisser la terre de leur héritage",
+            "dyn": "abandonner leurs terres"
+          },
+          "it": {
+            "lit": "lasciare la terra della loro eredità",
+            "dyn": "lasciare le loro terre"
+          },
+          "de": {
+            "lit": "das Land ihres Erbteils",
+            "dyn": "ihr Erbland"
+          },
+          "refs": [
+            "1nephi-2:4"
+          ]
+        }
+      ],
+      "translations": {
+        "en": {
+          "dyn": "He said this because of Laman and Lemuel's stubbornness. They kept complaining against their father, calling him a dreamer who had led them out of Jerusalem to give up their inherited land, their gold, their silver, and their valuables just to die in the wilderness. They claimed he had done all this because of the foolish fantasies in his mind.",
+          "note": "The Hebraism 'stiffneckedness' (an ox resisting the yoke) describes willful stubbornness against divine guidance."
+        },
+        "es": {
+          "lit": "Ahora bien, esto habló a causa de la dura cerviz de Lamán y Lemuel; porque he aquí, murmuraban en muchas cosas contra su padre, porque era un hombre visionario, y los había sacado de la tierra de Jerusalén para dejar la tierra de su herencia, y su oro, y su plata, y sus cosas preciosas, para perecer en el desierto. Y decían que había hecho esto a causa de las necias imaginaciones de su corazón.",
+          "dyn": "Les dijo esto por la terquedad de Lamán y Lemuel, pues se quejaban constantemente contra su padre: lo tachaban de visionario iluso por haberlos sacado de Jerusalén, obligándolos a abandonar sus tierras, su oro, su plata y sus bienes para ir a morir en el desierto, todo —según ellos— por las fantasías insensatas de su mente.",
+          "note": "El hebraísmo 'stiffneckedness' ('dura cerviz', metáfora del buey que se resiste al yugo) describe la obstinación voluntaria frente a la guía divina."
+        },
+        "pt": {
+          "lit": "Ora, isto ele falou por causa da obstinação de Lamã e Lemuel; pois eis que murmuravam em muitas coisas contra seu pai, porque era um homem visionário e os havia tirado da terra de Jerusalém, para deixarem a terra de sua herança, e seu ouro, e sua prata, e suas coisas preciosas, para perecerem no deserto. E diziam que ele fizera isso por causa das tolas imaginações de seu coração.",
+          "dyn": "Ele falou assim por causa da teimosia de Lamã e Lemuel, pois murmuravam contra o pai em muitas coisas: diziam que ele era um homem visionário que os fizera abandonar Jerusalém, suas terras, seu ouro, sua prata e seus bens preciosos para morrerem no deserto — e afirmavam que tudo isso vinha das fantasias tolas do coração dele.",
+          "note": "O hebraísmo «stiffneckedness» (pescoço duro) descreve a resistência voluntária ao conselho divino."
+        },
+        "fr": {
+          "lit": "Or il dit cela à cause de la roideur de cou de Laman et de Lémuel ; car voici, ils murmuraient en beaucoup de choses contre leur père, parce qu'il était un homme visionnaire et les avait fait sortir du pays de Jérusalem, pour laisser la terre de leur héritage, et leur or, et leur argent, et leurs choses précieuses, pour périr dans le désert. Et ils disaient qu'il avait fait cela à cause des folles imaginations de son cœur.",
+          "dyn": "Il leur parla ainsi en raison de l'obstination de Laman et Lémuel, car ils ne cessaient de se plaindre de leur père : ils lui reprochaient d'être un homme visionnaire qui les avait entraînés hors de Jérusalem, leur faisant abandonner leurs terres, leur or, leur argent et leurs biens précieux pour périr dans le désert — tout cela, disaient-ils, par suite des rêveries insensées de son cœur.",
+          "note": "L'hébraïsme « stiffneckedness » (nuque raide) décrit la résistance volontaire au conseil divin."
+        },
+        "it": {
+          "lit": "Ora egli disse questo a motivo della caparbietà di Laman e Lemuele; poiché ecco, mormoravano in molte cose contro il loro padre, perché era un uomo visionario e li aveva condotti fuori dal paese di Gerusalemme, per lasciare la terra della loro eredità, e il loro oro, e il loro argento, e le loro cose preziose, per perire nel deserto. E dicevano che aveva fatto questo a motivo delle folli immaginazioni del suo cuore.",
+          "dyn": "Egli parlò così a causa dell'ostinazione di Laman e Lemuele, poiché si lamentavano continuamente contro il padre: lo accusavano di essere un visionario che li aveva portati via da Gerusalemme, costringendoli a lasciare le loro terre, l'oro, l'argento e i beni preziosi per morire nel deserto — sostenendo che avesse agito spinto dalle folli fantasie del suo cuore.",
+          "note": "L'ebraismo «stiffneckedness» (collo duro) descrive la resistenza volontaria al consiglio divino."
+        },
+        "de": {
+          "lit": "Nun sprach er dies wegen der Halsstarrigkeit Lamans und Lemuels; denn siehe, sie murrten in vielen Dingen gegen ihren Vater, weil er ein visionärer Mann war und sie aus dem Land Jerusalem geführt hatte, sodass sie das Land ihres Erbteils und ihr Gold und ihr Silber und ihre kostbaren Dinge verlassen mussten, um in der Wildnis umzukommen. Und sie sagten, er habe dies wegen der törichten Einbildungen seines Herzens getan.",
+          "dyn": "Das sagte er wegen der Sturheit Lamans und Lemuels, denn sie beklagten sich unablässig über ihren Vater: Sie warfen ihm vor, ein Träumer zu sein, der sie aus Jerusalem weggeführt und gezwungen habe, ihr Erbland, ihr Gold, ihr Silber und ihre Kostbarkeiten aufzugeben, um in der Wildnis zugrunde zu gehen — und behaupteten, er habe das aus den törichten Einbildungen seines Herzens heraus getan.",
+          "note": "Der Hebraismus «stiffneckedness» (Halsstarrigkeit) beschreibt bewussten Widerstand gegen Gott."
+        }
+      }
+    },
+    {
+      "v": 12,
+      "en": "And thus Laman and Lemuel, being the eldest, did murmur against their father. And they did murmur because they knew not the dealings of that God who had created them.",
+      "refs": [
+        "1nephi-2:11",
+        "1nephi-2:16"
+      ],
+      "translations": {
+        "en": {
+          "dyn": "In this way, Laman and Lemuel, being the oldest, complained against their father. They complained because they did not understand the ways of the God who had created them."
+        },
+        "es": {
+          "lit": "Y así Lamán y Lemuel, siendo los mayores, murmuraban contra su padre. Y murmuraban porque no conocían los tratos de aquel Dios que los había creado.",
+          "dyn": "De este modo, Lamán y Lemuel, por ser los hijos mayores, murmuraban contra su padre; y lo hacían porque no comprendían la manera de obrar del Dios que los había creado."
+        },
+        "pt": {
+          "lit": "E assim Lamã e Lemuel, sendo os mais velhos, murmuravam contra seu pai. E murmuravam porque não conheciam os procedimentos daquele Deus que os havia criado.",
+          "dyn": "Assim, Lamã e Lemuel, sendo os mais velhos, murmuravam contra o pai; e murmuravam porque não conheciam o modo de agir do Deus que os havia criado."
+        },
+        "fr": {
+          "lit": "Et ainsi Laman et Lémuel, étant les aînés, murmuraient contre leur père. Et ils murmuraient parce qu'ils ne connaissaient pas les voies de ce Dieu qui les avait créés.",
+          "dyn": "C'est ainsi que Laman et Lémuel, étant les aînés, murmuraient contre leur père ; et ils murmuraient parce qu'ils ignoraient la manière d'agir du Dieu qui les avait créés."
+        },
+        "it": {
+          "lit": "E così Laman e Lemuele, essendo i maggiori, mormoravano contro il loro padre. E mormoravano perché non conoscevano l'operato di quel Dio che li aveva creati.",
+          "dyn": "Così Laman e Lemuele, essendo i figli maggiori, mormoravano contro il padre; e lo facevano perché non conoscevano il modo di agire di quel Dio che li aveva creati."
+        },
+        "de": {
+          "lit": "Und so murrten Laman und Lemuel, da sie die Ältesten waren, gegen ihren Vater. Und sie murrten, weil sie die Handlungsweise jenes Gottes nicht kannten, der sie erschaffen hatte.",
+          "dyn": "So murrten Laman und Lemuel als die Ältesten gegen ihren Vater; und sie murrten, weil sie das Wirken jenes Gottes nicht kannten, der sie erschaffen hatte."
+        }
+      }
+    },
+    {
+      "v": 13,
+      "en": "Neither did they believe that Jerusalem, that great city, could be destroyed according to the words of the prophets. And they were like unto the Jews who were at Jerusalem, who sought to take away the life of my father.",
+      "breakAfter": true,
+      "refs": [
+        "1nephi-1:4",
+        "1nephi-1:13",
+        "1nephi-1:20"
+      ],
+      "translations": {
+        "en": {
+          "dyn": "Nor did they believe that Jerusalem, such a great city, could ever be destroyed as the prophets warned. In that way, they were just like the people in Jerusalem who tried to kill my father."
+        },
+        "es": {
+          "lit": "Tampoco creían que Jerusalén, aquella gran ciudad, pudiese ser destruida según las palabras de los profetas. Y eran semejantes a los judíos que estaban en Jerusalén, quienes buscaban quitarle la vida a mi padre.",
+          "dyn": "Tampoco creían que Jerusalén, una ciudad tan imponente, pudiera ser destruida como anunciaban los profetas; en su incredulidad pensaban igual que los habitantes de Jerusalén que querían matar a mi padre."
+        },
+        "pt": {
+          "lit": "Tampouco acreditavam que Jerusalém, aquela grande cidade, pudesse ser destruída segundo as palavras dos profetas. E eram semelhantes aos judeus que estavam em Jerusalém, os quais procuravam tirar a vida de meu pai.",
+          "dyn": "Tampouco acreditavam que Jerusalém, aquela grande cidade, pudesse ser destruída conforme as palavras dos profetas; pensavam exatamente como os judeus de Jerusalém que procuravam tirar a vida de meu pai."
+        },
+        "fr": {
+          "lit": "Ils ne croyaient pas non plus que Jérusalem, cette grande ville, pût être détruite selon les paroles des prophètes. Et ils étaient semblables aux Juifs qui étaient à Jérusalem, qui cherchaient à ôter la vie à mon père.",
+          "dyn": "Ils ne croyaient pas non plus que Jérusalem, cette grande cité, pût être détruite comme l'annonçaient les prophètes ; ils ressemblaient aux habitants de Jérusalem qui cherchaient à ôter la vie à mon père."
+        },
+        "it": {
+          "lit": "Né credevano che Gerusalemme, quella grande città, potesse essere distrutta secondo le parole dei profeti. Ed erano simili ai Giudei che erano a Gerusalemme, i quali cercavano di togliere la vita a mio padre.",
+          "dyn": "Né credevano che Gerusalemme, quella grande città, potesse essere distrutta secondo le parole dei profeti; si comportavano proprio come i Giudei di Gerusalemme che cercavano di uccidere mio padre."
+        },
+        "de": {
+          "lit": "Auch glaubten sie nicht, dass Jerusalem, jene große Stadt, gemäß den Worten der Propheten zerstört werden könnte. Und sie glichen den Juden, die in Jerusalem waren, welche meinem Vater das Leben zu nehmen trachteten.",
+          "dyn": "Ebenso wenig glaubten sie, dass Jerusalem, jene mächtige Stadt, nach den Worten der Propheten zerstört werden könnte; sie glichen darin den Juden in Jerusalem, die meinem Vater nach dem Leben trachteten."
+        }
+      }
+    },
+    {
+      "v": 14,
+      "en": "And it came to pass that my father did speak unto them in the valley of Lemuel, with power, being filled with the Spirit, until their frames did shake before him. And he did confound them, that they durst not utter against him; wherefore, they did as he commanded them.",
+      "translations": {
+        "en": {
+          "dyn": "Then my father spoke to them in the valley of Lemuel with such spiritual power, filled with the Spirit, that they shook in front of him. He left them completely speechless, unable to argue back, so they did as he commanded."
+        },
+        "es": {
+          "lit": "Y aconteció que mi padre les habló en el valle de Lemuel, con poder, estando lleno del Espíritu, hasta que sus cuerpos temblaron delante de él. Y los confundió, de modo que no se atrevieron a hablar contra él; por tanto, hicieron como les mandó.",
+          "dyn": "Entonces mi padre les habló en el valle de Lemuel lleno del Espíritu y con tal autoridad espiritual que se estremecieron delante de él; los dejó sin palabras ni argumentos en su contra, de modo que obedecieron lo que les ordenó."
+        },
+        "pt": {
+          "lit": "E aconteceu que meu pai lhes falou no vale de Lemuel, com poder, estando cheio do Espírito, até que seus corpos tremeram diante dele. E confundiu-os, de modo que não ousaram falar contra ele; portanto, fizeram como lhes ordenou.",
+          "dyn": "Então meu pai lhes falou no vale de Lemuel repleto do Espírito e com tal poder que eles tremeram diante dele; deixou-os sem resposta, sem ousarem replicar, e assim fizeram o que lhes ordenou."
+        },
+        "fr": {
+          "lit": "Et il arriva que mon père leur parla dans la vallée de Lémuel, avec puissance, étant rempli de l'Esprit, jusqu'à ce que tout leur être tremblât devant lui. Et il les confondit, de sorte qu'ils n'osèrent rien dire contre lui ; c'est pourquoi ils firent ce qu'il leur commanda.",
+          "dyn": "Mon père leur parla alors dans la vallée de Lémuel, rempli de l'Esprit et avec une telle puissance qu'ils tremblèrent devant lui ; il les réduisit au silence au point qu'ils n'osèrent plus le contredire et firent ce qu'il leur commanda."
+        },
+        "it": {
+          "lit": "E avvenne che mio padre parlò loro nella valle di Lemuele, con potere, essendo riempito dello Spirito, finché le loro membra tremarono davanti a lui. E li confuse, cosicché non osarono proferir parola contro di lui; pertanto fecero come egli comandò loro.",
+          "dyn": "Allora mio padre parlò loro nella valle di Lemuele, ricolmo dello Spirito e con tale potenza che tremarono davanti a lui; li mise a tacere al punto che non osarono più replicare e fecero quanto aveva comandato."
+        },
+        "de": {
+          "lit": "Und es begab sich, dass mein Vater im Tal Lemuel mit Macht zu ihnen sprach, erfüllt vom Geist, bis ihre Glieder vor ihm bebten. Und er brachte sie zum Schweigen, sodass sie es nicht wagten, etwas gegen ihn zu äußern; darum taten sie, wie er ihnen gebot.",
+          "dyn": "Da sprach mein Vater im Tal Lemuel vom Geist erfüllt und mit solcher Vollmacht zu ihnen, dass sie am ganzen Leib vor ihm zitterten; er widerlegte sie so gründlich, dass sie kein Wort mehr gegen ihn vorzubringen wagten und taten, was er ihnen gebot."
+        }
+      }
+    },
+    {
+      "v": 15,
+      "en": "And my father dwelt in a tent.",
+      "breakAfter": true,
+      "translations": {
+        "en": {
+          "dyn": "And my father lived in a tent.",
+          "note": "Brief narrative transition marking the shift from settled life in Jerusalem to nomadic life in the wilderness."
+        },
+        "es": {
+          "lit": "Y mi padre moró en una tienda.",
+          "dyn": "Y mi padre vivió en una tienda de campaña.",
+          "note": "Versículo breve de transición narrativa: marca el cambio definitivo de vida sedentaria en Jerusalén a vida nómada en el desierto."
+        },
+        "pt": {
+          "lit": "E meu pai habitou em uma tenda.",
+          "dyn": "E meu pai passou a viver em uma tenda.",
+          "note": "Transição narrativa breve que marca a passagem da vida sedentária para a vida nômade no deserto."
+        },
+        "fr": {
+          "lit": "Et mon père demeura dans une tente.",
+          "dyn": "Et mon père habita sous une tente.",
+          "note": "Brève transition narrative marquant le passage d'une vie sédentaire à la vie nomade au désert."
+        },
+        "it": {
+          "lit": "E mio padre dimorò in una tenda.",
+          "dyn": "E mio padre visse in una tenda.",
+          "note": "Breve transizione narrativa che segna il passaggio dalla vita sedentaria a quella nomade nel deserto."
+        },
+        "de": {
+          "lit": "Und mein Vater wohnte in einem Zelt.",
+          "dyn": "Und mein Vater wohnte fortan in einem Zelt.",
+          "note": "Kurzer Übergang, der den Wechsel vom sesshaften Leben zum Nomadenleben in der Wüste markiert."
+        }
+      }
+    },
+    {
+      "v": 16,
+      "en": "And it came to pass that I, Nephi, being exceedingly young, nevertheless being large in stature, and also having great desires to know of the mysteries of God, wherefore, I did cry unto the Lord; and behold he did visit me, and did soften my heart that I did believe all the words which had been spoken by my father; wherefore, I did not rebel against him like unto my brothers.",
+      "refs": [
+        "1nephi-1:1",
+        "1nephi-2:12",
+        "1nephi-2:17"
+      ],
+      "inlineRefs": [
+        {
+          "en": "mysteries of God",
+          "enDyn": "mysteries of God",
+          "es": {
+            "lit": "misterios de Dios",
+            "dyn": "misterios de Dios"
+          },
+          "pt": {
+            "lit": "mistérios de Deus",
+            "dyn": "mistérios de Deus"
+          },
+          "fr": {
+            "lit": "mystères de Dieu",
+            "dyn": "mystères de Dieu"
+          },
+          "it": {
+            "lit": "misteri di Dio",
+            "dyn": "misteri di Dio"
+          },
+          "de": {
+            "lit": "Geheimnisse Gottes",
+            "dyn": "Geheimnisse Gottes"
+          },
+          "refs": [
+            "1nephi-1:1"
+          ]
+        },
+        {
+          "en": "soften my heart",
+          "enDyn": "softened my heart",
+          "es": {
+            "lit": "enterneció mi corazón",
+            "dyn": "ablandó mi corazón"
+          },
+          "pt": {
+            "lit": "abrandou meu coração",
+            "dyn": "abrandou meu coração"
+          },
+          "fr": {
+            "lit": "attendrit mon cœur",
+            "dyn": "adoucit mon cœur"
+          },
+          "it": {
+            "lit": "intenerì il mio cuore",
+            "dyn": "intenerì il mio cuore"
+          },
+          "de": {
+            "lit": "erweichte mein Herz",
+            "dyn": "machte mein Herz empfänglich"
+          },
+          "refs": [
+            "1nephi-2:17",
+            "1nephi-2:19"
+          ]
+        }
+      ],
+      "translations": {
+        "en": {
+          "dyn": "As for me, Nephi, although I was very young, I was large in stature and had a deep desire to know the mysteries of God. So I cried out to the Lord in prayer. He visited me and softened my heart so that I believed every word my father had spoken; because of that, I did not rebel against him like my brothers."
+        },
+        "es": {
+          "lit": "Y aconteció que yo, Nefi, siendo sumamente joven, sin embargo siendo grande de estatura, y teniendo también grandes deseos de conocer los misterios de Dios, por tanto clamé al Señor; y he aquí que él me visitó, y enterneció mi corazón de modo que creí todas las palabras que habían sido habladas por mi padre; por tanto, no me rebelé contra él como mis hermanos.",
+          "dyn": "Por mi parte, yo, Nefi, aunque era muy joven, tenía gran estatura y un profundo deseo de comprender los misterios de Dios; por eso acudí al Señor en oración. Él me visitó y ablandó mi corazón para que creyera todas las palabras que había dicho mi padre, y así no me rebelé contra él como lo hicieron mis hermanos."
+        },
+        "pt": {
+          "lit": "E aconteceu que eu, Néfi, sendo extremamente jovem, contudo sendo grande em estatura, e tendo também grandes desejos de conhecer os mistérios de Deus, portanto clamei ao Senhor; e eis que ele me visitou e abrandou meu coração, de modo que acreditei em todas as palavras que haviam sido faladas por meu pai; portanto, não me rebelei contra ele como meus irmãos.",
+          "dyn": "Quanto a mim, Néfi, embora fosse muito jovem, tinha grande estatura e um intenso desejo de conhecer os mistérios de Deus; por isso clamei ao Senhor. Ele me visitou e abrandou meu coração para que eu acreditasse em todas as palavras de meu pai, e assim não me rebelei contra ele como fizeram meus irmãos."
+        },
+        "fr": {
+          "lit": "Et il arriva que moi, Néphi, étant extrêmement jeune, néanmoins étant grand de stature, et ayant aussi un grand désir de connaître les mystères de Dieu, c'est pourquoi je criai au Seigneur ; et voici, il me visita et attendrit mon cœur de sorte que je crus toutes les paroles qui avaient été dites par mon père ; c'est pourquoi je ne me rebellai pas contre lui comme mes frères.",
+          "dyn": "Quant à moi, Néphi, bien que très jeune, j'étais de haute stature et animé d'un vif désir de connaître les mystères de Dieu ; c'est pourquoi j'invoquai le Seigneur. Il me visita et adoucit mon cœur afin que je croie toutes les paroles prononcées par mon père, de sorte que je ne me révoltai pas contre lui comme mes frères."
+        },
+        "it": {
+          "lit": "E avvenne che io, Nefi, essendo estremamente giovane, nondimeno essendo grande di statura, e avendo anche grande desiderio di conoscere i misteri di Dio, pertanto gridai al Signore; ed ecco, egli mi visitò e intenerì il mio cuore cosicché credetti a tutte le parole che erano state dette da mio padre; pertanto non mi ribellai contro di lui come i miei fratelli.",
+          "dyn": "Quanto a me, Nefi, pur essendo giovanissimo, ero alto di statura e nutrivo un profondo desiderio di conoscere i misteri di Dio; perciò invocai il Signore. Egli mi visitò e intenerì il mio cuore affinché credessi a tutte le parole dette da mio padre, e così non mi ribellai contro di lui come fecero i miei fratelli."
+        },
+        "de": {
+          "lit": "Und es begab sich, dass ich, Nephi, da ich überaus jung war, dennoch aber groß von Statur, und auch ein großes Verlangen hatte, die Geheimnisse Gottes zu erkennen, darum zum Herrn rief; und siehe, er suchte mich heim und erweichte mein Herz, sodass ich alle Worte glaubte, die von meinem Vater gesprochen worden waren; darum lehnte ich mich nicht gegen ihn auf wie meine Brüder.",
+          "dyn": "Ich, Nephi, war zwar noch sehr jung, aber von kräftiger Statur und hatte ein tiefes Verlangen, die Geheimnisse Gottes zu erkennen; darum rief ich im Gebet zum Herrn. Er besuchte mich und machte mein Herz empfänglich, sodass ich allen Worten glaubte, die mein Vater gesprochen hatte, und mich nicht wie meine Brüder gegen ihn auflehnte."
+        }
+      }
+    },
+    {
+      "v": 17,
+      "en": "And I spake unto Sam, making known unto him the things which the Lord had manifested unto me by his Holy Spirit. And it came to pass that he believed in my words.",
+      "refs": [
+        "1nephi-2:16"
+      ],
+      "translations": {
+        "en": {
+          "dyn": "I then spoke with Sam and told him what the Lord had revealed to me by his Holy Spirit. Sam believed my words."
+        },
+        "es": {
+          "lit": "Y hablé a Sam, dándole a conocer las cosas que el Señor me había manifestado por su Santo Espíritu. Y aconteció que creyó en mis palabras.",
+          "dyn": "Luego hablé con mi hermano Sam y le conté todo lo que el Señor me había revelado mediante su Santo Espíritu; y él creyó en mis palabras."
+        },
+        "pt": {
+          "lit": "E falei a Sam, dando-lhe a conhecer as coisas que o Senhor me havia manifestado por seu Santo Espírito. E aconteceu que ele acreditou em minhas palavras.",
+          "dyn": "Falei então a Sam, compartilhando com ele o que o Senhor me havia revelado por meio de seu Santo Espírito; e ele acreditou em minhas palavras."
+        },
+        "fr": {
+          "lit": "Et je parlai à Sam, lui faisant connaître les choses que le Seigneur m'avait manifestées par son Saint-Esprit. Et il arriva qu'il crut en mes paroles.",
+          "dyn": "Je parlai ensuite à Sam et lui fis connaître ce que le Seigneur m'avait révélé par son Saint-Esprit ; et il crut à mes paroles."
+        },
+        "it": {
+          "lit": "E parlai a Sam, facendogli conoscere le cose che il Signore mi aveva manifestato mediante il suo Santo Spirito. E avvenne che egli credette alle mie parole.",
+          "dyn": "Parlai poi a Sam, raccontandogli ciò che il Signore mi aveva rivelato per mezzo del suo Santo Spirito; ed egli credette alle mie parole."
+        },
+        "de": {
+          "lit": "Und ich sprach zu Sam und tat ihm die Dinge kund, die der Herr mir durch seinen Heiligen Geist offenbart hatte. Und es begab sich, dass er meinen Worten glaubte.",
+          "dyn": "Daraufhin sprach ich mit Sam und erzählte ihm alles, was der Herr mir durch seinen Heiligen Geist offenbart hatte; und er glaubte meinen Worten."
+        }
+      }
+    },
+    {
+      "v": 18,
+      "en": "But, behold, Laman and Lemuel would not hearken unto my words; and being grieved because of the hardness of their hearts I cried unto the Lord for them.",
+      "refs": [
+        "1nephi-2:11",
+        "1nephi-2:19"
+      ],
+      "translations": {
+        "en": {
+          "dyn": "However, Laman and Lemuel refused to listen to me. Deeply grieved by how hard their hearts were, I prayed to the Lord for them."
+        },
+        "es": {
+          "lit": "Mas he aquí, Lamán y Lemuel no quisieron escuchar mis palabras; y afligido a causa de la dureza de sus corazones, clamé al Señor por ellos.",
+          "dyn": "En cambio, Lamán y Lemuel se negaron a escucharme; profundamente entristecido por la dureza de su corazón, oré al Señor intercediendo por ellos."
+        },
+        "pt": {
+          "lit": "Mas eis que Lamã e Lemuel não quiseram dar ouvidos às minhas palavras; e aflito por causa da dureza de seus corações, clamei ao Senhor por eles.",
+          "dyn": "Lamã e Lemuel, porém, não quiseram dar ouvidos às minhas palavras; entristecido pela dureza de coração deles, orei ao Senhor intercedendo por eles."
+        },
+        "fr": {
+          "lit": "Mais voici, Laman et Lémuel ne voulurent pas écouter mes paroles ; et affligé à cause de la dureté de leur cœur, je criai au Seigneur pour eux.",
+          "dyn": "En revanche, Laman et Lémuel refusèrent d'écouter mes paroles ; attristé par l'endurcissement de leur cœur, je priai le Seigneur en leur faveur."
+        },
+        "it": {
+          "lit": "Ma ecco, Laman e Lemuele non vollero dare ascolto alle mie parole; e afflitto a motivo della durezza dei loro cuori, gridai al Signore per loro.",
+          "dyn": "Ma Laman e Lemuele non vollero ascoltare le mie parole; addolorato per la durezza del loro cuore, pregai il Signore intercedendo per loro."
+        },
+        "de": {
+          "lit": "Aber siehe, Laman und Lemuel wollten nicht auf meine Worte hören; und betrübt wegen der Härte ihrer Herzen rief ich für sie zum Herrn.",
+          "dyn": "Doch Laman und Lemuel wollten nicht auf meine Worte hören; tief betrübt über ihre Herzenshärte betete ich für sie zum Herrn."
+        }
+      }
+    },
+    {
+      "v": 19,
+      "en": "And it came to pass that the Lord spake unto me, saying: Blessed art thou, Nephi, because of thy faith, for thou hast sought me diligently, with lowliness of heart.",
+      "breakAfter": true,
+      "refs": [
+        "1nephi-1:20",
+        "1nephi-2:20"
+      ],
+      "translations": {
+        "en": {
+          "dyn": "The Lord spoke to me and said: 'You are blessed, Nephi, because of your faith, for you have earnestly sought me with a humble heart.'"
+        },
+        "es": {
+          "lit": "Y aconteció que el Señor me habló, diciendo: Bendito eres, Nefi, a causa de tu fe, porque me has buscado diligentemente, con humildad de corazón.",
+          "dyn": "Entonces el Señor me respondió: «Bendito seas, Nefi, por tu fe, porque me has buscado con diligencia y con un corazón humilde»."
+        },
+        "pt": {
+          "lit": "E aconteceu que o Senhor falou comigo, dizendo: Bendito és tu, Néfi, por causa de tua fé, pois me buscaste diligentemente, com humildade de coração.",
+          "dyn": "Então o Senhor me falou, dizendo: «Abençoado és tu, Néfi, por causa da tua fé, pois me buscaste com diligência e humildade de coração»."
+        },
+        "fr": {
+          "lit": "Et il arriva que le Seigneur me parla, disant : Tu es béni, Néphi, à cause de ta foi, car tu m'as cherché diligemment, avec humilité de cœur.",
+          "dyn": "Alors le Seigneur me parla et dit : « Tu es béni, Néphi, en raison de ta foi, car tu m'as cherché avec diligence et humilité de cœur. »"
+        },
+        "it": {
+          "lit": "E avvenne che il Signore mi parlò, dicendo: Benedetto sei tu, Nefi, a motivo della tua fede, poiché mi hai cercato diligentemente, con umiltà di cuore.",
+          "dyn": "Allora il Signore mi parlò e disse: «Benedetto sei tu, Nefi, per la tua fede, poiché mi hai cercato con diligenza e umiltà di cuore»."
+        },
+        "de": {
+          "lit": "Und es begab sich, dass der Herr zu mir sprach und sagte: Gesegnet bist du, Nephi, wegen deines Glaubens, denn du hast mich eifrig gesucht, mit Demut des Herzens.",
+          "dyn": "Da sprach der Herr zu mir: »Gesegnet bist du, Nephi, um deines Glaubens willen, denn du hast mich eifrig und mit demütigem Herzen gesucht.«"
+        }
+      }
+    },
+    {
+      "v": 20,
+      "en": "And inasmuch as ye shall keep my commandments, ye shall prosper, and shall be led to a land of promise; yea, even a land which I have prepared for you; yea, a land which is choice above all other lands.",
+      "refs": [
+        "1nephi-0:2",
+        "1nephi-2:21",
+        "1nephi-2:22"
+      ],
+      "inlineRefs": [
+        {
+          "en": "inasmuch as ye shall keep my commandments, ye shall prosper",
+          "enDyn": "As long as you keep my commandments, you will prosper",
+          "es": {
+            "lit": "en cuanto guardéis mis mandamientos, prosperaréis",
+            "dyn": "En la medida en que obedezcan mis mandamientos, prosperarán"
+          },
+          "pt": {
+            "lit": "na medida em que guardardes os meus mandamentos, prosperareis",
+            "dyn": "Na medida em que guardarem os meus mandamentos, vocês prosperarão"
+          },
+          "fr": {
+            "lit": "dans la mesure où vous garderez mes commandements, vous prospérerez",
+            "dyn": "Dans la mesure où vous garderez mes commandements, vous prospérerez"
+          },
+          "it": {
+            "lit": "nella misura in cui osserverete i miei comandamenti, prospererete",
+            "dyn": "Nella misura in cui osserverete i miei comandamenti, prospererete"
+          },
+          "de": {
+            "lit": "insofern ihr meine Gebote haltet, werdet ihr gedeihen",
+            "dyn": "In dem Maße, wie ihr meine Gebote haltet, wird es euch wohlergehen"
+          },
+          "refs": [
+            "1nephi-2:21",
+            "1nephi-2:22"
+          ]
+        },
+        {
+          "en": "land of promise",
+          "enDyn": "promised land",
+          "es": {
+            "lit": "tierra de promisión",
+            "dyn": "tierra prometida"
+          },
+          "pt": {
+            "lit": "terra de promissão",
+            "dyn": "terra prometida"
+          },
+          "fr": {
+            "lit": "terre de promission",
+            "dyn": "terre promise"
+          },
+          "it": {
+            "lit": "terra di promessa",
+            "dyn": "terra promessa"
+          },
+          "de": {
+            "lit": "verheißenes Land",
+            "dyn": "verheißenes Land"
+          },
+          "refs": [
+            "1nephi-0:2"
+          ]
+        }
+      ],
+      "translations": {
+        "en": {
+          "dyn": "'As long as you keep my commandments, you will prosper and be led to a promised land—a land I have prepared for you, chosen above all other lands.'",
+          "note": "Central covenant promise of the Book of Mormon ('inasmuch as ye shall keep my commandments, ye shall prosper'), echoed throughout the record."
+        },
+        "es": {
+          "lit": "Y en cuanto guardéis mis mandamientos, prosperaréis, y seréis conducidos a una tierra de promisión; sí, una tierra que he preparado para vosotros; sí, una tierra que es escogida sobre todas las demás tierras.",
+          "dyn": "«En la medida en que obedezcan mis mandamientos, prosperarán y serán guiados hacia una tierra prometida: una tierra que he preparado especialmente para ustedes, escogida por encima de todas las demás».",
+          "note": "Promesa central del convenio del Libro de Mormón ('inasmuch as ye shall keep my commandments, ye shall prosper'), repetida a lo largo de toda la obra."
+        },
+        "pt": {
+          "lit": "E na medida em que guardardes os meus mandamentos, prosperareis e sereis conduzidos a uma terra de promissão; sim, uma terra que preparei para vós; sim, uma terra que é escolhida acima de todas as outras terras.",
+          "dyn": "«Na medida em que guardarem os meus mandamentos, vocês prosperarão e serão guiados a uma terra prometida — uma terra que preparei para vocês, escolhida acima de todas as outras terras».",
+          "note": "Promessa central de convênio do Livro de Mórmon, repetida ao longo de todo o registro."
+        },
+        "fr": {
+          "lit": "Et dans la mesure où vous garderez mes commandements, vous prospérerez et serez conduits vers une terre de promission ; oui, une terre que j'ai préparée pour vous ; oui, une terre qui est choisie par-dessus toutes les autres terres.",
+          "dyn": "« Dans la mesure où vous garderez mes commandements, vous prospérerez et serez conduits vers une terre promise : une terre que j'ai préparée pour vous, choisie au-dessus de toutes les autres terres. »",
+          "note": "Promesse centrale d'alliance du Livre de Mormon, reprise tout au long du récit."
+        },
+        "it": {
+          "lit": "E nella misura in cui osserverete i miei comandamenti, prospererete e sarete condotti verso una terra di promessa; sì, una terra che ho preparato per voi; sì, una terra che è scelta sopra tutte le altre terre.",
+          "dyn": "«Nella misura in cui osserverete i miei comandamenti, prospererete e sarete guidati verso una terra promessa: una terra che ho preparato per voi, scelta al di sopra di tutte le altre terre».",
+          "note": "Promessa centrale di alleanza del Libro di Mormon, ripresa lungo tutto il resoconto."
+        },
+        "de": {
+          "lit": "Und insofern ihr meine Gebote haltet, werdet ihr gedeihen und in ein verheißenes Land geführt werden; ja, ein Land, das ich für euch bereitet habe; ja, ein Land, das vor allen anderen Ländern erwählt ist.",
+          "dyn": "»In dem Maße, wie ihr meine Gebote haltet, wird es euch wohlergehen und ihr werdet in ein verheißenes Land geführt werden — ein Land, das ich für euch bereitet habe und das vor allen anderen Ländern auserwählt ist.«",
+          "note": "Zentrale Bundesverheißung des Buches Mormon, die den gesamten Bericht durchzieht."
+        }
+      }
+    },
+    {
+      "v": 21,
+      "en": "And inasmuch as thy brethren shall rebel against thee, they shall be cut off from the presence of the Lord.",
+      "refs": [
+        "1nephi-2:20",
+        "1nephi-2:23"
+      ],
+      "translations": {
+        "en": {
+          "dyn": "'And insofar as your brothers rebel against you, they will be cut off from the presence of the Lord.'"
+        },
+        "es": {
+          "lit": "Y en cuanto tus hermanos se rebelen contra ti, serán cortados de la presencia del Señor.",
+          "dyn": "«Y en la medida en que tus hermanos se rebelen contra ti, quedarán separados de la presencia del Señor»."
+        },
+        "pt": {
+          "lit": "E na medida em que teus irmãos se rebelarem contra ti, serão cortados da presença do Senhor.",
+          "dyn": "«E na medida em que teus irmãos se rebelarem contra ti, serão afastados da presença do Senhor»."
+        },
+        "fr": {
+          "lit": "Et dans la mesure où tes frères se rebelleront contre toi, ils seront retranchés de la présence du Seigneur.",
+          "dyn": "« Et dans la mesure où tes frères se révolteront contre toi, ils seront retranchés de la présence du Seigneur. »"
+        },
+        "it": {
+          "lit": "E nella misura in cui i tuoi fratelli si ribelleranno contro di te, saranno recisi dalla presenza del Signore.",
+          "dyn": "«E nella misura in cui i tuoi fratelli si ribelleranno contro di te, saranno esclusi dalla presenza del Signore»."
+        },
+        "de": {
+          "lit": "Und insofern deine Brüder sich gegen dich auflehnen, werden sie von der Gegenwart des Herrn abgeschnitten werden.",
+          "dyn": "»Und in dem Maße, wie sich deine Brüder gegen dich auflehnen, werden sie von der Gegenwart des Herrn abgeschnitten sein.«"
+        }
+      }
+    },
+    {
+      "v": 22,
+      "en": "And inasmuch as thou shalt keep my commandments, thou shalt be made a ruler and a teacher over thy brethren.",
+      "refs": [
+        "1nephi-2:20"
+      ],
+      "translations": {
+        "en": {
+          "dyn": "'And as long as you keep my commandments, you will be made a ruler and a teacher over your brothers.'"
+        },
+        "es": {
+          "lit": "Y en cuanto guardes mis mandamientos, serás hecho gobernante y maestro sobre tus hermanos.",
+          "dyn": "«Y si te mantienes fiel a mis mandamientos, serás constituido gobernante y maestro sobre tus hermanos»."
+        },
+        "pt": {
+          "lit": "E na medida em que guardares os meus mandamentos, serás feito governante e mestre sobre teus irmãos.",
+          "dyn": "«E se guardares os meus mandamentos, serás constituído governante e mestre sobre teus irmãos»."
+        },
+        "fr": {
+          "lit": "Et dans la mesure où tu garderas mes commandements, tu seras établi gouverneur et instructeur sur tes frères.",
+          "dyn": "« Et si tu gardes mes commandements, tu seras établi dirigeant et instructeur sur tes frères. »"
+        },
+        "it": {
+          "lit": "E nella misura in cui osserverai i miei comandamenti, sarai fatto governante e maestro sopra i tuoi fratelli.",
+          "dyn": "«E se osserverai i miei comandamenti, sarai costituito governante e maestro sopra i tuoi fratelli»."
+        },
+        "de": {
+          "lit": "Und insofern du meine Gebote hältst, wirst du zum Herrscher und Lehrer über deine Brüder gemacht werden.",
+          "dyn": "»Und wenn du meine Gebote hältst, wirst du zum Herrscher und Lehrer über deine Brüder eingesetzt werden.«"
+        }
+      }
+    },
+    {
+      "v": 23,
+      "en": "For behold, in that day that they shall rebel against me, I will curse them even with a sore curse, and they shall have no power over thy seed except they shall rebel against me also.",
+      "refs": [
+        "1nephi-2:21",
+        "1nephi-2:24"
+      ],
+      "translations": {
+        "en": {
+          "dyn": "'For on the day they rebel against me, I will place a severe curse on them, and they will have no power over your descendants unless your descendants rebel against me too.'"
+        },
+        "es": {
+          "lit": "Porque he aquí, en el día en que se rebelen contra mí, los maldeciré con una penosa maldición, y no tendrán poder sobre tu posteridad a menos que esta se rebele contra mí también.",
+          "dyn": "«Porque el día en que se rebelen contra mí, recibirán una dura maldición y no tendrán poder alguno sobre tus descendientes, a menos que tus descendientes también se rebelen contra mí»."
+        },
+        "pt": {
+          "lit": "Pois eis que, no dia em que se rebelarem contra mim, eu os amaldiçoarei com uma severa maldição, e não terão poder sobre a tua semente, a menos que ela também se rebele contra mim.",
+          "dyn": "«Pois no dia em que se rebelarem contra mim, eu os amaldiçoarei severamente, e não terão poder algum sobre os teus descendentes, a não ser que estes também se rebelem contra mim»."
+        },
+        "fr": {
+          "lit": "Car voici, le jour où ils se rebelleront contre moi, je les maudirai d'une pénible malédiction, et ils n'auront aucun pouvoir sur ta postérité, à moins qu'elle ne se rebelle aussi contre moi.",
+          "dyn": "« Car le jour où ils se révolteront contre moi, je les frapperai d'une sévère malédiction et ils n'auront aucun pouvoir sur ta descendance, à moins que celle-ci ne se révolte aussi contre moi. »"
+        },
+        "it": {
+          "lit": "Poiché ecco, nel giorno in cui si ribelleranno contro di me, li maledirò con una dolorosa maledizione, e non avranno alcun potere sulla tua progenie, a meno che anch'essa non si ribelli contro di me.",
+          "dyn": "«Poiché nel giorno in cui si ribelleranno contro di me, li colpirò con una severa maledizione ed essi non avranno alcun potere sui tuoi discendenti, a meno che anche questi non si ribellino contro di me»."
+        },
+        "de": {
+          "lit": "Denn siehe, an dem Tag, da sie sich gegen mich auflehnen, werde ich sie mit einem schweren Fluch verfluchen, und sie werden keine Macht über deine Nachkommen haben, es sei denn, diese lehnen sich ebenfalls gegen mich auf.",
+          "dyn": "»Denn an dem Tag, an dem sie sich gegen mich auflehnen, werde ich sie mit einem schweren Fluch belegen, und sie werden keinerlei Macht über deine Nachkommen haben, es sei denn, deine Nachkommen lehnen sich ebenfalls gegen mich auf.«"
+        }
+      }
+    },
+    {
+      "v": 24,
+      "en": "And if it so be that they rebel against me, they shall be a scourge unto thy seed, to stir them up in the ways of remembrance.",
+      "refs": [
+        "1nephi-2:23"
+      ],
+      "translations": {
+        "en": {
+          "dyn": "'And if they do rebel against me, they will act as a scourge to your descendants, stirring them up to remember and return to the Lord.'"
+        },
+        "es": {
+          "lit": "Y si acontece que se rebelan contra mí, serán un azote para tu posteridad, para estimularla en las vías del recuerdo.",
+          "dyn": "«Y si llegan a rebelarse contra mí, servirán de advertencia y estímulo para tus descendientes, a fin de recordarles que deben volver al Señor»."
+        },
+        "pt": {
+          "lit": "E se acontecer que se rebelem contra mim, serão um açoite para a tua semente, para incitá-la nos caminhos da lembrança.",
+          "dyn": "«E se vierem a se rebelar contra mim, servirão de advertência para os teus descendentes, despertando-os para que se lembrem do Senhor»."
+        },
+        "fr": {
+          "lit": "Et s'il arrive qu'ils se rebellent contre moi, ils seront un fléau pour ta postérité, pour l'exciter dans les voies du souvenir.",
+          "dyn": "« Et s'ils viennent à se révolter contre moi, ils serviront d'aiguillon à ta descendance pour la rappeler au souvenir du Seigneur. »"
+        },
+        "it": {
+          "lit": "E se avverrà che si ribellino contro di me, saranno un flagello per la tua progenie, per stimolarla nelle vie del ricordo.",
+          "dyn": "«E se si ribelleranno contro di me, serviranno da sprone per i tuoi discendenti, affinché si ricordino del Signore»."
+        },
+        "de": {
+          "lit": "Und wenn es so ist, dass sie sich gegen mich auflehnen, werden sie eine Geißel für deine Nachkommen sein, um sie auf den Wegen des Erinnerns anzuspornen.",
+          "dyn": "»Und wenn sie sich gegen mich auflehnen, werden sie deinen Nachkommen ein Mahnmal und Ansporn sein, um sie wieder an den Herrn zu erinnern.«"
+        }
+      }
+    }
+  ]
+}
