@@ -1,0 +1,770 @@
+{
+  "book_id": "1nephi",
+  "chapter": 5,
+  "titles": {
+    "en": "Sariah complains against Lehi; both rejoice upon the return of their sons; the plates of brass are searched",
+    "es": "Saríah se queja contra Lehi; ambos se regocijan por el regreso de sus hijos; se escudriñan las planchas de bronce",
+    "pt": "Saria queixa-se contra Leí; ambos alegram-se com o retorno dos filhos; as placas de latão são examinadas",
+    "fr": "Sariah se plaint de Léhi ; tous deux se réjouissent du retour de leurs fils ; les plaques d'airain sont examinées",
+    "it": "Saria si lamenta con Lehi; entrambi gioiscono al ritorno dei figli; le tavole di ottone sono scrutate",
+    "de": "Saria beklagt sich über Lehi; beide freuen sich über die Rückkehr der Söhne; die Messingplatten werden erforscht"
+  },
+  "verses": [
+    {
+      "v": 1,
+      "en": "And it came to pass that after we had come down into the wilderness unto our father, behold, he was filled with joy, and also my mother, Sariah, was exceedingly glad, for she truly had mourned because of us.",
+      "breakAfter": false,
+      "refs": [
+        "1nephi-2:20"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "And it came to pass that after we had come down into the wilderness unto our father, behold, he was filled with joy, and also my mother, Sariah, was exceedingly glad, for she truly had mourned because of us."
+        },
+        "es": {
+          "lit": "And it came to pass that after we had come down into the wilderness unto our father, behold, he was filled with joy, and also my mother, Sariah, was exceedingly glad, for she truly had mourned because of us.",
+          "dyn": "And it came to pass that after we had come down into the wilderness unto our father, behold, he was filled with joy, and also my mother, Sariah, was exceedingly glad, for she truly had mourned because of us."
+        },
+        "pt": {
+          "lit": "And it came to pass that after we had come down into the wilderness unto our father, behold, he was filled with joy, and also my mother, Sariah, was exceedingly glad, for she truly had mourned because of us.",
+          "dyn": "And it came to pass that after we had come down into the wilderness unto our father, behold, he was filled with joy, and also my mother, Sariah, was exceedingly glad, for she truly had mourned because of us."
+        },
+        "fr": {
+          "lit": "And it came to pass that after we had come down into the wilderness unto our father, behold, he was filled with joy, and also my mother, Sariah, was exceedingly glad, for she truly had mourned because of us.",
+          "dyn": "And it came to pass that after we had come down into the wilderness unto our father, behold, he was filled with joy, and also my mother, Sariah, was exceedingly glad, for she truly had mourned because of us."
+        },
+        "it": {
+          "lit": "And it came to pass that after we had come down into the wilderness unto our father, behold, he was filled with joy, and also my mother, Sariah, was exceedingly glad, for she truly had mourned because of us.",
+          "dyn": "And it came to pass that after we had come down into the wilderness unto our father, behold, he was filled with joy, and also my mother, Sariah, was exceedingly glad, for she truly had mourned because of us."
+        },
+        "de": {
+          "lit": "And it came to pass that after we had come down into the wilderness unto our father, behold, he was filled with joy, and also my mother, Sariah, was exceedingly glad, for she truly had mourned because of us.",
+          "dyn": "And it came to pass that after we had come down into the wilderness unto our father, behold, he was filled with joy, and also my mother, Sariah, was exceedingly glad, for she truly had mourned because of us."
+        }
+      }
+    },
+    {
+      "v": 2,
+      "en": "For she had supposed that we had perished in the wilderness; and she also had complained against my father, telling him that he was a visionary man; saying: Behold thou hast led us forth from the land of our inheritance, and my sons are no more, and we perish in the wilderness.",
+      "breakAfter": false,
+      "refs": [
+        "1nephi-2:11",
+        "1nephi-3:14"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "For she had supposed that we had perished in the wilderness; and she also had complained against my father, telling him that he was a visionary man; saying: Behold thou hast led us forth from the land of our inheritance, and my sons are no more, and we perish in the wilderness."
+        },
+        "es": {
+          "lit": "For she had supposed that we had perished in the wilderness; and she also had complained against my father, telling him that he was a visionary man; saying: Behold thou hast led us forth from the land of our inheritance, and my sons are no more, and we perish in the wilderness.",
+          "dyn": "For she had supposed that we had perished in the wilderness; and she also had complained against my father, telling him that he was a visionary man; saying: Behold thou hast led us forth from the land of our inheritance, and my sons are no more, and we perish in the wilderness."
+        },
+        "pt": {
+          "lit": "For she had supposed that we had perished in the wilderness; and she also had complained against my father, telling him that he was a visionary man; saying: Behold thou hast led us forth from the land of our inheritance, and my sons are no more, and we perish in the wilderness.",
+          "dyn": "For she had supposed that we had perished in the wilderness; and she also had complained against my father, telling him that he was a visionary man; saying: Behold thou hast led us forth from the land of our inheritance, and my sons are no more, and we perish in the wilderness."
+        },
+        "fr": {
+          "lit": "For she had supposed that we had perished in the wilderness; and she also had complained against my father, telling him that he was a visionary man; saying: Behold thou hast led us forth from the land of our inheritance, and my sons are no more, and we perish in the wilderness.",
+          "dyn": "For she had supposed that we had perished in the wilderness; and she also had complained against my father, telling him that he was a visionary man; saying: Behold thou hast led us forth from the land of our inheritance, and my sons are no more, and we perish in the wilderness."
+        },
+        "it": {
+          "lit": "For she had supposed that we had perished in the wilderness; and she also had complained against my father, telling him that he was a visionary man; saying: Behold thou hast led us forth from the land of our inheritance, and my sons are no more, and we perish in the wilderness.",
+          "dyn": "For she had supposed that we had perished in the wilderness; and she also had complained against my father, telling him that he was a visionary man; saying: Behold thou hast led us forth from the land of our inheritance, and my sons are no more, and we perish in the wilderness."
+        },
+        "de": {
+          "lit": "For she had supposed that we had perished in the wilderness; and she also had complained against my father, telling him that he was a visionary man; saying: Behold thou hast led us forth from the land of our inheritance, and my sons are no more, and we perish in the wilderness.",
+          "dyn": "For she had supposed that we had perished in the wilderness; and she also had complained against my father, telling him that he was a visionary man; saying: Behold thou hast led us forth from the land of our inheritance, and my sons are no more, and we perish in the wilderness."
+        }
+      }
+    },
+    {
+      "v": 3,
+      "en": "And after this manner of language had my mother complained against my father.",
+      "breakAfter": true,
+      "refs": [
+        "1nephi-2:20"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "And after this manner of language had my mother complained against my father."
+        },
+        "es": {
+          "lit": "And after this manner of language had my mother complained against my father.",
+          "dyn": "And after this manner of language had my mother complained against my father."
+        },
+        "pt": {
+          "lit": "And after this manner of language had my mother complained against my father.",
+          "dyn": "And after this manner of language had my mother complained against my father."
+        },
+        "fr": {
+          "lit": "And after this manner of language had my mother complained against my father.",
+          "dyn": "And after this manner of language had my mother complained against my father."
+        },
+        "it": {
+          "lit": "And after this manner of language had my mother complained against my father.",
+          "dyn": "And after this manner of language had my mother complained against my father."
+        },
+        "de": {
+          "lit": "And after this manner of language had my mother complained against my father.",
+          "dyn": "And after this manner of language had my mother complained against my father."
+        }
+      }
+    },
+    {
+      "v": 4,
+      "en": "And it had come to pass that my father spake unto her, saying: I know that I am a visionary man; for if I had not seen the things of God in a vision I should not have known the goodness of God, but had tarried at Jerusalem, and had perished with my brethren.",
+      "breakAfter": false,
+      "refs": [
+        "1nephi-2:20"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "And it had come to pass that my father spake unto her, saying: I know that I am a visionary man; for if I had not seen the things of God in a vision I should not have known the goodness of God, but had tarried at Jerusalem, and had perished with my brethren."
+        },
+        "es": {
+          "lit": "And it had come to pass that my father spake unto her, saying: I know that I am a visionary man; for if I had not seen the things of God in a vision I should not have known the goodness of God, but had tarried at Jerusalem, and had perished with my brethren.",
+          "dyn": "And it had come to pass that my father spake unto her, saying: I know that I am a visionary man; for if I had not seen the things of God in a vision I should not have known the goodness of God, but had tarried at Jerusalem, and had perished with my brethren."
+        },
+        "pt": {
+          "lit": "And it had come to pass that my father spake unto her, saying: I know that I am a visionary man; for if I had not seen the things of God in a vision I should not have known the goodness of God, but had tarried at Jerusalem, and had perished with my brethren.",
+          "dyn": "And it had come to pass that my father spake unto her, saying: I know that I am a visionary man; for if I had not seen the things of God in a vision I should not have known the goodness of God, but had tarried at Jerusalem, and had perished with my brethren."
+        },
+        "fr": {
+          "lit": "And it had come to pass that my father spake unto her, saying: I know that I am a visionary man; for if I had not seen the things of God in a vision I should not have known the goodness of God, but had tarried at Jerusalem, and had perished with my brethren.",
+          "dyn": "And it had come to pass that my father spake unto her, saying: I know that I am a visionary man; for if I had not seen the things of God in a vision I should not have known the goodness of God, but had tarried at Jerusalem, and had perished with my brethren."
+        },
+        "it": {
+          "lit": "And it had come to pass that my father spake unto her, saying: I know that I am a visionary man; for if I had not seen the things of God in a vision I should not have known the goodness of God, but had tarried at Jerusalem, and had perished with my brethren.",
+          "dyn": "And it had come to pass that my father spake unto her, saying: I know that I am a visionary man; for if I had not seen the things of God in a vision I should not have known the goodness of God, but had tarried at Jerusalem, and had perished with my brethren."
+        },
+        "de": {
+          "lit": "And it had come to pass that my father spake unto her, saying: I know that I am a visionary man; for if I had not seen the things of God in a vision I should not have known the goodness of God, but had tarried at Jerusalem, and had perished with my brethren.",
+          "dyn": "And it had come to pass that my father spake unto her, saying: I know that I am a visionary man; for if I had not seen the things of God in a vision I should not have known the goodness of God, but had tarried at Jerusalem, and had perished with my brethren."
+        }
+      }
+    },
+    {
+      "v": 5,
+      "en": "But behold, I have obtained a land of promise, in the which things I do rejoice; yea, and I know that the Lord will deliver my sons out of the hands of Laban, and bring them down again unto us in the wilderness.",
+      "breakAfter": false,
+      "refs": [
+        "1nephi-2:20"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "But behold, I have obtained a land of promise, in the which things I do rejoice; yea, and I know that the Lord will deliver my sons out of the hands of Laban, and bring them down again unto us in the wilderness."
+        },
+        "es": {
+          "lit": "But behold, I have obtained a land of promise, in the which things I do rejoice; yea, and I know that the Lord will deliver my sons out of the hands of Laban, and bring them down again unto us in the wilderness.",
+          "dyn": "But behold, I have obtained a land of promise, in the which things I do rejoice; yea, and I know that the Lord will deliver my sons out of the hands of Laban, and bring them down again unto us in the wilderness."
+        },
+        "pt": {
+          "lit": "But behold, I have obtained a land of promise, in the which things I do rejoice; yea, and I know that the Lord will deliver my sons out of the hands of Laban, and bring them down again unto us in the wilderness.",
+          "dyn": "But behold, I have obtained a land of promise, in the which things I do rejoice; yea, and I know that the Lord will deliver my sons out of the hands of Laban, and bring them down again unto us in the wilderness."
+        },
+        "fr": {
+          "lit": "But behold, I have obtained a land of promise, in the which things I do rejoice; yea, and I know that the Lord will deliver my sons out of the hands of Laban, and bring them down again unto us in the wilderness.",
+          "dyn": "But behold, I have obtained a land of promise, in the which things I do rejoice; yea, and I know that the Lord will deliver my sons out of the hands of Laban, and bring them down again unto us in the wilderness."
+        },
+        "it": {
+          "lit": "But behold, I have obtained a land of promise, in the which things I do rejoice; yea, and I know that the Lord will deliver my sons out of the hands of Laban, and bring them down again unto us in the wilderness.",
+          "dyn": "But behold, I have obtained a land of promise, in the which things I do rejoice; yea, and I know that the Lord will deliver my sons out of the hands of Laban, and bring them down again unto us in the wilderness."
+        },
+        "de": {
+          "lit": "But behold, I have obtained a land of promise, in the which things I do rejoice; yea, and I know that the Lord will deliver my sons out of the hands of Laban, and bring them down again unto us in the wilderness.",
+          "dyn": "But behold, I have obtained a land of promise, in the which things I do rejoice; yea, and I know that the Lord will deliver my sons out of the hands of Laban, and bring them down again unto us in the wilderness."
+        }
+      }
+    },
+    {
+      "v": 6,
+      "en": "And after this manner of language did my father, Lehi, comfort my mother, Sariah, concerning us, while we journeyed in the wilderness up to the land of Jerusalem, to obtain the record of the Jews.",
+      "breakAfter": true,
+      "refs": [
+        "1nephi-2:20"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "And after this manner of language did my father, Lehi, comfort my mother, Sariah, concerning us, while we journeyed in the wilderness up to the land of Jerusalem, to obtain the record of the Jews."
+        },
+        "es": {
+          "lit": "And after this manner of language did my father, Lehi, comfort my mother, Sariah, concerning us, while we journeyed in the wilderness up to the land of Jerusalem, to obtain the record of the Jews.",
+          "dyn": "And after this manner of language did my father, Lehi, comfort my mother, Sariah, concerning us, while we journeyed in the wilderness up to the land of Jerusalem, to obtain the record of the Jews."
+        },
+        "pt": {
+          "lit": "And after this manner of language did my father, Lehi, comfort my mother, Sariah, concerning us, while we journeyed in the wilderness up to the land of Jerusalem, to obtain the record of the Jews.",
+          "dyn": "And after this manner of language did my father, Lehi, comfort my mother, Sariah, concerning us, while we journeyed in the wilderness up to the land of Jerusalem, to obtain the record of the Jews."
+        },
+        "fr": {
+          "lit": "And after this manner of language did my father, Lehi, comfort my mother, Sariah, concerning us, while we journeyed in the wilderness up to the land of Jerusalem, to obtain the record of the Jews.",
+          "dyn": "And after this manner of language did my father, Lehi, comfort my mother, Sariah, concerning us, while we journeyed in the wilderness up to the land of Jerusalem, to obtain the record of the Jews."
+        },
+        "it": {
+          "lit": "And after this manner of language did my father, Lehi, comfort my mother, Sariah, concerning us, while we journeyed in the wilderness up to the land of Jerusalem, to obtain the record of the Jews.",
+          "dyn": "And after this manner of language did my father, Lehi, comfort my mother, Sariah, concerning us, while we journeyed in the wilderness up to the land of Jerusalem, to obtain the record of the Jews."
+        },
+        "de": {
+          "lit": "And after this manner of language did my father, Lehi, comfort my mother, Sariah, concerning us, while we journeyed in the wilderness up to the land of Jerusalem, to obtain the record of the Jews.",
+          "dyn": "And after this manner of language did my father, Lehi, comfort my mother, Sariah, concerning us, while we journeyed in the wilderness up to the land of Jerusalem, to obtain the record of the Jews."
+        }
+      }
+    },
+    {
+      "v": 7,
+      "en": "And when we had returned to the tent of my father, behold their joy was full, and my mother was comforted.",
+      "breakAfter": false,
+      "refs": [
+        "1nephi-2:20"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "And when we had returned to the tent of my father, behold their joy was full, and my mother was comforted."
+        },
+        "es": {
+          "lit": "And when we had returned to the tent of my father, behold their joy was full, and my mother was comforted.",
+          "dyn": "And when we had returned to the tent of my father, behold their joy was full, and my mother was comforted."
+        },
+        "pt": {
+          "lit": "And when we had returned to the tent of my father, behold their joy was full, and my mother was comforted.",
+          "dyn": "And when we had returned to the tent of my father, behold their joy was full, and my mother was comforted."
+        },
+        "fr": {
+          "lit": "And when we had returned to the tent of my father, behold their joy was full, and my mother was comforted.",
+          "dyn": "And when we had returned to the tent of my father, behold their joy was full, and my mother was comforted."
+        },
+        "it": {
+          "lit": "And when we had returned to the tent of my father, behold their joy was full, and my mother was comforted.",
+          "dyn": "And when we had returned to the tent of my father, behold their joy was full, and my mother was comforted."
+        },
+        "de": {
+          "lit": "And when we had returned to the tent of my father, behold their joy was full, and my mother was comforted.",
+          "dyn": "And when we had returned to the tent of my father, behold their joy was full, and my mother was comforted."
+        }
+      }
+    },
+    {
+      "v": 8,
+      "en": "And she spake, saying: Now I know of a surety that the Lord hath commanded my husband to flee into the wilderness; yea, and I also know of a surety that the Lord hath protected my sons, and delivered them out of the hands of Laban, and given them power whereby they could accomplish the thing which the Lord hath commanded them. And after this manner of language did she speak.",
+      "breakAfter": false,
+      "refs": [
+        "1nephi-2:20"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "And she spake, saying: Now I know of a surety that the Lord hath commanded my husband to flee into the wilderness; yea, and I also know of a surety that the Lord hath protected my sons, and delivered them out of the hands of Laban, and given them power whereby they could accomplish the thing which the Lord hath commanded them. And after this manner of language did she speak."
+        },
+        "es": {
+          "lit": "Y ella habló, diciendo: Ahora sé con certeza que el Señor ha mandado a mi esposo que huya al desierto; sí, y también sé con certeza que el Señor ha protegido a mis hijos, y los ha librado de las manos de Labán, y les ha dado poder por medio del cual pudieron cumplir aquello que el Señor les había mandado. Y de esta manera habló ella.",
+          "dyn": "Entonces ella dijo: «Ahora sé con toda certeza que el Señor ordenó a mi esposo huir al desierto; y también sé que Dios protegió a mis hijos, los libró de Labán y les dio fuerza para cumplir lo que les había mandado»."
+        },
+        "pt": {
+          "lit": "And she spake, saying: Now I know of a surety that the Lord hath commanded my husband to flee into the wilderness; yea, and I also know of a surety that the Lord hath protected my sons, and delivered them out of the hands of Laban, and given them power whereby they could accomplish the thing which the Lord hath commanded them. And after this manner of language did she speak.",
+          "dyn": "And she spake, saying: Now I know of a surety that the Lord hath commanded my husband to flee into the wilderness; yea, and I also know of a surety that the Lord hath protected my sons, and delivered them out of the hands of Laban, and given them power whereby they could accomplish the thing which the Lord hath commanded them. And after this manner of language did she speak."
+        },
+        "fr": {
+          "lit": "And she spake, saying: Now I know of a surety that the Lord hath commanded my husband to flee into the wilderness; yea, and I also know of a surety that the Lord hath protected my sons, and delivered them out of the hands of Laban, and given them power whereby they could accomplish the thing which the Lord hath commanded them. And after this manner of language did she speak.",
+          "dyn": "And she spake, saying: Now I know of a surety that the Lord hath commanded my husband to flee into the wilderness; yea, and I also know of a surety that the Lord hath protected my sons, and delivered them out of the hands of Laban, and given them power whereby they could accomplish the thing which the Lord hath commanded them. And after this manner of language did she speak."
+        },
+        "it": {
+          "lit": "And she spake, saying: Now I know of a surety that the Lord hath commanded my husband to flee into the wilderness; yea, and I also know of a surety that the Lord hath protected my sons, and delivered them out of the hands of Laban, and given them power whereby they could accomplish the thing which the Lord hath commanded them. And after this manner of language did she speak.",
+          "dyn": "And she spake, saying: Now I know of a surety that the Lord hath commanded my husband to flee into the wilderness; yea, and I also know of a surety that the Lord hath protected my sons, and delivered them out of the hands of Laban, and given them power whereby they could accomplish the thing which the Lord hath commanded them. And after this manner of language did she speak."
+        },
+        "de": {
+          "lit": "And she spake, saying: Now I know of a surety that the Lord hath commanded my husband to flee into the wilderness; yea, and I also know of a surety that the Lord hath protected my sons, and delivered them out of the hands of Laban, and given them power whereby they could accomplish the thing which the Lord hath commanded them. And after this manner of language did she speak.",
+          "dyn": "And she spake, saying: Now I know of a surety that the Lord hath commanded my husband to flee into the wilderness; yea, and I also know of a surety that the Lord hath protected my sons, and delivered them out of the hands of Laban, and given them power whereby they could accomplish the thing which the Lord hath commanded them. And after this manner of language did she speak."
+        }
+      }
+    },
+    {
+      "v": 9,
+      "en": "And it came to pass that they did rejoice exceedingly, and did offer sacrifice and burnt offerings unto the Lord; and they gave thanks unto the God of Israel.",
+      "breakAfter": true,
+      "refs": [
+        "1nephi-2:20"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "And it came to pass that they did rejoice exceedingly, and did offer sacrifice and burnt offerings unto the Lord; and they gave thanks unto the God of Israel."
+        },
+        "es": {
+          "lit": "And it came to pass that they did rejoice exceedingly, and did offer sacrifice and burnt offerings unto the Lord; and they gave thanks unto the God of Israel.",
+          "dyn": "And it came to pass that they did rejoice exceedingly, and did offer sacrifice and burnt offerings unto the Lord; and they gave thanks unto the God of Israel."
+        },
+        "pt": {
+          "lit": "And it came to pass that they did rejoice exceedingly, and did offer sacrifice and burnt offerings unto the Lord; and they gave thanks unto the God of Israel.",
+          "dyn": "And it came to pass that they did rejoice exceedingly, and did offer sacrifice and burnt offerings unto the Lord; and they gave thanks unto the God of Israel."
+        },
+        "fr": {
+          "lit": "And it came to pass that they did rejoice exceedingly, and did offer sacrifice and burnt offerings unto the Lord; and they gave thanks unto the God of Israel.",
+          "dyn": "And it came to pass that they did rejoice exceedingly, and did offer sacrifice and burnt offerings unto the Lord; and they gave thanks unto the God of Israel."
+        },
+        "it": {
+          "lit": "And it came to pass that they did rejoice exceedingly, and did offer sacrifice and burnt offerings unto the Lord; and they gave thanks unto the God of Israel.",
+          "dyn": "And it came to pass that they did rejoice exceedingly, and did offer sacrifice and burnt offerings unto the Lord; and they gave thanks unto the God of Israel."
+        },
+        "de": {
+          "lit": "And it came to pass that they did rejoice exceedingly, and did offer sacrifice and burnt offerings unto the Lord; and they gave thanks unto the God of Israel.",
+          "dyn": "And it came to pass that they did rejoice exceedingly, and did offer sacrifice and burnt offerings unto the Lord; and they gave thanks unto the God of Israel."
+        }
+      }
+    },
+    {
+      "v": 10,
+      "en": "And after they had given thanks unto the God of Israel, my father, Lehi, took the records which were engraven upon the plates of brass, and he did search them from the beginning.",
+      "breakAfter": false,
+      "refs": [
+        "1nephi-2:20"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "And after they had given thanks unto the God of Israel, my father, Lehi, took the records which were engraven upon the plates of brass, and he did search them from the beginning."
+        },
+        "es": {
+          "lit": "And after they had given thanks unto the God of Israel, my father, Lehi, took the records which were engraven upon the plates of brass, and he did search them from the beginning.",
+          "dyn": "And after they had given thanks unto the God of Israel, my father, Lehi, took the records which were engraven upon the plates of brass, and he did search them from the beginning."
+        },
+        "pt": {
+          "lit": "And after they had given thanks unto the God of Israel, my father, Lehi, took the records which were engraven upon the plates of brass, and he did search them from the beginning.",
+          "dyn": "And after they had given thanks unto the God of Israel, my father, Lehi, took the records which were engraven upon the plates of brass, and he did search them from the beginning."
+        },
+        "fr": {
+          "lit": "And after they had given thanks unto the God of Israel, my father, Lehi, took the records which were engraven upon the plates of brass, and he did search them from the beginning.",
+          "dyn": "And after they had given thanks unto the God of Israel, my father, Lehi, took the records which were engraven upon the plates of brass, and he did search them from the beginning."
+        },
+        "it": {
+          "lit": "And after they had given thanks unto the God of Israel, my father, Lehi, took the records which were engraven upon the plates of brass, and he did search them from the beginning.",
+          "dyn": "And after they had given thanks unto the God of Israel, my father, Lehi, took the records which were engraven upon the plates of brass, and he did search them from the beginning."
+        },
+        "de": {
+          "lit": "And after they had given thanks unto the God of Israel, my father, Lehi, took the records which were engraven upon the plates of brass, and he did search them from the beginning.",
+          "dyn": "And after they had given thanks unto the God of Israel, my father, Lehi, took the records which were engraven upon the plates of brass, and he did search them from the beginning."
+        }
+      }
+    },
+    {
+      "v": 11,
+      "en": "And he beheld that they did contain the five books of Moses, which gave an account of the creation of the world, and also of Adam and Eve, who were our first parents;",
+      "breakAfter": false,
+      "refs": [
+        "1nephi-3:3",
+        "1nephi-3:20"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "And he beheld that they did contain the five books of Moses, which gave an account of the creation of the world, and also of Adam and Eve, who were our first parents;",
+          "note": "Summarizes the contents of the plates of brass: the five books of Moses, histories, and prophecies."
+        },
+        "es": {
+          "lit": "And he beheld that they did contain the five books of Moses, which gave an account of the creation of the world, and also of Adam and Eve, who were our first parents;",
+          "dyn": "And he beheld that they did contain the five books of Moses, which gave an account of the creation of the world, and also of Adam and Eve, who were our first parents;",
+          "note": "Resume el contenido de las planchas de bronce: los cinco libros de Moisés, crónicas y profecías."
+        },
+        "pt": {
+          "lit": "And he beheld that they did contain the five books of Moses, which gave an account of the creation of the world, and also of Adam and Eve, who were our first parents;",
+          "dyn": "And he beheld that they did contain the five books of Moses, which gave an account of the creation of the world, and also of Adam and Eve, who were our first parents;",
+          "note": "Resume o conteúdo das placas de latão: os cinco livros de Moisés, crônicas e profecias."
+        },
+        "fr": {
+          "lit": "And he beheld that they did contain the five books of Moses, which gave an account of the creation of the world, and also of Adam and Eve, who were our first parents;",
+          "dyn": "And he beheld that they did contain the five books of Moses, which gave an account of the creation of the world, and also of Adam and Eve, who were our first parents;",
+          "note": "Résume le contenu des plaques d'airain : les cinq livres de Moïse, chroniques et prophéties."
+        },
+        "it": {
+          "lit": "And he beheld that they did contain the five books of Moses, which gave an account of the creation of the world, and also of Adam and Eve, who were our first parents;",
+          "dyn": "And he beheld that they did contain the five books of Moses, which gave an account of the creation of the world, and also of Adam and Eve, who were our first parents;",
+          "note": "Riassume il contenuto delle tavole di ottone: i cinque libri di Mosè, cronache e profezie."
+        },
+        "de": {
+          "lit": "And he beheld that they did contain the five books of Moses, which gave an account of the creation of the world, and also of Adam and Eve, who were our first parents;",
+          "dyn": "And he beheld that they did contain the five books of Moses, which gave an account of the creation of the world, and also of Adam and Eve, who were our first parents;",
+          "note": "Fasst den Inhalt der Messingplatten zusammen: die fünf Bücher Mose, Chroniken und Prophezeiungen."
+        }
+      }
+    },
+    {
+      "v": 12,
+      "en": "And also a record of the Jews from the beginning, even down to the commencement of the reign of Zedekiah, king of Judah;",
+      "breakAfter": false,
+      "refs": [
+        "1nephi-2:20"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "And also a record of the Jews from the beginning, even down to the commencement of the reign of Zedekiah, king of Judah;"
+        },
+        "es": {
+          "lit": "And also a record of the Jews from the beginning, even down to the commencement of the reign of Zedekiah, king of Judah;",
+          "dyn": "And also a record of the Jews from the beginning, even down to the commencement of the reign of Zedekiah, king of Judah;"
+        },
+        "pt": {
+          "lit": "And also a record of the Jews from the beginning, even down to the commencement of the reign of Zedekiah, king of Judah;",
+          "dyn": "And also a record of the Jews from the beginning, even down to the commencement of the reign of Zedekiah, king of Judah;"
+        },
+        "fr": {
+          "lit": "And also a record of the Jews from the beginning, even down to the commencement of the reign of Zedekiah, king of Judah;",
+          "dyn": "And also a record of the Jews from the beginning, even down to the commencement of the reign of Zedekiah, king of Judah;"
+        },
+        "it": {
+          "lit": "And also a record of the Jews from the beginning, even down to the commencement of the reign of Zedekiah, king of Judah;",
+          "dyn": "And also a record of the Jews from the beginning, even down to the commencement of the reign of Zedekiah, king of Judah;"
+        },
+        "de": {
+          "lit": "And also a record of the Jews from the beginning, even down to the commencement of the reign of Zedekiah, king of Judah;",
+          "dyn": "And also a record of the Jews from the beginning, even down to the commencement of the reign of Zedekiah, king of Judah;"
+        }
+      }
+    },
+    {
+      "v": 13,
+      "en": "And also the prophecies of the holy prophets, from the beginning, even down to the commencement of the reign of Zedekiah; and also many prophecies which have been spoken by the mouth of Jeremiah.",
+      "breakAfter": false,
+      "refs": [
+        "1nephi-2:20"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "And also the prophecies of the holy prophets, from the beginning, even down to the commencement of the reign of Zedekiah; and also many prophecies which have been spoken by the mouth of Jeremiah."
+        },
+        "es": {
+          "lit": "And also the prophecies of the holy prophets, from the beginning, even down to the commencement of the reign of Zedekiah; and also many prophecies which have been spoken by the mouth of Jeremiah.",
+          "dyn": "And also the prophecies of the holy prophets, from the beginning, even down to the commencement of the reign of Zedekiah; and also many prophecies which have been spoken by the mouth of Jeremiah."
+        },
+        "pt": {
+          "lit": "And also the prophecies of the holy prophets, from the beginning, even down to the commencement of the reign of Zedekiah; and also many prophecies which have been spoken by the mouth of Jeremiah.",
+          "dyn": "And also the prophecies of the holy prophets, from the beginning, even down to the commencement of the reign of Zedekiah; and also many prophecies which have been spoken by the mouth of Jeremiah."
+        },
+        "fr": {
+          "lit": "And also the prophecies of the holy prophets, from the beginning, even down to the commencement of the reign of Zedekiah; and also many prophecies which have been spoken by the mouth of Jeremiah.",
+          "dyn": "And also the prophecies of the holy prophets, from the beginning, even down to the commencement of the reign of Zedekiah; and also many prophecies which have been spoken by the mouth of Jeremiah."
+        },
+        "it": {
+          "lit": "And also the prophecies of the holy prophets, from the beginning, even down to the commencement of the reign of Zedekiah; and also many prophecies which have been spoken by the mouth of Jeremiah.",
+          "dyn": "And also the prophecies of the holy prophets, from the beginning, even down to the commencement of the reign of Zedekiah; and also many prophecies which have been spoken by the mouth of Jeremiah."
+        },
+        "de": {
+          "lit": "And also the prophecies of the holy prophets, from the beginning, even down to the commencement of the reign of Zedekiah; and also many prophecies which have been spoken by the mouth of Jeremiah.",
+          "dyn": "And also the prophecies of the holy prophets, from the beginning, even down to the commencement of the reign of Zedekiah; and also many prophecies which have been spoken by the mouth of Jeremiah."
+        }
+      }
+    },
+    {
+      "v": 14,
+      "en": "And it came to pass that my father, Lehi, also found upon the plates of brass a genealogy of his fathers; wherefore he knew that he was a descendant of Joseph; yea, even that Joseph who was the son of Jacob, who was sold into Egypt, and who was preserved by the hand of the Lord, that he might preserve his father, Jacob, and all his household from perishing with famine.",
+      "breakAfter": false,
+      "refs": [
+        "1nephi-6:2"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "And it came to pass that my father, Lehi, also found upon the plates of brass a genealogy of his fathers; wherefore he knew that he was a descendant of Joseph; yea, even that Joseph who was the son of Jacob, who was sold into Egypt, and who was preserved by the hand of the Lord, that he might preserve his father, Jacob, and all his household from perishing with famine."
+        },
+        "es": {
+          "lit": "Y aconteció que mi padre Lehi también halló sobre las planchas de bronce una genealogía de sus padres; por tanto, supo que era descendiente de José; sí, aquel José que fue hijo de Jacob, que fue vendido a Egipto y que fue preservado por la mano del Señor, para que pudiese preservar a su padre Jacob y a toda su casa de perecer de hambre.",
+          "dyn": "En las planchas de bronce, Lehi también encontró su genealogía y supo que descendía de José —el hijo de Jacob vendido a Egipto a quien Dios preservó para salvar de la hambruna a su padre y a toda su familia—."
+        },
+        "pt": {
+          "lit": "And it came to pass that my father, Lehi, also found upon the plates of brass a genealogy of his fathers; wherefore he knew that he was a descendant of Joseph; yea, even that Joseph who was the son of Jacob, who was sold into Egypt, and who was preserved by the hand of the Lord, that he might preserve his father, Jacob, and all his household from perishing with famine.",
+          "dyn": "And it came to pass that my father, Lehi, also found upon the plates of brass a genealogy of his fathers; wherefore he knew that he was a descendant of Joseph; yea, even that Joseph who was the son of Jacob, who was sold into Egypt, and who was preserved by the hand of the Lord, that he might preserve his father, Jacob, and all his household from perishing with famine."
+        },
+        "fr": {
+          "lit": "And it came to pass that my father, Lehi, also found upon the plates of brass a genealogy of his fathers; wherefore he knew that he was a descendant of Joseph; yea, even that Joseph who was the son of Jacob, who was sold into Egypt, and who was preserved by the hand of the Lord, that he might preserve his father, Jacob, and all his household from perishing with famine.",
+          "dyn": "And it came to pass that my father, Lehi, also found upon the plates of brass a genealogy of his fathers; wherefore he knew that he was a descendant of Joseph; yea, even that Joseph who was the son of Jacob, who was sold into Egypt, and who was preserved by the hand of the Lord, that he might preserve his father, Jacob, and all his household from perishing with famine."
+        },
+        "it": {
+          "lit": "And it came to pass that my father, Lehi, also found upon the plates of brass a genealogy of his fathers; wherefore he knew that he was a descendant of Joseph; yea, even that Joseph who was the son of Jacob, who was sold into Egypt, and who was preserved by the hand of the Lord, that he might preserve his father, Jacob, and all his household from perishing with famine.",
+          "dyn": "And it came to pass that my father, Lehi, also found upon the plates of brass a genealogy of his fathers; wherefore he knew that he was a descendant of Joseph; yea, even that Joseph who was the son of Jacob, who was sold into Egypt, and who was preserved by the hand of the Lord, that he might preserve his father, Jacob, and all his household from perishing with famine."
+        },
+        "de": {
+          "lit": "And it came to pass that my father, Lehi, also found upon the plates of brass a genealogy of his fathers; wherefore he knew that he was a descendant of Joseph; yea, even that Joseph who was the son of Jacob, who was sold into Egypt, and who was preserved by the hand of the Lord, that he might preserve his father, Jacob, and all his household from perishing with famine.",
+          "dyn": "And it came to pass that my father, Lehi, also found upon the plates of brass a genealogy of his fathers; wherefore he knew that he was a descendant of Joseph; yea, even that Joseph who was the son of Jacob, who was sold into Egypt, and who was preserved by the hand of the Lord, that he might preserve his father, Jacob, and all his household from perishing with famine."
+        }
+      }
+    },
+    {
+      "v": 15,
+      "en": "And they were also led out of captivity and out of the land of Egypt, by that same God who had preserved them.",
+      "breakAfter": false,
+      "refs": [
+        "1nephi-2:20"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "And they were also led out of captivity and out of the land of Egypt, by that same God who had preserved them."
+        },
+        "es": {
+          "lit": "And they were also led out of captivity and out of the land of Egypt, by that same God who had preserved them.",
+          "dyn": "And they were also led out of captivity and out of the land of Egypt, by that same God who had preserved them."
+        },
+        "pt": {
+          "lit": "And they were also led out of captivity and out of the land of Egypt, by that same God who had preserved them.",
+          "dyn": "And they were also led out of captivity and out of the land of Egypt, by that same God who had preserved them."
+        },
+        "fr": {
+          "lit": "And they were also led out of captivity and out of the land of Egypt, by that same God who had preserved them.",
+          "dyn": "And they were also led out of captivity and out of the land of Egypt, by that same God who had preserved them."
+        },
+        "it": {
+          "lit": "And they were also led out of captivity and out of the land of Egypt, by that same God who had preserved them.",
+          "dyn": "And they were also led out of captivity and out of the land of Egypt, by that same God who had preserved them."
+        },
+        "de": {
+          "lit": "And they were also led out of captivity and out of the land of Egypt, by that same God who had preserved them.",
+          "dyn": "And they were also led out of captivity and out of the land of Egypt, by that same God who had preserved them."
+        }
+      }
+    },
+    {
+      "v": 16,
+      "en": "And thus my father, Lehi, did discover the genealogy of his fathers. And Laban also was a descendant of Joseph, wherefore he and his fathers had kept the records.",
+      "breakAfter": true,
+      "refs": [
+        "1nephi-2:20"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "And thus my father, Lehi, did discover the genealogy of his fathers. And Laban also was a descendant of Joseph, wherefore he and his fathers had kept the records."
+        },
+        "es": {
+          "lit": "And thus my father, Lehi, did discover the genealogy of his fathers. And Laban also was a descendant of Joseph, wherefore he and his fathers had kept the records.",
+          "dyn": "And thus my father, Lehi, did discover the genealogy of his fathers. And Laban also was a descendant of Joseph, wherefore he and his fathers had kept the records."
+        },
+        "pt": {
+          "lit": "And thus my father, Lehi, did discover the genealogy of his fathers. And Laban also was a descendant of Joseph, wherefore he and his fathers had kept the records.",
+          "dyn": "And thus my father, Lehi, did discover the genealogy of his fathers. And Laban also was a descendant of Joseph, wherefore he and his fathers had kept the records."
+        },
+        "fr": {
+          "lit": "And thus my father, Lehi, did discover the genealogy of his fathers. And Laban also was a descendant of Joseph, wherefore he and his fathers had kept the records.",
+          "dyn": "And thus my father, Lehi, did discover the genealogy of his fathers. And Laban also was a descendant of Joseph, wherefore he and his fathers had kept the records."
+        },
+        "it": {
+          "lit": "And thus my father, Lehi, did discover the genealogy of his fathers. And Laban also was a descendant of Joseph, wherefore he and his fathers had kept the records.",
+          "dyn": "And thus my father, Lehi, did discover the genealogy of his fathers. And Laban also was a descendant of Joseph, wherefore he and his fathers had kept the records."
+        },
+        "de": {
+          "lit": "And thus my father, Lehi, did discover the genealogy of his fathers. And Laban also was a descendant of Joseph, wherefore he and his fathers had kept the records.",
+          "dyn": "And thus my father, Lehi, did discover the genealogy of his fathers. And Laban also was a descendant of Joseph, wherefore he and his fathers had kept the records."
+        }
+      }
+    },
+    {
+      "v": 17,
+      "en": "And now when my father saw all these things, he was filled with the Spirit, and began to prophesy concerning his seed—",
+      "breakAfter": false,
+      "refs": [
+        "1nephi-2:20"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "And now when my father saw all these things, he was filled with the Spirit, and began to prophesy concerning his seed—"
+        },
+        "es": {
+          "lit": "And now when my father saw all these things, he was filled with the Spirit, and began to prophesy concerning his seed—",
+          "dyn": "And now when my father saw all these things, he was filled with the Spirit, and began to prophesy concerning his seed—"
+        },
+        "pt": {
+          "lit": "And now when my father saw all these things, he was filled with the Spirit, and began to prophesy concerning his seed—",
+          "dyn": "And now when my father saw all these things, he was filled with the Spirit, and began to prophesy concerning his seed—"
+        },
+        "fr": {
+          "lit": "And now when my father saw all these things, he was filled with the Spirit, and began to prophesy concerning his seed—",
+          "dyn": "And now when my father saw all these things, he was filled with the Spirit, and began to prophesy concerning his seed—"
+        },
+        "it": {
+          "lit": "And now when my father saw all these things, he was filled with the Spirit, and began to prophesy concerning his seed—",
+          "dyn": "And now when my father saw all these things, he was filled with the Spirit, and began to prophesy concerning his seed—"
+        },
+        "de": {
+          "lit": "And now when my father saw all these things, he was filled with the Spirit, and began to prophesy concerning his seed—",
+          "dyn": "And now when my father saw all these things, he was filled with the Spirit, and began to prophesy concerning his seed—"
+        }
+      }
+    },
+    {
+      "v": 18,
+      "en": "That these plates of brass should go forth unto all nations, kindreds, tongues, and people who were of his seed.",
+      "breakAfter": false,
+      "refs": [
+        "1nephi-2:20"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "That these plates of brass should go forth unto all nations, kindreds, tongues, and people who were of his seed."
+        },
+        "es": {
+          "lit": "That these plates of brass should go forth unto all nations, kindreds, tongues, and people who were of his seed.",
+          "dyn": "That these plates of brass should go forth unto all nations, kindreds, tongues, and people who were of his seed."
+        },
+        "pt": {
+          "lit": "That these plates of brass should go forth unto all nations, kindreds, tongues, and people who were of his seed.",
+          "dyn": "That these plates of brass should go forth unto all nations, kindreds, tongues, and people who were of his seed."
+        },
+        "fr": {
+          "lit": "That these plates of brass should go forth unto all nations, kindreds, tongues, and people who were of his seed.",
+          "dyn": "That these plates of brass should go forth unto all nations, kindreds, tongues, and people who were of his seed."
+        },
+        "it": {
+          "lit": "That these plates of brass should go forth unto all nations, kindreds, tongues, and people who were of his seed.",
+          "dyn": "That these plates of brass should go forth unto all nations, kindreds, tongues, and people who were of his seed."
+        },
+        "de": {
+          "lit": "That these plates of brass should go forth unto all nations, kindreds, tongues, and people who were of his seed.",
+          "dyn": "That these plates of brass should go forth unto all nations, kindreds, tongues, and people who were of his seed."
+        }
+      }
+    },
+    {
+      "v": 19,
+      "en": "Wherefore, he said that these plates of brass should never perish; neither should they be dimmed any more by time. And he prophesied many things concerning his seed.",
+      "breakAfter": true,
+      "refs": [
+        "1nephi-2:20"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "Wherefore, he said that these plates of brass should never perish; neither should they be dimmed any more by time. And he prophesied many things concerning his seed."
+        },
+        "es": {
+          "lit": "Wherefore, he said that these plates of brass should never perish; neither should they be dimmed any more by time. And he prophesied many things concerning his seed.",
+          "dyn": "Wherefore, he said that these plates of brass should never perish; neither should they be dimmed any more by time. And he prophesied many things concerning his seed."
+        },
+        "pt": {
+          "lit": "Wherefore, he said that these plates of brass should never perish; neither should they be dimmed any more by time. And he prophesied many things concerning his seed.",
+          "dyn": "Wherefore, he said that these plates of brass should never perish; neither should they be dimmed any more by time. And he prophesied many things concerning his seed."
+        },
+        "fr": {
+          "lit": "Wherefore, he said that these plates of brass should never perish; neither should they be dimmed any more by time. And he prophesied many things concerning his seed.",
+          "dyn": "Wherefore, he said that these plates of brass should never perish; neither should they be dimmed any more by time. And he prophesied many things concerning his seed."
+        },
+        "it": {
+          "lit": "Wherefore, he said that these plates of brass should never perish; neither should they be dimmed any more by time. And he prophesied many things concerning his seed.",
+          "dyn": "Wherefore, he said that these plates of brass should never perish; neither should they be dimmed any more by time. And he prophesied many things concerning his seed."
+        },
+        "de": {
+          "lit": "Wherefore, he said that these plates of brass should never perish; neither should they be dimmed any more by time. And he prophesied many things concerning his seed.",
+          "dyn": "Wherefore, he said that these plates of brass should never perish; neither should they be dimmed any more by time. And he prophesied many things concerning his seed."
+        }
+      }
+    },
+    {
+      "v": 20,
+      "en": "And it came to pass that thus far I and my father had kept the commandments wherewith the Lord had commanded us.",
+      "breakAfter": false,
+      "refs": [
+        "1nephi-2:20"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "And it came to pass that thus far I and my father had kept the commandments wherewith the Lord had commanded us."
+        },
+        "es": {
+          "lit": "And it came to pass that thus far I and my father had kept the commandments wherewith the Lord had commanded us.",
+          "dyn": "And it came to pass that thus far I and my father had kept the commandments wherewith the Lord had commanded us."
+        },
+        "pt": {
+          "lit": "And it came to pass that thus far I and my father had kept the commandments wherewith the Lord had commanded us.",
+          "dyn": "And it came to pass that thus far I and my father had kept the commandments wherewith the Lord had commanded us."
+        },
+        "fr": {
+          "lit": "And it came to pass that thus far I and my father had kept the commandments wherewith the Lord had commanded us.",
+          "dyn": "And it came to pass that thus far I and my father had kept the commandments wherewith the Lord had commanded us."
+        },
+        "it": {
+          "lit": "And it came to pass that thus far I and my father had kept the commandments wherewith the Lord had commanded us.",
+          "dyn": "And it came to pass that thus far I and my father had kept the commandments wherewith the Lord had commanded us."
+        },
+        "de": {
+          "lit": "And it came to pass that thus far I and my father had kept the commandments wherewith the Lord had commanded us.",
+          "dyn": "And it came to pass that thus far I and my father had kept the commandments wherewith the Lord had commanded us."
+        }
+      }
+    },
+    {
+      "v": 21,
+      "en": "And we had obtained the records which the Lord had commanded us, and searched them and found that they were desirable; yea, even of great worth unto us, insomuch that we could preserve the commandments of the Lord unto our children.",
+      "breakAfter": false,
+      "refs": [
+        "1nephi-2:20"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "And we had obtained the records which the Lord had commanded us, and searched them and found that they were desirable; yea, even of great worth unto us, insomuch that we could preserve the commandments of the Lord unto our children."
+        },
+        "es": {
+          "lit": "Y habíamos obtenido los anales que el Señor nos había mandado, y los escudriñamos y hallamos que eran deseables; sí, aun de gran valor para nosotros, de modo que podíamos preservar los mandamientos del Señor para nuestros hijos.",
+          "dyn": "Habíamos conseguido los registros pedidos por el Señor, los examinamos y vimos que eran valiosísimos para conservar sus mandamientos para nuestros hijos."
+        },
+        "pt": {
+          "lit": "And we had obtained the records which the Lord had commanded us, and searched them and found that they were desirable; yea, even of great worth unto us, insomuch that we could preserve the commandments of the Lord unto our children.",
+          "dyn": "And we had obtained the records which the Lord had commanded us, and searched them and found that they were desirable; yea, even of great worth unto us, insomuch that we could preserve the commandments of the Lord unto our children."
+        },
+        "fr": {
+          "lit": "And we had obtained the records which the Lord had commanded us, and searched them and found that they were desirable; yea, even of great worth unto us, insomuch that we could preserve the commandments of the Lord unto our children.",
+          "dyn": "And we had obtained the records which the Lord had commanded us, and searched them and found that they were desirable; yea, even of great worth unto us, insomuch that we could preserve the commandments of the Lord unto our children."
+        },
+        "it": {
+          "lit": "And we had obtained the records which the Lord had commanded us, and searched them and found that they were desirable; yea, even of great worth unto us, insomuch that we could preserve the commandments of the Lord unto our children.",
+          "dyn": "And we had obtained the records which the Lord had commanded us, and searched them and found that they were desirable; yea, even of great worth unto us, insomuch that we could preserve the commandments of the Lord unto our children."
+        },
+        "de": {
+          "lit": "And we had obtained the records which the Lord had commanded us, and searched them and found that they were desirable; yea, even of great worth unto us, insomuch that we could preserve the commandments of the Lord unto our children.",
+          "dyn": "And we had obtained the records which the Lord had commanded us, and searched them and found that they were desirable; yea, even of great worth unto us, insomuch that we could preserve the commandments of the Lord unto our children."
+        }
+      }
+    },
+    {
+      "v": 22,
+      "en": "Wherefore, it was wisdom in the Lord that we should carry them with us, as we journeyed in the wilderness towards the land of promise.",
+      "breakAfter": true,
+      "refs": [
+        "1nephi-2:20"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "Wherefore, it was wisdom in the Lord that we should carry them with us, as we journeyed in the wilderness towards the land of promise."
+        },
+        "es": {
+          "lit": "Wherefore, it was wisdom in the Lord that we should carry them with us, as we journeyed in the wilderness towards the land of promise.",
+          "dyn": "Wherefore, it was wisdom in the Lord that we should carry them with us, as we journeyed in the wilderness towards the land of promise."
+        },
+        "pt": {
+          "lit": "Wherefore, it was wisdom in the Lord that we should carry them with us, as we journeyed in the wilderness towards the land of promise.",
+          "dyn": "Wherefore, it was wisdom in the Lord that we should carry them with us, as we journeyed in the wilderness towards the land of promise."
+        },
+        "fr": {
+          "lit": "Wherefore, it was wisdom in the Lord that we should carry them with us, as we journeyed in the wilderness towards the land of promise.",
+          "dyn": "Wherefore, it was wisdom in the Lord that we should carry them with us, as we journeyed in the wilderness towards the land of promise."
+        },
+        "it": {
+          "lit": "Wherefore, it was wisdom in the Lord that we should carry them with us, as we journeyed in the wilderness towards the land of promise.",
+          "dyn": "Wherefore, it was wisdom in the Lord that we should carry them with us, as we journeyed in the wilderness towards the land of promise."
+        },
+        "de": {
+          "lit": "Wherefore, it was wisdom in the Lord that we should carry them with us, as we journeyed in the wilderness towards the land of promise.",
+          "dyn": "Wherefore, it was wisdom in the Lord that we should carry them with us, as we journeyed in the wilderness towards the land of promise."
+        }
+      }
+    }
+  ]
+}

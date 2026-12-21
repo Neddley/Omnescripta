@@ -1,0 +1,225 @@
+{
+  "book_id": "1nephi",
+  "chapter": 6,
+  "titles": {
+    "en": "Nephi explains why he writes of the things of God rather than a full genealogy",
+    "es": "Nefi explica por qué escribe de las cosas de Dios en lugar de una genealogía completa",
+    "pt": "Néfi explica por que escreve sobre as coisas de Deus em vez de uma genealogia completa",
+    "fr": "Néphi explique pourquoi il écrit des choses de Dieu plutôt que d'une généalogie complète",
+    "it": "Nefi spiega perché scrive delle cose di Dio anziché di una genealogia completa",
+    "de": "Nephi erklärt, warum er über die Dinge Gottes statt über eine vollständige Genealogie schreibt"
+  },
+  "verses": [
+    {
+      "v": 1,
+      "en": "And now I, Nephi, do not give the genealogy of my fathers in this part of my record; neither at any time shall I give it after upon these plates which I am writing; for it is given in the record which has been kept by my father; wherefore, I do not write it in this work.",
+      "breakAfter": false,
+      "refs": [
+        "1nephi-2:20"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "And now I, Nephi, do not give the genealogy of my fathers in this part of my record; neither at any time shall I give it after upon these plates which I am writing; for it is given in the record which has been kept by my father; wherefore, I do not write it in this work."
+        },
+        "es": {
+          "lit": "And now I, Nephi, do not give the genealogy of my fathers in this part of my record; neither at any time shall I give it after upon these plates which I am writing; for it is given in the record which has been kept by my father; wherefore, I do not write it in this work.",
+          "dyn": "And now I, Nephi, do not give the genealogy of my fathers in this part of my record; neither at any time shall I give it after upon these plates which I am writing; for it is given in the record which has been kept by my father; wherefore, I do not write it in this work."
+        },
+        "pt": {
+          "lit": "And now I, Nephi, do not give the genealogy of my fathers in this part of my record; neither at any time shall I give it after upon these plates which I am writing; for it is given in the record which has been kept by my father; wherefore, I do not write it in this work.",
+          "dyn": "And now I, Nephi, do not give the genealogy of my fathers in this part of my record; neither at any time shall I give it after upon these plates which I am writing; for it is given in the record which has been kept by my father; wherefore, I do not write it in this work."
+        },
+        "fr": {
+          "lit": "And now I, Nephi, do not give the genealogy of my fathers in this part of my record; neither at any time shall I give it after upon these plates which I am writing; for it is given in the record which has been kept by my father; wherefore, I do not write it in this work.",
+          "dyn": "And now I, Nephi, do not give the genealogy of my fathers in this part of my record; neither at any time shall I give it after upon these plates which I am writing; for it is given in the record which has been kept by my father; wherefore, I do not write it in this work."
+        },
+        "it": {
+          "lit": "And now I, Nephi, do not give the genealogy of my fathers in this part of my record; neither at any time shall I give it after upon these plates which I am writing; for it is given in the record which has been kept by my father; wherefore, I do not write it in this work.",
+          "dyn": "And now I, Nephi, do not give the genealogy of my fathers in this part of my record; neither at any time shall I give it after upon these plates which I am writing; for it is given in the record which has been kept by my father; wherefore, I do not write it in this work."
+        },
+        "de": {
+          "lit": "And now I, Nephi, do not give the genealogy of my fathers in this part of my record; neither at any time shall I give it after upon these plates which I am writing; for it is given in the record which has been kept by my father; wherefore, I do not write it in this work.",
+          "dyn": "And now I, Nephi, do not give the genealogy of my fathers in this part of my record; neither at any time shall I give it after upon these plates which I am writing; for it is given in the record which has been kept by my father; wherefore, I do not write it in this work."
+        }
+      }
+    },
+    {
+      "v": 2,
+      "en": "For it sufficeth me to say that we are descendants of Joseph.",
+      "breakAfter": true,
+      "refs": [
+        "1nephi-5:14",
+        "1nephi-5:16"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "For it sufficeth me to say that we are descendants of Joseph."
+        },
+        "es": {
+          "lit": "For it sufficeth me to say that we are descendants of Joseph.",
+          "dyn": "For it sufficeth me to say that we are descendants of Joseph."
+        },
+        "pt": {
+          "lit": "For it sufficeth me to say that we are descendants of Joseph.",
+          "dyn": "For it sufficeth me to say that we are descendants of Joseph."
+        },
+        "fr": {
+          "lit": "For it sufficeth me to say that we are descendants of Joseph.",
+          "dyn": "For it sufficeth me to say that we are descendants of Joseph."
+        },
+        "it": {
+          "lit": "For it sufficeth me to say that we are descendants of Joseph.",
+          "dyn": "For it sufficeth me to say that we are descendants of Joseph."
+        },
+        "de": {
+          "lit": "For it sufficeth me to say that we are descendants of Joseph.",
+          "dyn": "For it sufficeth me to say that we are descendants of Joseph."
+        }
+      }
+    },
+    {
+      "v": 3,
+      "en": "And it mattereth not to me that I am particular to give a full account of all the things of my father, for they cannot be written upon these plates, for I desire the room that I may write of the things of God.",
+      "breakAfter": false,
+      "refs": [
+        "1nephi-2:20"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "And it mattereth not to me that I am particular to give a full account of all the things of my father, for they cannot be written upon these plates, for I desire the room that I may write of the things of God."
+        },
+        "es": {
+          "lit": "And it mattereth not to me that I am particular to give a full account of all the things of my father, for they cannot be written upon these plates, for I desire the room that I may write of the things of God.",
+          "dyn": "And it mattereth not to me that I am particular to give a full account of all the things of my father, for they cannot be written upon these plates, for I desire the room that I may write of the things of God."
+        },
+        "pt": {
+          "lit": "And it mattereth not to me that I am particular to give a full account of all the things of my father, for they cannot be written upon these plates, for I desire the room that I may write of the things of God.",
+          "dyn": "And it mattereth not to me that I am particular to give a full account of all the things of my father, for they cannot be written upon these plates, for I desire the room that I may write of the things of God."
+        },
+        "fr": {
+          "lit": "And it mattereth not to me that I am particular to give a full account of all the things of my father, for they cannot be written upon these plates, for I desire the room that I may write of the things of God.",
+          "dyn": "And it mattereth not to me that I am particular to give a full account of all the things of my father, for they cannot be written upon these plates, for I desire the room that I may write of the things of God."
+        },
+        "it": {
+          "lit": "And it mattereth not to me that I am particular to give a full account of all the things of my father, for they cannot be written upon these plates, for I desire the room that I may write of the things of God.",
+          "dyn": "And it mattereth not to me that I am particular to give a full account of all the things of my father, for they cannot be written upon these plates, for I desire the room that I may write of the things of God."
+        },
+        "de": {
+          "lit": "And it mattereth not to me that I am particular to give a full account of all the things of my father, for they cannot be written upon these plates, for I desire the room that I may write of the things of God.",
+          "dyn": "And it mattereth not to me that I am particular to give a full account of all the things of my father, for they cannot be written upon these plates, for I desire the room that I may write of the things of God."
+        }
+      }
+    },
+    {
+      "v": 4,
+      "en": "For the fulness of mine intent is that I may persuade men to come unto the God of Abraham, and the God of Isaac, and the God of Jacob, and be saved.",
+      "breakAfter": true,
+      "refs": [
+        "titlepage-1:3"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "For the fulness of mine intent is that I may persuade men to come unto the God of Abraham, and the God of Isaac, and the God of Jacob, and be saved.",
+          "note": "Explicit editorial purpose of the small plates: persuading people to come unto God and be saved."
+        },
+        "es": {
+          "lit": "Porque la plenitud de mi propósito es persuadir a los hombres a que vengan al Dios de Abrahán, y al Dios de Isaac, y al Dios de Jacob, y sean salvos.",
+          "dyn": "Mi propósito pleno es persuadir a las personas a que vengan al Dios de Abrahán, de Isaac y de Jacob, y alcancen la salvación.",
+          "note": "Propósito editorial explícito de las planchas menores: persuadir a las personas a venir a Dios y salvarse."
+        },
+        "pt": {
+          "lit": "For the fulness of mine intent is that I may persuade men to come unto the God of Abraham, and the God of Isaac, and the God of Jacob, and be saved.",
+          "dyn": "For the fulness of mine intent is that I may persuade men to come unto the God of Abraham, and the God of Isaac, and the God of Jacob, and be saved.",
+          "note": "Propósito editorial explícito das pequenas placas: persuadir as pessoas a virem a Deus e serem salvas."
+        },
+        "fr": {
+          "lit": "For the fulness of mine intent is that I may persuade men to come unto the God of Abraham, and the God of Isaac, and the God of Jacob, and be saved.",
+          "dyn": "For the fulness of mine intent is that I may persuade men to come unto the God of Abraham, and the God of Isaac, and the God of Jacob, and be saved.",
+          "note": "But éditorial explicite des petites plaques : persuader les hommes de venir à Dieu et d'être sauvés."
+        },
+        "it": {
+          "lit": "For the fulness of mine intent is that I may persuade men to come unto the God of Abraham, and the God of Isaac, and the God of Jacob, and be saved.",
+          "dyn": "For the fulness of mine intent is that I may persuade men to come unto the God of Abraham, and the God of Isaac, and the God of Jacob, and be saved.",
+          "note": "Scopo editoriale esplicito delle piccole tavole: persuadere gli uomini a venire a Dio ed essere salvati."
+        },
+        "de": {
+          "lit": "For the fulness of mine intent is that I may persuade men to come unto the God of Abraham, and the God of Isaac, and the God of Jacob, and be saved.",
+          "dyn": "For the fulness of mine intent is that I may persuade men to come unto the God of Abraham, and the God of Isaac, and the God of Jacob, and be saved.",
+          "note": "Ausdrückliches Ziel der kleinen Platten: Menschen zu Gott zu führen und zu erretten."
+        }
+      }
+    },
+    {
+      "v": 5,
+      "en": "Wherefore, the things which are pleasing unto the world I do not write, but the things which are pleasing unto God and unto those who are not of the world.",
+      "breakAfter": false,
+      "refs": [
+        "1nephi-2:20"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "Wherefore, the things which are pleasing unto the world I do not write, but the things which are pleasing unto God and unto those who are not of the world."
+        },
+        "es": {
+          "lit": "Wherefore, the things which are pleasing unto the world I do not write, but the things which are pleasing unto God and unto those who are not of the world.",
+          "dyn": "Wherefore, the things which are pleasing unto the world I do not write, but the things which are pleasing unto God and unto those who are not of the world."
+        },
+        "pt": {
+          "lit": "Wherefore, the things which are pleasing unto the world I do not write, but the things which are pleasing unto God and unto those who are not of the world.",
+          "dyn": "Wherefore, the things which are pleasing unto the world I do not write, but the things which are pleasing unto God and unto those who are not of the world."
+        },
+        "fr": {
+          "lit": "Wherefore, the things which are pleasing unto the world I do not write, but the things which are pleasing unto God and unto those who are not of the world.",
+          "dyn": "Wherefore, the things which are pleasing unto the world I do not write, but the things which are pleasing unto God and unto those who are not of the world."
+        },
+        "it": {
+          "lit": "Wherefore, the things which are pleasing unto the world I do not write, but the things which are pleasing unto God and unto those who are not of the world.",
+          "dyn": "Wherefore, the things which are pleasing unto the world I do not write, but the things which are pleasing unto God and unto those who are not of the world."
+        },
+        "de": {
+          "lit": "Wherefore, the things which are pleasing unto the world I do not write, but the things which are pleasing unto God and unto those who are not of the world.",
+          "dyn": "Wherefore, the things which are pleasing unto the world I do not write, but the things which are pleasing unto God and unto those who are not of the world."
+        }
+      }
+    },
+    {
+      "v": 6,
+      "en": "Wherefore, I shall give commandment unto my seed, that they shall not occupy these plates with things which are not of worth unto the children of men.",
+      "breakAfter": true,
+      "refs": [
+        "1nephi-2:20"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "Wherefore, I shall give commandment unto my seed, that they shall not occupy these plates with things which are not of worth unto the children of men."
+        },
+        "es": {
+          "lit": "Wherefore, I shall give commandment unto my seed, that they shall not occupy these plates with things which are not of worth unto the children of men.",
+          "dyn": "Wherefore, I shall give commandment unto my seed, that they shall not occupy these plates with things which are not of worth unto the children of men."
+        },
+        "pt": {
+          "lit": "Wherefore, I shall give commandment unto my seed, that they shall not occupy these plates with things which are not of worth unto the children of men.",
+          "dyn": "Wherefore, I shall give commandment unto my seed, that they shall not occupy these plates with things which are not of worth unto the children of men."
+        },
+        "fr": {
+          "lit": "Wherefore, I shall give commandment unto my seed, that they shall not occupy these plates with things which are not of worth unto the children of men.",
+          "dyn": "Wherefore, I shall give commandment unto my seed, that they shall not occupy these plates with things which are not of worth unto the children of men."
+        },
+        "it": {
+          "lit": "Wherefore, I shall give commandment unto my seed, that they shall not occupy these plates with things which are not of worth unto the children of men.",
+          "dyn": "Wherefore, I shall give commandment unto my seed, that they shall not occupy these plates with things which are not of worth unto the children of men."
+        },
+        "de": {
+          "lit": "Wherefore, I shall give commandment unto my seed, that they shall not occupy these plates with things which are not of worth unto the children of men.",
+          "dyn": "Wherefore, I shall give commandment unto my seed, that they shall not occupy these plates with things which are not of worth unto the children of men."
+        }
+      }
+    }
+  ]
+}

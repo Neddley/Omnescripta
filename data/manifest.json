@@ -404,6 +404,104 @@
         "it": "I figli di Lehi tornano a Gerusalemme per le tavole di ottone",
         "de": "Die Söhne Lehis kehren nach Jerusalem zurück, um die Messingplatten zu holen"
       }
+    },
+    {
+      "volume": "bom",
+      "book_id": "1nephi",
+      "chapter": 4,
+      "path": "data/bom/1nephi-4.json",
+      "titles": {
+        "en": "Nephi slays Laban, obtains the plates of brass, and brings Zoram into the wilderness",
+        "es": "Nefi da muerte a Labán, obtiene las planchas de bronce y lleva a Zoram al desierto",
+        "pt": "Néfi mata Labão, obtém as placas de latão e leva Zoram ao deserto",
+        "fr": "Néphi tue Laban, obtient les plaques d'airain et emmène Zoram au désert",
+        "it": "Nefi uccide Labano, ottiene le tavole di ottone e conduce Zoram nel deserto",
+        "de": "Nephi tötet Laban, erlangt die Messingplatten und führt Zoram in die Wildnis"
+      }
+    },
+    {
+      "volume": "bom",
+      "book_id": "1nephi",
+      "chapter": 5,
+      "path": "data/bom/1nephi-5.json",
+      "titles": {
+        "en": "Sariah complains against Lehi; both rejoice upon the return of their sons; the plates of brass are searched",
+        "es": "Saríah se queja contra Lehi; ambos se regocijan por el regreso de sus hijos; se escudriñan las planchas de bronce",
+        "pt": "Saria queixa-se contra Leí; ambos alegram-se com o retorno dos filhos; as placas de latão são examinadas",
+        "fr": "Sariah se plaint de Léhi ; tous deux se réjouissent du retour de leurs fils ; les plaques d'airain sont examinées",
+        "it": "Saria si lamenta con Lehi; entrambi gioiscono al ritorno dei figli; le tavole di ottone sono scrutate",
+        "de": "Saria beklagt sich über Lehi; beide freuen sich über die Rückkehr der Söhne; die Messingplatten werden erforscht"
+      }
+    },
+    {
+      "volume": "bom",
+      "book_id": "1nephi",
+      "chapter": 6,
+      "path": "data/bom/1nephi-6.json",
+      "titles": {
+        "en": "Nephi explains why he writes of the things of God rather than a full genealogy",
+        "es": "Nefi explica por qué escribe de las cosas de Dios en lugar de una genealogía completa",
+        "pt": "Néfi explica por que escreve sobre as coisas de Deus em vez de uma genealogia completa",
+        "fr": "Néphi explique pourquoi il écrit des choses de Dieu plutôt que d'une généalogie complète",
+        "it": "Nefi spiega perché scrive delle cose di Dio anziché di una genealogia completa",
+        "de": "Nephi erklärt, warum er über die Dinge Gottes statt über eine vollständige Genealogie schreibt"
+      }
+    },
+    {
+      "volume": "bom",
+      "book_id": "1nephi",
+      "chapter": 7,
+      "path": "data/bom/1nephi-7.json",
+      "titles": {
+        "en": "Ishmael's family joins Lehi's camp; rebellion in the wilderness; Nephi is bound and freed",
+        "es": "La familia de Ismael se une al campamento de Lehi; rebelión en el desierto; Nefi es atado y liberado",
+        "pt": "A família de Ismael junta-se ao acampamento de Leí; rebelião no deserto; Néfi é amarrado e liberto",
+        "fr": "La famille d'Ismaël rejoint le camp de Léhi ; rébellion au désert ; Néphi est lié et délivré",
+        "it": "La famiglia di Ismael si unisce all'accampamento di Lehi; ribellione nel deserto; Nefi è legato e liberato",
+        "de": "Ismaels Familie schließt sich Lehis Lager an; Aufruhr in der Wildnis; Nephi wird gefesselt und befreit"
+      }
+    },
+    {
+      "volume": "bom",
+      "book_id": "1nephi",
+      "chapter": 8,
+      "path": "data/bom/1nephi-8.json",
+      "titles": {
+        "en": "Lehi's vision of the tree of life, the rod of iron, the mist of darkness, and the great and spacious building",
+        "es": "Visión de Lehi del árbol de la vida, la barra de hierro, el vapor de tinieblas y el edificio grande y espacioso",
+        "pt": "Visão de Leí da árvore da vida, a barra de ferro, a névoa de escuridão e o edifício grande e espaçoso",
+        "fr": "Vision de Léhi de l'arbre de vie, de la barre de fer, de la nuée de ténèbres et du grand et spacieux édifice",
+        "it": "Visione di Lehi dell'albero della vita, della verga di ferro, della nebbia di tenebre e del grande e spazioso edificio",
+        "de": "Lehis Vision vom Baum des Lebens, der Eisenstange, der Finsterniswolke und dem großen und geräumigen Gebäude"
+      }
+    },
+    {
+      "volume": "bom",
+      "book_id": "1nephi",
+      "chapter": 9,
+      "path": "data/bom/1nephi-9.json",
+      "titles": {
+        "en": "Nephi makes two sets of records; the plates of Nephi are called the other plates",
+        "es": "Nefi hace dos conjuntos de anales; las planchas de Nefi se llaman las otras planchas",
+        "pt": "Néfi faz dois conjuntos de registros; as placas de Néfi são chamadas as outras placas",
+        "fr": "Néphi fait deux séries d'annales ; les plaques de Néphi sont appelées les autres plaques",
+        "it": "Nefi prepara due serie di annali; le tavole di Nefi sono dette le altre tavole",
+        "de": "Nephi fertigt zwei Aufzeichnungen an; die Platten Nephis werden die anderen Platten genannt"
+      }
+    },
+    {
+      "volume": "bom",
+      "book_id": "1nephi",
+      "chapter": 10,
+      "path": "data/bom/1nephi-10.json",
+      "titles": {
+        "en": "Lehi prophesies of the Jews' captivity and return, the Messiah, John the Baptist, the scattering and gathering of Israel",
+        "es": "Lehi profetiza el cautiverio y retorno de los judíos, el Mesías, Juan el Bautista y la dispersión y recogimiento de Israel",
+        "pt": "Leí profetiza o cativeiro e retorno dos judeus, o Messias, João Batista e a dispersão e coligação de Israel",
+        "fr": "Léhi prophétise la captivité et le retour des Juifs, le Messie, Jean-Baptiste et la dispersion et le rassemblement d'Israël",
+        "it": "Lehi profetizza la cattività e il ritorno dei Giudei, il Messia, Giovanni Battista e la dispersione e il raduno di Israele",
+        "de": "Lehi prophezeit Gefangenschaft und Rückkehr der Juden, den Messias, Johannes den Täufer sowie Zerstreuung und Sammlung Israels"
+      }
     }
   ]
 }

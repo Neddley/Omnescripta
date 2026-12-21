@@ -1,0 +1,768 @@
+{
+  "book_id": "1nephi",
+  "chapter": 10,
+  "titles": {
+    "en": "Lehi prophesies of the Jews' captivity and return, the Messiah, John the Baptist, the scattering and gathering of Israel",
+    "es": "Lehi profetiza el cautiverio y retorno de los judíos, el Mesías, Juan el Bautista y la dispersión y recogimiento de Israel",
+    "pt": "Leí profetiza o cativeiro e retorno dos judeus, o Messias, João Batista e a dispersão e coligação de Israel",
+    "fr": "Léhi prophétise la captivité et le retour des Juifs, le Messie, Jean-Baptiste et la dispersion et le rassemblement d'Israël",
+    "it": "Lehi profetizza la cattività e il ritorno dei Giudei, il Messia, Giovanni Battista e la dispersione e il raduno di Israele",
+    "de": "Lehi prophezeit Gefangenschaft und Rückkehr der Juden, den Messias, Johannes den Täufer sowie Zerstreuung und Sammlung Israels"
+  },
+  "verses": [
+    {
+      "v": 1,
+      "en": "And now I, Nephi, proceed to give an account upon these plates of my proceedings, and my reign and ministry; wherefore, to proceed with mine account, I must speak somewhat of the things of my father, and also of my brethren.",
+      "breakAfter": false,
+      "refs": [
+        "1nephi-2:20"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "And now I, Nephi, proceed to give an account upon these plates of my proceedings, and my reign and ministry; wherefore, to proceed with mine account, I must speak somewhat of the things of my father, and also of my brethren."
+        },
+        "es": {
+          "lit": "And now I, Nephi, proceed to give an account upon these plates of my proceedings, and my reign and ministry; wherefore, to proceed with mine account, I must speak somewhat of the things of my father, and also of my brethren.",
+          "dyn": "And now I, Nephi, proceed to give an account upon these plates of my proceedings, and my reign and ministry; wherefore, to proceed with mine account, I must speak somewhat of the things of my father, and also of my brethren."
+        },
+        "pt": {
+          "lit": "And now I, Nephi, proceed to give an account upon these plates of my proceedings, and my reign and ministry; wherefore, to proceed with mine account, I must speak somewhat of the things of my father, and also of my brethren.",
+          "dyn": "And now I, Nephi, proceed to give an account upon these plates of my proceedings, and my reign and ministry; wherefore, to proceed with mine account, I must speak somewhat of the things of my father, and also of my brethren."
+        },
+        "fr": {
+          "lit": "And now I, Nephi, proceed to give an account upon these plates of my proceedings, and my reign and ministry; wherefore, to proceed with mine account, I must speak somewhat of the things of my father, and also of my brethren.",
+          "dyn": "And now I, Nephi, proceed to give an account upon these plates of my proceedings, and my reign and ministry; wherefore, to proceed with mine account, I must speak somewhat of the things of my father, and also of my brethren."
+        },
+        "it": {
+          "lit": "And now I, Nephi, proceed to give an account upon these plates of my proceedings, and my reign and ministry; wherefore, to proceed with mine account, I must speak somewhat of the things of my father, and also of my brethren.",
+          "dyn": "And now I, Nephi, proceed to give an account upon these plates of my proceedings, and my reign and ministry; wherefore, to proceed with mine account, I must speak somewhat of the things of my father, and also of my brethren."
+        },
+        "de": {
+          "lit": "And now I, Nephi, proceed to give an account upon these plates of my proceedings, and my reign and ministry; wherefore, to proceed with mine account, I must speak somewhat of the things of my father, and also of my brethren.",
+          "dyn": "And now I, Nephi, proceed to give an account upon these plates of my proceedings, and my reign and ministry; wherefore, to proceed with mine account, I must speak somewhat of the things of my father, and also of my brethren."
+        }
+      }
+    },
+    {
+      "v": 2,
+      "en": "For behold, it came to pass after my father had made an end of speaking the words of his dream, and also of exhorting them to all diligence, he spake unto them concerning the Jews—",
+      "breakAfter": false,
+      "refs": [
+        "1nephi-2:20"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "For behold, it came to pass after my father had made an end of speaking the words of his dream, and also of exhorting them to all diligence, he spake unto them concerning the Jews—"
+        },
+        "es": {
+          "lit": "For behold, it came to pass after my father had made an end of speaking the words of his dream, and also of exhorting them to all diligence, he spake unto them concerning the Jews—",
+          "dyn": "For behold, it came to pass after my father had made an end of speaking the words of his dream, and also of exhorting them to all diligence, he spake unto them concerning the Jews—"
+        },
+        "pt": {
+          "lit": "For behold, it came to pass after my father had made an end of speaking the words of his dream, and also of exhorting them to all diligence, he spake unto them concerning the Jews—",
+          "dyn": "For behold, it came to pass after my father had made an end of speaking the words of his dream, and also of exhorting them to all diligence, he spake unto them concerning the Jews—"
+        },
+        "fr": {
+          "lit": "For behold, it came to pass after my father had made an end of speaking the words of his dream, and also of exhorting them to all diligence, he spake unto them concerning the Jews—",
+          "dyn": "For behold, it came to pass after my father had made an end of speaking the words of his dream, and also of exhorting them to all diligence, he spake unto them concerning the Jews—"
+        },
+        "it": {
+          "lit": "For behold, it came to pass after my father had made an end of speaking the words of his dream, and also of exhorting them to all diligence, he spake unto them concerning the Jews—",
+          "dyn": "For behold, it came to pass after my father had made an end of speaking the words of his dream, and also of exhorting them to all diligence, he spake unto them concerning the Jews—"
+        },
+        "de": {
+          "lit": "For behold, it came to pass after my father had made an end of speaking the words of his dream, and also of exhorting them to all diligence, he spake unto them concerning the Jews—",
+          "dyn": "For behold, it came to pass after my father had made an end of speaking the words of his dream, and also of exhorting them to all diligence, he spake unto them concerning the Jews—"
+        }
+      }
+    },
+    {
+      "v": 3,
+      "en": "That after they should be destroyed, even that great city Jerusalem, and many be carried away captive into Babylon, according to the own due time of the Lord, they should return again, yea, even be brought back out of captivity; and after they should be brought back out of captivity they should possess again the land of their inheritance.",
+      "breakAfter": false,
+      "refs": [
+        "1nephi-2:20"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "That after they should be destroyed, even that great city Jerusalem, and many be carried away captive into Babylon, according to the own due time of the Lord, they should return again, yea, even be brought back out of captivity; and after they should be brought back out of captivity they should possess again the land of their inheritance."
+        },
+        "es": {
+          "lit": "That after they should be destroyed, even that great city Jerusalem, and many be carried away captive into Babylon, according to the own due time of the Lord, they should return again, yea, even be brought back out of captivity; and after they should be brought back out of captivity they should possess again the land of their inheritance.",
+          "dyn": "That after they should be destroyed, even that great city Jerusalem, and many be carried away captive into Babylon, according to the own due time of the Lord, they should return again, yea, even be brought back out of captivity; and after they should be brought back out of captivity they should possess again the land of their inheritance."
+        },
+        "pt": {
+          "lit": "That after they should be destroyed, even that great city Jerusalem, and many be carried away captive into Babylon, according to the own due time of the Lord, they should return again, yea, even be brought back out of captivity; and after they should be brought back out of captivity they should possess again the land of their inheritance.",
+          "dyn": "That after they should be destroyed, even that great city Jerusalem, and many be carried away captive into Babylon, according to the own due time of the Lord, they should return again, yea, even be brought back out of captivity; and after they should be brought back out of captivity they should possess again the land of their inheritance."
+        },
+        "fr": {
+          "lit": "That after they should be destroyed, even that great city Jerusalem, and many be carried away captive into Babylon, according to the own due time of the Lord, they should return again, yea, even be brought back out of captivity; and after they should be brought back out of captivity they should possess again the land of their inheritance.",
+          "dyn": "That after they should be destroyed, even that great city Jerusalem, and many be carried away captive into Babylon, according to the own due time of the Lord, they should return again, yea, even be brought back out of captivity; and after they should be brought back out of captivity they should possess again the land of their inheritance."
+        },
+        "it": {
+          "lit": "That after they should be destroyed, even that great city Jerusalem, and many be carried away captive into Babylon, according to the own due time of the Lord, they should return again, yea, even be brought back out of captivity; and after they should be brought back out of captivity they should possess again the land of their inheritance.",
+          "dyn": "That after they should be destroyed, even that great city Jerusalem, and many be carried away captive into Babylon, according to the own due time of the Lord, they should return again, yea, even be brought back out of captivity; and after they should be brought back out of captivity they should possess again the land of their inheritance."
+        },
+        "de": {
+          "lit": "That after they should be destroyed, even that great city Jerusalem, and many be carried away captive into Babylon, according to the own due time of the Lord, they should return again, yea, even be brought back out of captivity; and after they should be brought back out of captivity they should possess again the land of their inheritance.",
+          "dyn": "That after they should be destroyed, even that great city Jerusalem, and many be carried away captive into Babylon, according to the own due time of the Lord, they should return again, yea, even be brought back out of captivity; and after they should be brought back out of captivity they should possess again the land of their inheritance."
+        }
+      }
+    },
+    {
+      "v": 4,
+      "en": "Yea, even six hundred years from the time that my father left Jerusalem, a prophet would the Lord God raise up among the Jews—even a Messiah, or, in other words, a Savior of the world.",
+      "breakAfter": false,
+      "refs": [
+        "1nephi-1:19"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "Yea, even six hundred years from the time that my father left Jerusalem, a prophet would the Lord God raise up among the Jews—even a Messiah, or, in other words, a Savior of the world."
+        },
+        "es": {
+          "lit": "Yea, even six hundred years from the time that my father left Jerusalem, a prophet would the Lord God raise up among the Jews—even a Messiah, or, in other words, a Savior of the world.",
+          "dyn": "Yea, even six hundred years from the time that my father left Jerusalem, a prophet would the Lord God raise up among the Jews—even a Messiah, or, in other words, a Savior of the world."
+        },
+        "pt": {
+          "lit": "Yea, even six hundred years from the time that my father left Jerusalem, a prophet would the Lord God raise up among the Jews—even a Messiah, or, in other words, a Savior of the world.",
+          "dyn": "Yea, even six hundred years from the time that my father left Jerusalem, a prophet would the Lord God raise up among the Jews—even a Messiah, or, in other words, a Savior of the world."
+        },
+        "fr": {
+          "lit": "Yea, even six hundred years from the time that my father left Jerusalem, a prophet would the Lord God raise up among the Jews—even a Messiah, or, in other words, a Savior of the world.",
+          "dyn": "Yea, even six hundred years from the time that my father left Jerusalem, a prophet would the Lord God raise up among the Jews—even a Messiah, or, in other words, a Savior of the world."
+        },
+        "it": {
+          "lit": "Yea, even six hundred years from the time that my father left Jerusalem, a prophet would the Lord God raise up among the Jews—even a Messiah, or, in other words, a Savior of the world.",
+          "dyn": "Yea, even six hundred years from the time that my father left Jerusalem, a prophet would the Lord God raise up among the Jews—even a Messiah, or, in other words, a Savior of the world."
+        },
+        "de": {
+          "lit": "Yea, even six hundred years from the time that my father left Jerusalem, a prophet would the Lord God raise up among the Jews—even a Messiah, or, in other words, a Savior of the world.",
+          "dyn": "Yea, even six hundred years from the time that my father left Jerusalem, a prophet would the Lord God raise up among the Jews—even a Messiah, or, in other words, a Savior of the world."
+        }
+      }
+    },
+    {
+      "v": 5,
+      "en": "And he also spake concerning the prophets, how great a number had testified of these things, concerning this Messiah, of whom he had spoken, or this Redeemer of the world.",
+      "breakAfter": false,
+      "refs": [
+        "1nephi-2:20"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "And he also spake concerning the prophets, how great a number had testified of these things, concerning this Messiah, of whom he had spoken, or this Redeemer of the world."
+        },
+        "es": {
+          "lit": "And he also spake concerning the prophets, how great a number had testified of these things, concerning this Messiah, of whom he had spoken, or this Redeemer of the world.",
+          "dyn": "And he also spake concerning the prophets, how great a number had testified of these things, concerning this Messiah, of whom he had spoken, or this Redeemer of the world."
+        },
+        "pt": {
+          "lit": "And he also spake concerning the prophets, how great a number had testified of these things, concerning this Messiah, of whom he had spoken, or this Redeemer of the world.",
+          "dyn": "And he also spake concerning the prophets, how great a number had testified of these things, concerning this Messiah, of whom he had spoken, or this Redeemer of the world."
+        },
+        "fr": {
+          "lit": "And he also spake concerning the prophets, how great a number had testified of these things, concerning this Messiah, of whom he had spoken, or this Redeemer of the world.",
+          "dyn": "And he also spake concerning the prophets, how great a number had testified of these things, concerning this Messiah, of whom he had spoken, or this Redeemer of the world."
+        },
+        "it": {
+          "lit": "And he also spake concerning the prophets, how great a number had testified of these things, concerning this Messiah, of whom he had spoken, or this Redeemer of the world.",
+          "dyn": "And he also spake concerning the prophets, how great a number had testified of these things, concerning this Messiah, of whom he had spoken, or this Redeemer of the world."
+        },
+        "de": {
+          "lit": "And he also spake concerning the prophets, how great a number had testified of these things, concerning this Messiah, of whom he had spoken, or this Redeemer of the world.",
+          "dyn": "And he also spake concerning the prophets, how great a number had testified of these things, concerning this Messiah, of whom he had spoken, or this Redeemer of the world."
+        }
+      }
+    },
+    {
+      "v": 6,
+      "en": "Wherefore, all mankind were in a lost and in a fallen state, and ever would be save they should rely on this Redeemer.",
+      "breakAfter": true,
+      "refs": [
+        "1nephi-2:20"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "Wherefore, all mankind were in a lost and in a fallen state, and ever would be save they should rely on this Redeemer."
+        },
+        "es": {
+          "lit": "Wherefore, all mankind were in a lost and in a fallen state, and ever would be save they should rely on this Redeemer.",
+          "dyn": "Wherefore, all mankind were in a lost and in a fallen state, and ever would be save they should rely on this Redeemer."
+        },
+        "pt": {
+          "lit": "Wherefore, all mankind were in a lost and in a fallen state, and ever would be save they should rely on this Redeemer.",
+          "dyn": "Wherefore, all mankind were in a lost and in a fallen state, and ever would be save they should rely on this Redeemer."
+        },
+        "fr": {
+          "lit": "Wherefore, all mankind were in a lost and in a fallen state, and ever would be save they should rely on this Redeemer.",
+          "dyn": "Wherefore, all mankind were in a lost and in a fallen state, and ever would be save they should rely on this Redeemer."
+        },
+        "it": {
+          "lit": "Wherefore, all mankind were in a lost and in a fallen state, and ever would be save they should rely on this Redeemer.",
+          "dyn": "Wherefore, all mankind were in a lost and in a fallen state, and ever would be save they should rely on this Redeemer."
+        },
+        "de": {
+          "lit": "Wherefore, all mankind were in a lost and in a fallen state, and ever would be save they should rely on this Redeemer.",
+          "dyn": "Wherefore, all mankind were in a lost and in a fallen state, and ever would be save they should rely on this Redeemer."
+        }
+      }
+    },
+    {
+      "v": 7,
+      "en": "And he spake also concerning a prophet who should come before the Messiah, to prepare the way of the Lord—",
+      "breakAfter": false,
+      "refs": [
+        "1nephi-2:20"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "And he spake also concerning a prophet who should come before the Messiah, to prepare the way of the Lord—"
+        },
+        "es": {
+          "lit": "And he spake also concerning a prophet who should come before the Messiah, to prepare the way of the Lord—",
+          "dyn": "And he spake also concerning a prophet who should come before the Messiah, to prepare the way of the Lord—"
+        },
+        "pt": {
+          "lit": "And he spake also concerning a prophet who should come before the Messiah, to prepare the way of the Lord—",
+          "dyn": "And he spake also concerning a prophet who should come before the Messiah, to prepare the way of the Lord—"
+        },
+        "fr": {
+          "lit": "And he spake also concerning a prophet who should come before the Messiah, to prepare the way of the Lord—",
+          "dyn": "And he spake also concerning a prophet who should come before the Messiah, to prepare the way of the Lord—"
+        },
+        "it": {
+          "lit": "And he spake also concerning a prophet who should come before the Messiah, to prepare the way of the Lord—",
+          "dyn": "And he spake also concerning a prophet who should come before the Messiah, to prepare the way of the Lord—"
+        },
+        "de": {
+          "lit": "And he spake also concerning a prophet who should come before the Messiah, to prepare the way of the Lord—",
+          "dyn": "And he spake also concerning a prophet who should come before the Messiah, to prepare the way of the Lord—"
+        }
+      }
+    },
+    {
+      "v": 8,
+      "en": "Yea, even he should go forth and cry in the wilderness: Prepare ye the way of the Lord, and make his paths straight; for there standeth one among you whom ye know not; and he is mightier than I, whose shoe’s latchet I am not worthy to unloose. And much spake my father concerning this thing.",
+      "breakAfter": false,
+      "refs": [
+        "1nephi-2:20"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "Yea, even he should go forth and cry in the wilderness: Prepare ye the way of the Lord, and make his paths straight; for there standeth one among you whom ye know not; and he is mightier than I, whose shoe’s latchet I am not worthy to unloose. And much spake my father concerning this thing."
+        },
+        "es": {
+          "lit": "Yea, even he should go forth and cry in the wilderness: Prepare ye the way of the Lord, and make his paths straight; for there standeth one among you whom ye know not; and he is mightier than I, whose shoe’s latchet I am not worthy to unloose. And much spake my father concerning this thing.",
+          "dyn": "Yea, even he should go forth and cry in the wilderness: Prepare ye the way of the Lord, and make his paths straight; for there standeth one among you whom ye know not; and he is mightier than I, whose shoe’s latchet I am not worthy to unloose. And much spake my father concerning this thing."
+        },
+        "pt": {
+          "lit": "Yea, even he should go forth and cry in the wilderness: Prepare ye the way of the Lord, and make his paths straight; for there standeth one among you whom ye know not; and he is mightier than I, whose shoe’s latchet I am not worthy to unloose. And much spake my father concerning this thing.",
+          "dyn": "Yea, even he should go forth and cry in the wilderness: Prepare ye the way of the Lord, and make his paths straight; for there standeth one among you whom ye know not; and he is mightier than I, whose shoe’s latchet I am not worthy to unloose. And much spake my father concerning this thing."
+        },
+        "fr": {
+          "lit": "Yea, even he should go forth and cry in the wilderness: Prepare ye the way of the Lord, and make his paths straight; for there standeth one among you whom ye know not; and he is mightier than I, whose shoe’s latchet I am not worthy to unloose. And much spake my father concerning this thing.",
+          "dyn": "Yea, even he should go forth and cry in the wilderness: Prepare ye the way of the Lord, and make his paths straight; for there standeth one among you whom ye know not; and he is mightier than I, whose shoe’s latchet I am not worthy to unloose. And much spake my father concerning this thing."
+        },
+        "it": {
+          "lit": "Yea, even he should go forth and cry in the wilderness: Prepare ye the way of the Lord, and make his paths straight; for there standeth one among you whom ye know not; and he is mightier than I, whose shoe’s latchet I am not worthy to unloose. And much spake my father concerning this thing.",
+          "dyn": "Yea, even he should go forth and cry in the wilderness: Prepare ye the way of the Lord, and make his paths straight; for there standeth one among you whom ye know not; and he is mightier than I, whose shoe’s latchet I am not worthy to unloose. And much spake my father concerning this thing."
+        },
+        "de": {
+          "lit": "Yea, even he should go forth and cry in the wilderness: Prepare ye the way of the Lord, and make his paths straight; for there standeth one among you whom ye know not; and he is mightier than I, whose shoe’s latchet I am not worthy to unloose. And much spake my father concerning this thing.",
+          "dyn": "Yea, even he should go forth and cry in the wilderness: Prepare ye the way of the Lord, and make his paths straight; for there standeth one among you whom ye know not; and he is mightier than I, whose shoe’s latchet I am not worthy to unloose. And much spake my father concerning this thing."
+        }
+      }
+    },
+    {
+      "v": 9,
+      "en": "And my father said he should baptize in Bethabara, beyond Jordan; and he also said he should baptize with water; even that he should baptize the Messiah with water.",
+      "breakAfter": false,
+      "refs": [
+        "1nephi-2:20"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "And my father said he should baptize in Bethabara, beyond Jordan; and he also said he should baptize with water; even that he should baptize the Messiah with water."
+        },
+        "es": {
+          "lit": "And my father said he should baptize in Bethabara, beyond Jordan; and he also said he should baptize with water; even that he should baptize the Messiah with water.",
+          "dyn": "And my father said he should baptize in Bethabara, beyond Jordan; and he also said he should baptize with water; even that he should baptize the Messiah with water."
+        },
+        "pt": {
+          "lit": "And my father said he should baptize in Bethabara, beyond Jordan; and he also said he should baptize with water; even that he should baptize the Messiah with water.",
+          "dyn": "And my father said he should baptize in Bethabara, beyond Jordan; and he also said he should baptize with water; even that he should baptize the Messiah with water."
+        },
+        "fr": {
+          "lit": "And my father said he should baptize in Bethabara, beyond Jordan; and he also said he should baptize with water; even that he should baptize the Messiah with water.",
+          "dyn": "And my father said he should baptize in Bethabara, beyond Jordan; and he also said he should baptize with water; even that he should baptize the Messiah with water."
+        },
+        "it": {
+          "lit": "And my father said he should baptize in Bethabara, beyond Jordan; and he also said he should baptize with water; even that he should baptize the Messiah with water.",
+          "dyn": "And my father said he should baptize in Bethabara, beyond Jordan; and he also said he should baptize with water; even that he should baptize the Messiah with water."
+        },
+        "de": {
+          "lit": "And my father said he should baptize in Bethabara, beyond Jordan; and he also said he should baptize with water; even that he should baptize the Messiah with water.",
+          "dyn": "And my father said he should baptize in Bethabara, beyond Jordan; and he also said he should baptize with water; even that he should baptize the Messiah with water."
+        }
+      }
+    },
+    {
+      "v": 10,
+      "en": "And after he had baptized the Messiah with water, he should behold and bear record that he had baptized the Lamb of God, who should take away the sins of the world.",
+      "breakAfter": false,
+      "refs": [
+        "1nephi-2:20"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "And after he had baptized the Messiah with water, he should behold and bear record that he had baptized the Lamb of God, who should take away the sins of the world."
+        },
+        "es": {
+          "lit": "And after he had baptized the Messiah with water, he should behold and bear record that he had baptized the Lamb of God, who should take away the sins of the world.",
+          "dyn": "And after he had baptized the Messiah with water, he should behold and bear record that he had baptized the Lamb of God, who should take away the sins of the world."
+        },
+        "pt": {
+          "lit": "And after he had baptized the Messiah with water, he should behold and bear record that he had baptized the Lamb of God, who should take away the sins of the world.",
+          "dyn": "And after he had baptized the Messiah with water, he should behold and bear record that he had baptized the Lamb of God, who should take away the sins of the world."
+        },
+        "fr": {
+          "lit": "And after he had baptized the Messiah with water, he should behold and bear record that he had baptized the Lamb of God, who should take away the sins of the world.",
+          "dyn": "And after he had baptized the Messiah with water, he should behold and bear record that he had baptized the Lamb of God, who should take away the sins of the world."
+        },
+        "it": {
+          "lit": "And after he had baptized the Messiah with water, he should behold and bear record that he had baptized the Lamb of God, who should take away the sins of the world.",
+          "dyn": "And after he had baptized the Messiah with water, he should behold and bear record that he had baptized the Lamb of God, who should take away the sins of the world."
+        },
+        "de": {
+          "lit": "And after he had baptized the Messiah with water, he should behold and bear record that he had baptized the Lamb of God, who should take away the sins of the world.",
+          "dyn": "And after he had baptized the Messiah with water, he should behold and bear record that he had baptized the Lamb of God, who should take away the sins of the world."
+        }
+      }
+    },
+    {
+      "v": 11,
+      "en": "And it came to pass after my father had spoken these words he spake unto my brethren concerning the gospel which should be preached among the Jews, and also concerning the dwindling of the Jews in unbelief. And after they had slain the Messiah, who should come, and after he had been slain he should rise from the dead, and should make himself manifest, by the Holy Ghost, unto the Gentiles.",
+      "breakAfter": true,
+      "refs": [
+        "1nephi-2:20"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "And it came to pass after my father had spoken these words he spake unto my brethren concerning the gospel which should be preached among the Jews, and also concerning the dwindling of the Jews in unbelief. And after they had slain the Messiah, who should come, and after he had been slain he should rise from the dead, and should make himself manifest, by the Holy Ghost, unto the Gentiles."
+        },
+        "es": {
+          "lit": "And it came to pass after my father had spoken these words he spake unto my brethren concerning the gospel which should be preached among the Jews, and also concerning the dwindling of the Jews in unbelief. And after they had slain the Messiah, who should come, and after he had been slain he should rise from the dead, and should make himself manifest, by the Holy Ghost, unto the Gentiles.",
+          "dyn": "And it came to pass after my father had spoken these words he spake unto my brethren concerning the gospel which should be preached among the Jews, and also concerning the dwindling of the Jews in unbelief. And after they had slain the Messiah, who should come, and after he had been slain he should rise from the dead, and should make himself manifest, by the Holy Ghost, unto the Gentiles."
+        },
+        "pt": {
+          "lit": "And it came to pass after my father had spoken these words he spake unto my brethren concerning the gospel which should be preached among the Jews, and also concerning the dwindling of the Jews in unbelief. And after they had slain the Messiah, who should come, and after he had been slain he should rise from the dead, and should make himself manifest, by the Holy Ghost, unto the Gentiles.",
+          "dyn": "And it came to pass after my father had spoken these words he spake unto my brethren concerning the gospel which should be preached among the Jews, and also concerning the dwindling of the Jews in unbelief. And after they had slain the Messiah, who should come, and after he had been slain he should rise from the dead, and should make himself manifest, by the Holy Ghost, unto the Gentiles."
+        },
+        "fr": {
+          "lit": "And it came to pass after my father had spoken these words he spake unto my brethren concerning the gospel which should be preached among the Jews, and also concerning the dwindling of the Jews in unbelief. And after they had slain the Messiah, who should come, and after he had been slain he should rise from the dead, and should make himself manifest, by the Holy Ghost, unto the Gentiles.",
+          "dyn": "And it came to pass after my father had spoken these words he spake unto my brethren concerning the gospel which should be preached among the Jews, and also concerning the dwindling of the Jews in unbelief. And after they had slain the Messiah, who should come, and after he had been slain he should rise from the dead, and should make himself manifest, by the Holy Ghost, unto the Gentiles."
+        },
+        "it": {
+          "lit": "And it came to pass after my father had spoken these words he spake unto my brethren concerning the gospel which should be preached among the Jews, and also concerning the dwindling of the Jews in unbelief. And after they had slain the Messiah, who should come, and after he had been slain he should rise from the dead, and should make himself manifest, by the Holy Ghost, unto the Gentiles.",
+          "dyn": "And it came to pass after my father had spoken these words he spake unto my brethren concerning the gospel which should be preached among the Jews, and also concerning the dwindling of the Jews in unbelief. And after they had slain the Messiah, who should come, and after he had been slain he should rise from the dead, and should make himself manifest, by the Holy Ghost, unto the Gentiles."
+        },
+        "de": {
+          "lit": "And it came to pass after my father had spoken these words he spake unto my brethren concerning the gospel which should be preached among the Jews, and also concerning the dwindling of the Jews in unbelief. And after they had slain the Messiah, who should come, and after he had been slain he should rise from the dead, and should make himself manifest, by the Holy Ghost, unto the Gentiles.",
+          "dyn": "And it came to pass after my father had spoken these words he spake unto my brethren concerning the gospel which should be preached among the Jews, and also concerning the dwindling of the Jews in unbelief. And after they had slain the Messiah, who should come, and after he had been slain he should rise from the dead, and should make himself manifest, by the Holy Ghost, unto the Gentiles."
+        }
+      }
+    },
+    {
+      "v": 12,
+      "en": "Yea, even my father spake much concerning the Gentiles, and also concerning the house of Israel, that they should be compared like unto an olive-tree, whose branches should be broken off and should be scattered upon all the face of the earth.",
+      "breakAfter": false,
+      "refs": [
+        "1nephi-2:20"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "Yea, even my father spake much concerning the Gentiles, and also concerning the house of Israel, that they should be compared like unto an olive-tree, whose branches should be broken off and should be scattered upon all the face of the earth."
+        },
+        "es": {
+          "lit": "Yea, even my father spake much concerning the Gentiles, and also concerning the house of Israel, that they should be compared like unto an olive-tree, whose branches should be broken off and should be scattered upon all the face of the earth.",
+          "dyn": "Yea, even my father spake much concerning the Gentiles, and also concerning the house of Israel, that they should be compared like unto an olive-tree, whose branches should be broken off and should be scattered upon all the face of the earth."
+        },
+        "pt": {
+          "lit": "Yea, even my father spake much concerning the Gentiles, and also concerning the house of Israel, that they should be compared like unto an olive-tree, whose branches should be broken off and should be scattered upon all the face of the earth.",
+          "dyn": "Yea, even my father spake much concerning the Gentiles, and also concerning the house of Israel, that they should be compared like unto an olive-tree, whose branches should be broken off and should be scattered upon all the face of the earth."
+        },
+        "fr": {
+          "lit": "Yea, even my father spake much concerning the Gentiles, and also concerning the house of Israel, that they should be compared like unto an olive-tree, whose branches should be broken off and should be scattered upon all the face of the earth.",
+          "dyn": "Yea, even my father spake much concerning the Gentiles, and also concerning the house of Israel, that they should be compared like unto an olive-tree, whose branches should be broken off and should be scattered upon all the face of the earth."
+        },
+        "it": {
+          "lit": "Yea, even my father spake much concerning the Gentiles, and also concerning the house of Israel, that they should be compared like unto an olive-tree, whose branches should be broken off and should be scattered upon all the face of the earth.",
+          "dyn": "Yea, even my father spake much concerning the Gentiles, and also concerning the house of Israel, that they should be compared like unto an olive-tree, whose branches should be broken off and should be scattered upon all the face of the earth."
+        },
+        "de": {
+          "lit": "Yea, even my father spake much concerning the Gentiles, and also concerning the house of Israel, that they should be compared like unto an olive-tree, whose branches should be broken off and should be scattered upon all the face of the earth.",
+          "dyn": "Yea, even my father spake much concerning the Gentiles, and also concerning the house of Israel, that they should be compared like unto an olive-tree, whose branches should be broken off and should be scattered upon all the face of the earth."
+        }
+      }
+    },
+    {
+      "v": 13,
+      "en": "Wherefore, he said it must needs be that we should be led with one accord into the land of promise, unto the fulfilling of the word of the Lord, that we should be scattered upon all the face of the earth.",
+      "breakAfter": false,
+      "refs": [
+        "1nephi-2:20"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "Wherefore, he said it must needs be that we should be led with one accord into the land of promise, unto the fulfilling of the word of the Lord, that we should be scattered upon all the face of the earth."
+        },
+        "es": {
+          "lit": "Wherefore, he said it must needs be that we should be led with one accord into the land of promise, unto the fulfilling of the word of the Lord, that we should be scattered upon all the face of the earth.",
+          "dyn": "Wherefore, he said it must needs be that we should be led with one accord into the land of promise, unto the fulfilling of the word of the Lord, that we should be scattered upon all the face of the earth."
+        },
+        "pt": {
+          "lit": "Wherefore, he said it must needs be that we should be led with one accord into the land of promise, unto the fulfilling of the word of the Lord, that we should be scattered upon all the face of the earth.",
+          "dyn": "Wherefore, he said it must needs be that we should be led with one accord into the land of promise, unto the fulfilling of the word of the Lord, that we should be scattered upon all the face of the earth."
+        },
+        "fr": {
+          "lit": "Wherefore, he said it must needs be that we should be led with one accord into the land of promise, unto the fulfilling of the word of the Lord, that we should be scattered upon all the face of the earth.",
+          "dyn": "Wherefore, he said it must needs be that we should be led with one accord into the land of promise, unto the fulfilling of the word of the Lord, that we should be scattered upon all the face of the earth."
+        },
+        "it": {
+          "lit": "Wherefore, he said it must needs be that we should be led with one accord into the land of promise, unto the fulfilling of the word of the Lord, that we should be scattered upon all the face of the earth.",
+          "dyn": "Wherefore, he said it must needs be that we should be led with one accord into the land of promise, unto the fulfilling of the word of the Lord, that we should be scattered upon all the face of the earth."
+        },
+        "de": {
+          "lit": "Wherefore, he said it must needs be that we should be led with one accord into the land of promise, unto the fulfilling of the word of the Lord, that we should be scattered upon all the face of the earth.",
+          "dyn": "Wherefore, he said it must needs be that we should be led with one accord into the land of promise, unto the fulfilling of the word of the Lord, that we should be scattered upon all the face of the earth."
+        }
+      }
+    },
+    {
+      "v": 14,
+      "en": "And after the house of Israel should be scattered they should be gathered together again; or, in fine, after the Gentiles had received the fulness of the Gospel, the natural branches of the olive-tree, or the remnants of the house of Israel, should be grafted in, or come to the knowledge of the true Messiah, their Lord and their Redeemer.",
+      "breakAfter": false,
+      "refs": [
+        "1nephi-2:20"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "And after the house of Israel should be scattered they should be gathered together again; or, in fine, after the Gentiles had received the fulness of the Gospel, the natural branches of the olive-tree, or the remnants of the house of Israel, should be grafted in, or come to the knowledge of the true Messiah, their Lord and their Redeemer."
+        },
+        "es": {
+          "lit": "And after the house of Israel should be scattered they should be gathered together again; or, in fine, after the Gentiles had received the fulness of the Gospel, the natural branches of the olive-tree, or the remnants of the house of Israel, should be grafted in, or come to the knowledge of the true Messiah, their Lord and their Redeemer.",
+          "dyn": "And after the house of Israel should be scattered they should be gathered together again; or, in fine, after the Gentiles had received the fulness of the Gospel, the natural branches of the olive-tree, or the remnants of the house of Israel, should be grafted in, or come to the knowledge of the true Messiah, their Lord and their Redeemer."
+        },
+        "pt": {
+          "lit": "And after the house of Israel should be scattered they should be gathered together again; or, in fine, after the Gentiles had received the fulness of the Gospel, the natural branches of the olive-tree, or the remnants of the house of Israel, should be grafted in, or come to the knowledge of the true Messiah, their Lord and their Redeemer.",
+          "dyn": "And after the house of Israel should be scattered they should be gathered together again; or, in fine, after the Gentiles had received the fulness of the Gospel, the natural branches of the olive-tree, or the remnants of the house of Israel, should be grafted in, or come to the knowledge of the true Messiah, their Lord and their Redeemer."
+        },
+        "fr": {
+          "lit": "And after the house of Israel should be scattered they should be gathered together again; or, in fine, after the Gentiles had received the fulness of the Gospel, the natural branches of the olive-tree, or the remnants of the house of Israel, should be grafted in, or come to the knowledge of the true Messiah, their Lord and their Redeemer.",
+          "dyn": "And after the house of Israel should be scattered they should be gathered together again; or, in fine, after the Gentiles had received the fulness of the Gospel, the natural branches of the olive-tree, or the remnants of the house of Israel, should be grafted in, or come to the knowledge of the true Messiah, their Lord and their Redeemer."
+        },
+        "it": {
+          "lit": "And after the house of Israel should be scattered they should be gathered together again; or, in fine, after the Gentiles had received the fulness of the Gospel, the natural branches of the olive-tree, or the remnants of the house of Israel, should be grafted in, or come to the knowledge of the true Messiah, their Lord and their Redeemer.",
+          "dyn": "And after the house of Israel should be scattered they should be gathered together again; or, in fine, after the Gentiles had received the fulness of the Gospel, the natural branches of the olive-tree, or the remnants of the house of Israel, should be grafted in, or come to the knowledge of the true Messiah, their Lord and their Redeemer."
+        },
+        "de": {
+          "lit": "And after the house of Israel should be scattered they should be gathered together again; or, in fine, after the Gentiles had received the fulness of the Gospel, the natural branches of the olive-tree, or the remnants of the house of Israel, should be grafted in, or come to the knowledge of the true Messiah, their Lord and their Redeemer.",
+          "dyn": "And after the house of Israel should be scattered they should be gathered together again; or, in fine, after the Gentiles had received the fulness of the Gospel, the natural branches of the olive-tree, or the remnants of the house of Israel, should be grafted in, or come to the knowledge of the true Messiah, their Lord and their Redeemer."
+        }
+      }
+    },
+    {
+      "v": 15,
+      "en": "And after this manner of language did my father prophesy and speak unto my brethren, and also many more things which I do not write in this book; for I have written as many of them as were expedient for me in mine other book.",
+      "breakAfter": false,
+      "refs": [
+        "1nephi-2:20"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "And after this manner of language did my father prophesy and speak unto my brethren, and also many more things which I do not write in this book; for I have written as many of them as were expedient for me in mine other book."
+        },
+        "es": {
+          "lit": "And after this manner of language did my father prophesy and speak unto my brethren, and also many more things which I do not write in this book; for I have written as many of them as were expedient for me in mine other book.",
+          "dyn": "And after this manner of language did my father prophesy and speak unto my brethren, and also many more things which I do not write in this book; for I have written as many of them as were expedient for me in mine other book."
+        },
+        "pt": {
+          "lit": "And after this manner of language did my father prophesy and speak unto my brethren, and also many more things which I do not write in this book; for I have written as many of them as were expedient for me in mine other book.",
+          "dyn": "And after this manner of language did my father prophesy and speak unto my brethren, and also many more things which I do not write in this book; for I have written as many of them as were expedient for me in mine other book."
+        },
+        "fr": {
+          "lit": "And after this manner of language did my father prophesy and speak unto my brethren, and also many more things which I do not write in this book; for I have written as many of them as were expedient for me in mine other book.",
+          "dyn": "And after this manner of language did my father prophesy and speak unto my brethren, and also many more things which I do not write in this book; for I have written as many of them as were expedient for me in mine other book."
+        },
+        "it": {
+          "lit": "And after this manner of language did my father prophesy and speak unto my brethren, and also many more things which I do not write in this book; for I have written as many of them as were expedient for me in mine other book.",
+          "dyn": "And after this manner of language did my father prophesy and speak unto my brethren, and also many more things which I do not write in this book; for I have written as many of them as were expedient for me in mine other book."
+        },
+        "de": {
+          "lit": "And after this manner of language did my father prophesy and speak unto my brethren, and also many more things which I do not write in this book; for I have written as many of them as were expedient for me in mine other book.",
+          "dyn": "And after this manner of language did my father prophesy and speak unto my brethren, and also many more things which I do not write in this book; for I have written as many of them as were expedient for me in mine other book."
+        }
+      }
+    },
+    {
+      "v": 16,
+      "en": "And all these things, of which I have spoken, were done as my father dwelt in a tent, in the valley of Lemuel.",
+      "breakAfter": true,
+      "refs": [
+        "1nephi-2:20"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "And all these things, of which I have spoken, were done as my father dwelt in a tent, in the valley of Lemuel."
+        },
+        "es": {
+          "lit": "And all these things, of which I have spoken, were done as my father dwelt in a tent, in the valley of Lemuel.",
+          "dyn": "And all these things, of which I have spoken, were done as my father dwelt in a tent, in the valley of Lemuel."
+        },
+        "pt": {
+          "lit": "And all these things, of which I have spoken, were done as my father dwelt in a tent, in the valley of Lemuel.",
+          "dyn": "And all these things, of which I have spoken, were done as my father dwelt in a tent, in the valley of Lemuel."
+        },
+        "fr": {
+          "lit": "And all these things, of which I have spoken, were done as my father dwelt in a tent, in the valley of Lemuel.",
+          "dyn": "And all these things, of which I have spoken, were done as my father dwelt in a tent, in the valley of Lemuel."
+        },
+        "it": {
+          "lit": "And all these things, of which I have spoken, were done as my father dwelt in a tent, in the valley of Lemuel.",
+          "dyn": "And all these things, of which I have spoken, were done as my father dwelt in a tent, in the valley of Lemuel."
+        },
+        "de": {
+          "lit": "And all these things, of which I have spoken, were done as my father dwelt in a tent, in the valley of Lemuel.",
+          "dyn": "And all these things, of which I have spoken, were done as my father dwelt in a tent, in the valley of Lemuel."
+        }
+      }
+    },
+    {
+      "v": 17,
+      "en": "And it came to pass after I, Nephi, having heard all the words of my father, concerning the things which he saw in a vision, and also the things which he spake by the power of the Holy Ghost, which power he received by faith on the Son of God—and the Son of God was the Messiah who should come—I, Nephi, was desirous also that I might see, and hear, and know of these things, by the power of the Holy Ghost, which is the gift of God unto all those who diligently seek him, as well in times of old as in the time that he should manifest himself unto the children of men.",
+      "breakAfter": false,
+      "refs": [
+        "1nephi-2:20"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "And it came to pass after I, Nephi, having heard all the words of my father, concerning the things which he saw in a vision, and also the things which he spake by the power of the Holy Ghost, which power he received by faith on the Son of God—and the Son of God was the Messiah who should come—I, Nephi, was desirous also that I might see, and hear, and know of these things, by the power of the Holy Ghost, which is the gift of God unto all those who diligently seek him, as well in times of old as in the time that he should manifest himself unto the children of men."
+        },
+        "es": {
+          "lit": "And it came to pass after I, Nephi, having heard all the words of my father, concerning the things which he saw in a vision, and also the things which he spake by the power of the Holy Ghost, which power he received by faith on the Son of God—and the Son of God was the Messiah who should come—I, Nephi, was desirous also that I might see, and hear, and know of these things, by the power of the Holy Ghost, which is the gift of God unto all those who diligently seek him, as well in times of old as in the time that he should manifest himself unto the children of men.",
+          "dyn": "And it came to pass after I, Nephi, having heard all the words of my father, concerning the things which he saw in a vision, and also the things which he spake by the power of the Holy Ghost, which power he received by faith on the Son of God—and the Son of God was the Messiah who should come—I, Nephi, was desirous also that I might see, and hear, and know of these things, by the power of the Holy Ghost, which is the gift of God unto all those who diligently seek him, as well in times of old as in the time that he should manifest himself unto the children of men."
+        },
+        "pt": {
+          "lit": "And it came to pass after I, Nephi, having heard all the words of my father, concerning the things which he saw in a vision, and also the things which he spake by the power of the Holy Ghost, which power he received by faith on the Son of God—and the Son of God was the Messiah who should come—I, Nephi, was desirous also that I might see, and hear, and know of these things, by the power of the Holy Ghost, which is the gift of God unto all those who diligently seek him, as well in times of old as in the time that he should manifest himself unto the children of men.",
+          "dyn": "And it came to pass after I, Nephi, having heard all the words of my father, concerning the things which he saw in a vision, and also the things which he spake by the power of the Holy Ghost, which power he received by faith on the Son of God—and the Son of God was the Messiah who should come—I, Nephi, was desirous also that I might see, and hear, and know of these things, by the power of the Holy Ghost, which is the gift of God unto all those who diligently seek him, as well in times of old as in the time that he should manifest himself unto the children of men."
+        },
+        "fr": {
+          "lit": "And it came to pass after I, Nephi, having heard all the words of my father, concerning the things which he saw in a vision, and also the things which he spake by the power of the Holy Ghost, which power he received by faith on the Son of God—and the Son of God was the Messiah who should come—I, Nephi, was desirous also that I might see, and hear, and know of these things, by the power of the Holy Ghost, which is the gift of God unto all those who diligently seek him, as well in times of old as in the time that he should manifest himself unto the children of men.",
+          "dyn": "And it came to pass after I, Nephi, having heard all the words of my father, concerning the things which he saw in a vision, and also the things which he spake by the power of the Holy Ghost, which power he received by faith on the Son of God—and the Son of God was the Messiah who should come—I, Nephi, was desirous also that I might see, and hear, and know of these things, by the power of the Holy Ghost, which is the gift of God unto all those who diligently seek him, as well in times of old as in the time that he should manifest himself unto the children of men."
+        },
+        "it": {
+          "lit": "And it came to pass after I, Nephi, having heard all the words of my father, concerning the things which he saw in a vision, and also the things which he spake by the power of the Holy Ghost, which power he received by faith on the Son of God—and the Son of God was the Messiah who should come—I, Nephi, was desirous also that I might see, and hear, and know of these things, by the power of the Holy Ghost, which is the gift of God unto all those who diligently seek him, as well in times of old as in the time that he should manifest himself unto the children of men.",
+          "dyn": "And it came to pass after I, Nephi, having heard all the words of my father, concerning the things which he saw in a vision, and also the things which he spake by the power of the Holy Ghost, which power he received by faith on the Son of God—and the Son of God was the Messiah who should come—I, Nephi, was desirous also that I might see, and hear, and know of these things, by the power of the Holy Ghost, which is the gift of God unto all those who diligently seek him, as well in times of old as in the time that he should manifest himself unto the children of men."
+        },
+        "de": {
+          "lit": "And it came to pass after I, Nephi, having heard all the words of my father, concerning the things which he saw in a vision, and also the things which he spake by the power of the Holy Ghost, which power he received by faith on the Son of God—and the Son of God was the Messiah who should come—I, Nephi, was desirous also that I might see, and hear, and know of these things, by the power of the Holy Ghost, which is the gift of God unto all those who diligently seek him, as well in times of old as in the time that he should manifest himself unto the children of men.",
+          "dyn": "And it came to pass after I, Nephi, having heard all the words of my father, concerning the things which he saw in a vision, and also the things which he spake by the power of the Holy Ghost, which power he received by faith on the Son of God—and the Son of God was the Messiah who should come—I, Nephi, was desirous also that I might see, and hear, and know of these things, by the power of the Holy Ghost, which is the gift of God unto all those who diligently seek him, as well in times of old as in the time that he should manifest himself unto the children of men."
+        }
+      }
+    },
+    {
+      "v": 18,
+      "en": "For he is the same yesterday, to-day, and forever; and the way is prepared for all men from the foundation of the world, if it so be that they repent and come unto him.",
+      "breakAfter": false,
+      "refs": [
+        "1nephi-1:20"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "For he is the same yesterday, to-day, and forever; and the way is prepared for all men from the foundation of the world, if it so be that they repent and come unto him.",
+          "note": "Doctrine of God's immutability and the availability of the Holy Ghost to diligent seekers."
+        },
+        "es": {
+          "lit": "For he is the same yesterday, to-day, and forever; and the way is prepared for all men from the foundation of the world, if it so be that they repent and come unto him.",
+          "dyn": "For he is the same yesterday, to-day, and forever; and the way is prepared for all men from the foundation of the world, if it so be that they repent and come unto him.",
+          "note": "Doctrina de la inmutabilidad de Dios y del acceso al Espíritu Santo para quienes buscan con diligencia."
+        },
+        "pt": {
+          "lit": "For he is the same yesterday, to-day, and forever; and the way is prepared for all men from the foundation of the world, if it so be that they repent and come unto him.",
+          "dyn": "For he is the same yesterday, to-day, and forever; and the way is prepared for all men from the foundation of the world, if it so be that they repent and come unto him.",
+          "note": "Doutrina da imutabilidade de Deus e do acesso ao Espírito Santo para os que buscam com diligência."
+        },
+        "fr": {
+          "lit": "For he is the same yesterday, to-day, and forever; and the way is prepared for all men from the foundation of the world, if it so be that they repent and come unto him.",
+          "dyn": "For he is the same yesterday, to-day, and forever; and the way is prepared for all men from the foundation of the world, if it so be that they repent and come unto him.",
+          "note": "Doctrine de l'immutabilité de Dieu et de l'accès au Saint-Esprit pour ceux qui le cherchent avec diligence."
+        },
+        "it": {
+          "lit": "For he is the same yesterday, to-day, and forever; and the way is prepared for all men from the foundation of the world, if it so be that they repent and come unto him.",
+          "dyn": "For he is the same yesterday, to-day, and forever; and the way is prepared for all men from the foundation of the world, if it so be that they repent and come unto him.",
+          "note": "Dottrina dell'immutabilità di Dio e dell'accesso allo Spirito Santo per chi cerca con diligenza."
+        },
+        "de": {
+          "lit": "For he is the same yesterday, to-day, and forever; and the way is prepared for all men from the foundation of the world, if it so be that they repent and come unto him.",
+          "dyn": "For he is the same yesterday, to-day, and forever; and the way is prepared for all men from the foundation of the world, if it so be that they repent and come unto him.",
+          "note": "Lehre von der Unveränderlichkeit Gottes und dem Zugang zum Heiligen Geist für eifrig Suchende."
+        }
+      }
+    },
+    {
+      "v": 19,
+      "en": "For he that diligently seeketh shall find; and the mysteries of God shall be unfolded unto them, by the power of the Holy Ghost, as well in these times as in times of old, and as well in times of old as in times to come; wherefore, the course of the Lord is one eternal round.",
+      "breakAfter": false,
+      "refs": [
+        "1nephi-2:20"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "For he that diligently seeketh shall find; and the mysteries of God shall be unfolded unto them, by the power of the Holy Ghost, as well in these times as in times of old, and as well in times of old as in times to come; wherefore, the course of the Lord is one eternal round."
+        },
+        "es": {
+          "lit": "For he that diligently seeketh shall find; and the mysteries of God shall be unfolded unto them, by the power of the Holy Ghost, as well in these times as in times of old, and as well in times of old as in times to come; wherefore, the course of the Lord is one eternal round.",
+          "dyn": "For he that diligently seeketh shall find; and the mysteries of God shall be unfolded unto them, by the power of the Holy Ghost, as well in these times as in times of old, and as well in times of old as in times to come; wherefore, the course of the Lord is one eternal round."
+        },
+        "pt": {
+          "lit": "For he that diligently seeketh shall find; and the mysteries of God shall be unfolded unto them, by the power of the Holy Ghost, as well in these times as in times of old, and as well in times of old as in times to come; wherefore, the course of the Lord is one eternal round.",
+          "dyn": "For he that diligently seeketh shall find; and the mysteries of God shall be unfolded unto them, by the power of the Holy Ghost, as well in these times as in times of old, and as well in times of old as in times to come; wherefore, the course of the Lord is one eternal round."
+        },
+        "fr": {
+          "lit": "For he that diligently seeketh shall find; and the mysteries of God shall be unfolded unto them, by the power of the Holy Ghost, as well in these times as in times of old, and as well in times of old as in times to come; wherefore, the course of the Lord is one eternal round.",
+          "dyn": "For he that diligently seeketh shall find; and the mysteries of God shall be unfolded unto them, by the power of the Holy Ghost, as well in these times as in times of old, and as well in times of old as in times to come; wherefore, the course of the Lord is one eternal round."
+        },
+        "it": {
+          "lit": "For he that diligently seeketh shall find; and the mysteries of God shall be unfolded unto them, by the power of the Holy Ghost, as well in these times as in times of old, and as well in times of old as in times to come; wherefore, the course of the Lord is one eternal round.",
+          "dyn": "For he that diligently seeketh shall find; and the mysteries of God shall be unfolded unto them, by the power of the Holy Ghost, as well in these times as in times of old, and as well in times of old as in times to come; wherefore, the course of the Lord is one eternal round."
+        },
+        "de": {
+          "lit": "For he that diligently seeketh shall find; and the mysteries of God shall be unfolded unto them, by the power of the Holy Ghost, as well in these times as in times of old, and as well in times of old as in times to come; wherefore, the course of the Lord is one eternal round.",
+          "dyn": "For he that diligently seeketh shall find; and the mysteries of God shall be unfolded unto them, by the power of the Holy Ghost, as well in these times as in times of old, and as well in times of old as in times to come; wherefore, the course of the Lord is one eternal round."
+        }
+      }
+    },
+    {
+      "v": 20,
+      "en": "Therefore remember, O man, for all thy doings thou shalt be brought into judgment.",
+      "breakAfter": false,
+      "refs": [
+        "1nephi-2:20"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "Therefore remember, O man, for all thy doings thou shalt be brought into judgment."
+        },
+        "es": {
+          "lit": "Therefore remember, O man, for all thy doings thou shalt be brought into judgment.",
+          "dyn": "Therefore remember, O man, for all thy doings thou shalt be brought into judgment."
+        },
+        "pt": {
+          "lit": "Therefore remember, O man, for all thy doings thou shalt be brought into judgment.",
+          "dyn": "Therefore remember, O man, for all thy doings thou shalt be brought into judgment."
+        },
+        "fr": {
+          "lit": "Therefore remember, O man, for all thy doings thou shalt be brought into judgment.",
+          "dyn": "Therefore remember, O man, for all thy doings thou shalt be brought into judgment."
+        },
+        "it": {
+          "lit": "Therefore remember, O man, for all thy doings thou shalt be brought into judgment.",
+          "dyn": "Therefore remember, O man, for all thy doings thou shalt be brought into judgment."
+        },
+        "de": {
+          "lit": "Therefore remember, O man, for all thy doings thou shalt be brought into judgment.",
+          "dyn": "Therefore remember, O man, for all thy doings thou shalt be brought into judgment."
+        }
+      }
+    },
+    {
+      "v": 21,
+      "en": "Wherefore, if ye have sought to do wickedly in the days of your probation, then ye are found unclean before the judgment-seat of God; and no unclean thing can dwell with God; wherefore, ye must be cast off forever.",
+      "breakAfter": false,
+      "refs": [
+        "1nephi-2:20"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "Wherefore, if ye have sought to do wickedly in the days of your probation, then ye are found unclean before the judgment-seat of God; and no unclean thing can dwell with God; wherefore, ye must be cast off forever."
+        },
+        "es": {
+          "lit": "Wherefore, if ye have sought to do wickedly in the days of your probation, then ye are found unclean before the judgment-seat of God; and no unclean thing can dwell with God; wherefore, ye must be cast off forever.",
+          "dyn": "Wherefore, if ye have sought to do wickedly in the days of your probation, then ye are found unclean before the judgment-seat of God; and no unclean thing can dwell with God; wherefore, ye must be cast off forever."
+        },
+        "pt": {
+          "lit": "Wherefore, if ye have sought to do wickedly in the days of your probation, then ye are found unclean before the judgment-seat of God; and no unclean thing can dwell with God; wherefore, ye must be cast off forever.",
+          "dyn": "Wherefore, if ye have sought to do wickedly in the days of your probation, then ye are found unclean before the judgment-seat of God; and no unclean thing can dwell with God; wherefore, ye must be cast off forever."
+        },
+        "fr": {
+          "lit": "Wherefore, if ye have sought to do wickedly in the days of your probation, then ye are found unclean before the judgment-seat of God; and no unclean thing can dwell with God; wherefore, ye must be cast off forever.",
+          "dyn": "Wherefore, if ye have sought to do wickedly in the days of your probation, then ye are found unclean before the judgment-seat of God; and no unclean thing can dwell with God; wherefore, ye must be cast off forever."
+        },
+        "it": {
+          "lit": "Wherefore, if ye have sought to do wickedly in the days of your probation, then ye are found unclean before the judgment-seat of God; and no unclean thing can dwell with God; wherefore, ye must be cast off forever.",
+          "dyn": "Wherefore, if ye have sought to do wickedly in the days of your probation, then ye are found unclean before the judgment-seat of God; and no unclean thing can dwell with God; wherefore, ye must be cast off forever."
+        },
+        "de": {
+          "lit": "Wherefore, if ye have sought to do wickedly in the days of your probation, then ye are found unclean before the judgment-seat of God; and no unclean thing can dwell with God; wherefore, ye must be cast off forever.",
+          "dyn": "Wherefore, if ye have sought to do wickedly in the days of your probation, then ye are found unclean before the judgment-seat of God; and no unclean thing can dwell with God; wherefore, ye must be cast off forever."
+        }
+      }
+    },
+    {
+      "v": 22,
+      "en": "And the Holy Ghost giveth authority that I should speak these things, and deny them not.",
+      "breakAfter": true,
+      "refs": [
+        "1nephi-2:20"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "And the Holy Ghost giveth authority that I should speak these things, and deny them not."
+        },
+        "es": {
+          "lit": "And the Holy Ghost giveth authority that I should speak these things, and deny them not.",
+          "dyn": "And the Holy Ghost giveth authority that I should speak these things, and deny them not."
+        },
+        "pt": {
+          "lit": "And the Holy Ghost giveth authority that I should speak these things, and deny them not.",
+          "dyn": "And the Holy Ghost giveth authority that I should speak these things, and deny them not."
+        },
+        "fr": {
+          "lit": "And the Holy Ghost giveth authority that I should speak these things, and deny them not.",
+          "dyn": "And the Holy Ghost giveth authority that I should speak these things, and deny them not."
+        },
+        "it": {
+          "lit": "And the Holy Ghost giveth authority that I should speak these things, and deny them not.",
+          "dyn": "And the Holy Ghost giveth authority that I should speak these things, and deny them not."
+        },
+        "de": {
+          "lit": "And the Holy Ghost giveth authority that I should speak these things, and deny them not.",
+          "dyn": "And the Holy Ghost giveth authority that I should speak these things, and deny them not."
+        }
+      }
+    }
+  ]
+}
