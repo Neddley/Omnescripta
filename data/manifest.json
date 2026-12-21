@@ -390,6 +390,20 @@
         "it": "Lehi conduce la sua famiglia nel deserto presso il Mar Rosso; Laman e Lemuele mormorano; Nefi cerca il Signore",
         "de": "Lehi führt seine Familie in die Wildnis am Roten Meer; Laman und Lemuel murren; Nephi sucht den Herrn"
       }
+    },
+    {
+      "volume": "bom",
+      "book_id": "1nephi",
+      "chapter": 3,
+      "path": "data/bom/1nephi-3.json",
+      "titles": {
+        "en": "The sons of Lehi return to Jerusalem for the plates of brass",
+        "es": "Los hijos de Lehi regresan a Jerusalén por las planchas de bronce",
+        "pt": "Os filhos de Leí retornam a Jerusalém em busca das placas de latão",
+        "fr": "Les fils de Léhi retournent à Jérusalem chercher les plaques d'airain",
+        "it": "I figli di Lehi tornano a Gerusalemme per le tavole di ottone",
+        "de": "Die Söhne Lehis kehren nach Jerusalem zurück, um die Messingplatten zu holen"
+      }
     }
   ]
 }
