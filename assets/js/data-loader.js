@@ -103,8 +103,8 @@ export function createDataStore() {
 
       try {
         const [mRes, metaRes] = await Promise.all([
-          fetch("./data/manifest.json", { cache: "no-cache" }),
-          fetch("./data/study-meta.json", { cache: "no-cache" })
+          fetch("./data/manifest.json", { cache: "no-store" }),
+          fetch("./data/study-meta.json", { cache: "no-store" })
         ]);
         if (!mRes.ok || !metaRes.ok) throw new Error("HTTP error loading manifest/meta");
         manifest = await mRes.json();
@@ -145,7 +145,7 @@ export function createDataStore() {
 
       const promise = (async () => {
         try {
-          const res = await fetch(`./${entry.path}`);
+          const res = await fetch(`./${entry.path}`, { cache: "no-store" });
           if (!res.ok) throw new Error(`HTTP ${res.status} on ${entry.path}`);
           const raw = await res.json();
           const norm = normalizeChapter(raw);
