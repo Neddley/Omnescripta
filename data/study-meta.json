@@ -1,6 +1,27 @@
 {
   "concordance_index": [
     {
+      "id": "creation-image-of-god",
+      "category": "doctrine",
+      "terms": {
+        "en": "Creation of the cosmos and humanity in God's image",
+        "es": "Creación del cosmos y del ser humano a imagen de Dios",
+        "pt": "Criação do cosmos e do ser humano à imagem de Deus",
+        "fr": "Création du cosmos et de l'être humain à l'image de Dieu",
+        "it": "Creazione del cosmo e dell'essere umano a immagine di Dio",
+        "de": "Schöpfung des Kosmos und des Menschen als Abbild Gottes"
+      },
+      "refs": [
+        "gen-1:1",
+        "gen-1:2",
+        "gen-1:26",
+        "gen-1:27",
+        "gen-1:28",
+        "gen-1:31",
+        "1nephi-2:12"
+      ]
+    },
+    {
       "id": "jesus-christ",
       "category": "doctrine",
       "terms": {
@@ -423,6 +444,54 @@
       "refs": [
         "testimonies-2:2"
       ]
+    },
+    {
+      "term": "Without form, and void",
+      "type": "hebraism",
+      "modern": {
+        "en": "Formless and empty",
+        "es": "Sin forma y vacía",
+        "pt": "Sem forma e vazia",
+        "fr": "Informe et vide",
+        "it": "Priva di forma e vuota",
+        "de": "Gestaltlos und leer"
+      },
+      "desc": {
+        "en": "Translates the Hebrew wordplay 'tohu wabohu' (תֹהוּ וָבֹהוּ), denoting an unformed, uninhabited expanse before God brings order and life.",
+        "es": "Traduce el juego fonético hebreo 'tohu wabohu' (תֹהוּ וָבֹהוּ), que describe una extensión aún sin forma ni habitantes antes de que Dios establezca orden y vida.",
+        "pt": "Traduz o jogo sonoro hebraico 'tohu wabohu' (תֹהוּ וָבֹהוּ), descrevendo uma extensão ainda sem forma nem habitantes.",
+        "fr": "Rend le jeu sonore hébreu 'tohu wabohu' (תֹהוּ וָבֹהוּ), désignant une étendue encore sans forme ni habitants.",
+        "it": "Rende l'allitterazione ebraica 'tohu wabohu' (תֹהוּ וָבֹהוּ), una distesa ancora priva di forma e abitanti.",
+        "de": "Gibt das hebräische Wortspiel 'tohu wabohu' (תֹהוּ וָבֹהוּ) wieder — eine noch ungeformte, unbewohnte Weite."
+      },
+      "refs": [
+        "gen-1:2"
+      ]
+    },
+    {
+      "term": "Replenish / Meat",
+      "type": "archaism",
+      "modern": {
+        "en": "Fill / Food",
+        "es": "Llenar / Alimento",
+        "pt": "Encher / Alimento",
+        "fr": "Remplir / Nourriture",
+        "it": "Riempire / Cibo",
+        "de": "Füllen / Nahrung"
+      },
+      "desc": {
+        "en": "In 1611 English, 'replenish' simply meant 'fill completely' (Hebrew 'male'), and 'meat' meant 'food in general' rather than animal flesh.",
+        "es": "En el inglés de 1611, 'replenish' significaba simplemente 'llenar por completo' (hebreo 'male') y 'meat' designaba 'alimento en general', no carne animal.",
+        "pt": "No inglês de 1611, 'replenish' significava 'encher' e 'meat' significava 'alimento em geral'.",
+        "fr": "En anglais de 1611, 'replenish' signifiait 'remplir' et 'meat' désignait la 'nourriture en général'.",
+        "it": "Nell'inglese del 1611, 'replenish' significava 'riempire' e 'meat' indicava il 'cibo in generale'.",
+        "de": "Im Englisch von 1611 bedeutete 'replenish' schlicht 'füllen' und 'meat' 'Nahrung allgemein'."
+      },
+      "refs": [
+        "gen-1:28",
+        "gen-1:29",
+        "gen-1:30"
+      ]
     }
   ],
   "chapter_context": {
@@ -696,6 +765,40 @@
         "fr": "Encourageant ses frères par l'exemple de Moïse à la mer Rouge, Néphi pénètre seul de nuit dans Jérusalem, conduit par l'Esprit. Trouvant Laban ivre, il obéit à l'ordre de l'Esprit de le tuer, revêt ses habits, récupère les plaques d'airain au trésor et obtient le serment de Zoram de les suivre au désert.",
         "it": "Incoraggiando i fratelli con l'esempio di Mosè al Mar Rosso, Nefi entra solo di notte a Gerusalemme guidato dallo Spirito. Trovato Labano ubriaco, obbedisce al comando dello Spirito di ucciderlo, indossa le sue vesti, recupera le tavole di ottone dal tesoro e ottiene il giuramento di Zoram di unirsi a loro nel deserto.",
         "de": "Nephi ermutigt seine Brüder mit dem Beispiel Moses am Roten Meer und schleicht nachts allein, vom Geist geführt, nach Jerusalem. Als er Laban betrunken vorfindet, gehorcht er dem Gebot des Geistes, tötet ihn, legt seine Kleider an, holt die Messingplatten aus der Schatzkammer und gewinnt Zorams Eid, mit ihnen in die Wildnis zu ziehen."
+      }
+    },
+    "gen-1": {
+      "date": {
+        "en": "Primeval prologue (traditional Mosaic authorship)",
+        "es": "Prólogo primordial (autoría mosaica tradicional)",
+        "pt": "Prólogo primordial (autoria mosaica tradicional)",
+        "fr": "Prologue primordial (attribution mosaïque traditionnelle)",
+        "it": "Prologo primordiale (attribuzione mosaica tradizionale)",
+        "de": "Urgeschichtlicher Prolog (traditionell mosaische Verfasserschaft)"
+      },
+      "author": {
+        "en": "Moses (traditionally)",
+        "es": "Moisés (tradicionalmente)",
+        "pt": "Moisés (tradicionalmente)",
+        "fr": "Moïse (traditionnellement)",
+        "it": "Mosè (tradizionalmente)",
+        "de": "Mose (traditionell)"
+      },
+      "setting": {
+        "en": "The cosmos, heavens, seas, and earth before human history",
+        "es": "El cosmos, los cielos, los mares y la tierra antes de la historia humana",
+        "pt": "O cosmos, os céus, os mares e a terra antes da história humana",
+        "fr": "Le cosmos, les cieux, les mers et la terre avant l'histoire humaine",
+        "it": "Il cosmo, i cieli, i mari e la terra prima della storia umana",
+        "de": "Kosmos, Himmel, Meere und Erde vor Beginn der Menschheitsgeschichte"
+      },
+      "summary": {
+        "en": "Structured in two symmetrical triads of days—forming realms on days 1–3 (light, sky, land/seas) and filling them on days 4–6 (luminaries, sea/air life, land animals and humankind)—Genesis 1 presents creation as an orderly, good work crowned by humanity made in God's image.",
+        "es": "Estructurado en dos tríadas simétricas de días —formando los ámbitos en los días 1 a 3 (luz, firmamento, tierra y mares) y poblándolos en los días 4 a 6 (lumbreras, vida marina y aérea, animales terrestres y humanidad)—, Génesis 1 presenta la creación como una obra ordenada y buena coronada por el ser humano a imagen de Dios.",
+        "pt": "Estruturado em duas tríades simétricas de dias —formando os domínios nos dias 1 a 3 (luz, firmamento, terra e mares) e povoando-os nos dias 4 a 6 (luzeiros, vida marinha e aérea, animais terrestres e humanidade)—, Gênesis 1 apresenta a criação como obra ordenada e boa coroada pelo ser humano à imagem de Deus.",
+        "fr": "Structurée en deux triades symétriques de jours — formant les domaines aux jours 1 à 3 (lumière, voûte céleste, terre et mers) puis les peuplant aux jours 4 à 6 (luminaires, vie marine et aérienne, animaux terrestres et humanité) —, Genèse 1 présente la création comme une œuvre ordonnée et bonne couronnée par l'être humain à l'image de Dieu.",
+        "it": "Strutturato in due triadi simmetriche di giorni — formando gli ambiti nei giorni 1–3 (luce, volta celeste, terra e mari) e popolandoli nei giorni 4–6 (luminari, vita marina e aerea, animali terrestri e umanità) —, Genesi 1 presenta la creazione come un'opera ordinata e buona coronata dall'essere umano a immagine di Dio.",
+        "de": "Aufgebaut in zwei symmetrischen Tagestriaden — Gestaltung der Lebensräume an den Tagen 1–3 (Licht, Himmelsgewölbe, Land/Meere) und deren Füllung an den Tagen 4–6 (Leuchten, Wasser- und Lufttiere, Landtiere und Menschheit) — stellt Genesis 1 die Schöpfung als geordnetes, gutes Werk dar, gekrönt vom Menschen als Abbild Gottes."
       }
     }
   },
@@ -1084,6 +1187,48 @@
           "fr": "locution archaïque ('every whit' = entièrement) modernisée",
           "it": "locuzione arcaica ('every whit' = del tutto) aggiornata",
           "de": "altertümliche Wendung ('every whit' = ganz und gar) modernisiert"
+        }
+      }
+    ],
+    "gen-1:2": [
+      {
+        "old": "without form, and void / moved upon",
+        "new": "formless and empty / was hovering over",
+        "why": {
+          "en": "Hebrew 'tohu wabohu' and 'rachaph' ('hovering') clarified",
+          "es": "expresiones hebreas 'tohu wabohu' y 'rachaph' ('cernirse') aclaradas",
+          "pt": "termos hebraicos 'tohu wabohu' e 'rachaph' ('pairar') esclarecidos",
+          "fr": "termes hébreux 'tohu wabohu' et 'rachaph' ('planer') clarifiés",
+          "it": "termini ebraici 'tohu wabohu' e 'rachaph' ('aleggiare') chiariti",
+          "de": "hebräische Ausdrücke 'tohu wabohu' und 'rachaph' ('schweben') geklärt"
+        }
+      }
+    ],
+    "gen-1:28": [
+      {
+        "old": "replenish / subdue",
+        "new": "fill / steward",
+        "why": {
+          "en": "17th-c. 'replenish' (= fill) updated and stewardship sense clarified",
+          "es": "'replenish' (= llenar) actualizado y sentido de cuidado responsable aclarado",
+          "pt": "'replenish' (= encher) atualizado e sentido de cuidado esclarecido",
+          "fr": "'replenish' (= remplir) actualisé et sens d'intendance clarifié",
+          "it": "'replenish' (= riempire) aggiornato e senso di custodia chiarito",
+          "de": "'replenish' (= füllen) aktualisiert und Fürsorgeauftrag geklärt"
+        }
+      }
+    ],
+    "gen-1:29": [
+      {
+        "old": "for meat",
+        "new": "for food",
+        "why": {
+          "en": "archaic 'meat' (= food in general) updated",
+          "es": "arcaísmo 'meat' (= alimento en general) actualizado",
+          "pt": "arcaísmo 'meat' (= alimento em geral) atualizado",
+          "fr": "archaïsme 'meat' (= nourriture) modernisé",
+          "it": "arcaismo 'meat' (= cibo) aggiornato",
+          "de": "älteres 'meat' (= Nahrung) modernisiert"
         }
       }
     ]

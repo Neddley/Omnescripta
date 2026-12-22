@@ -1,0 +1,1174 @@
+{
+  "book_id": "gen",
+  "chapter": 1,
+  "titles": {
+    "en": "God creates the heavens and the earth, light, sky, land, seas, plants, luminaries, living creatures, and humankind",
+    "es": "Dios crea los cielos y la tierra, la luz, el firmamento, los mares, las plantas, las lumbreras, los seres vivos y la humanidad",
+    "pt": "Deus cria os céus e a terra, a luz, o firmamento, os mares, as plantas, os luzeiros, os seres vivos e a humanidade",
+    "fr": "Dieu crée les cieux et la terre, la lumière, l'étendue, les mers, les plantes, les luminaires, les êtres vivants et l'humanité",
+    "it": "Dio crea i cieli e la terra, la luce, il firmamento, i mari, le piante, i luminari, gli esseri viventi e l'umanità",
+    "de": "Gott erschafft Himmel und Erde, Licht, Himmelsgewölbe, Meere, Pflanzen, Leuchten, Lebewesen und den Menschen"
+  },
+  "verses": [
+    {
+      "v": 1,
+      "en": "In the beginning God created the heaven and the earth.",
+      "breakAfter": false,
+      "refs": [
+        "gen-1:26",
+        "1nephi-2:12"
+      ],
+      "inlineRefs": [
+        {
+          "en": "In the beginning God created",
+          "enDyn": "In the beginning, God created",
+          "es": {
+            "lit": "En el principio creó Dios",
+            "dyn": "En el principio, Dios creó"
+          },
+          "pt": {
+            "lit": "No princípio criou Deus",
+            "dyn": "No princípio, Deus criou"
+          },
+          "fr": {
+            "lit": "Au commencement, Dieu créa",
+            "dyn": "Au commencement, Dieu créa"
+          },
+          "it": {
+            "lit": "Nel principio Dio creò",
+            "dyn": "All'inizio Dio creò"
+          },
+          "de": {
+            "lit": "Am Anfang schuf Gott",
+            "dyn": "Am Anfang erschuf Gott"
+          },
+          "refs": [
+            "gen-1:27",
+            "1nephi-2:12"
+          ]
+        }
+      ],
+      "translations": {
+        "en": {
+          "dyn": "In the beginning, God created the heavens and the earth.",
+          "note": "Hebrew 'bara' (בָּרָא) is used exclusively with God as subject; 'heaven and earth' forms a merism denoting the entire cosmos."
+        },
+        "es": {
+          "lit": "En el principio creó Dios los cielos y la tierra.",
+          "dyn": "En el principio, Dios creó los cielos y la tierra.",
+          "note": "El verbo hebreo 'bara' (בָּרָא) tiene siempre a Dios como sujeto; 'cielos y tierra' es un merismo que abarca todo el universo."
+        },
+        "pt": {
+          "lit": "No princípio criou Deus os céus e a terra.",
+          "dyn": "No princípio, Deus criou os céus e a terra.",
+          "note": "O verbo hebraico 'bara' (בָּרָא) tem apenas Deus como sujeito; 'céus e terra' expressa a totalidade do cosmos."
+        },
+        "fr": {
+          "lit": "Au commencement, Dieu créa les cieux et la terre.",
+          "dyn": "Au commencement, Dieu créa les cieux et la terre.",
+          "note": "Le verbe hébreu 'bara' (בָּרָא) n'a que Dieu pour sujet ; 'cieux et terre' désigne l'ensemble de l'univers."
+        },
+        "it": {
+          "lit": "Nel principio Dio creò i cieli e la terra.",
+          "dyn": "All'inizio Dio creò i cieli e la terra.",
+          "note": "Il verbo ebraico 'bara' (בָּרָא) ha esclusivamente Dio come soggetto; 'cieli e terra' indica l'intero cosmo."
+        },
+        "de": {
+          "lit": "Am Anfang schuf Gott den Himmel und die Erde.",
+          "dyn": "Am Anfang erschuf Gott Himmel und Erde.",
+          "note": "Das hebräische Verb 'bara' (בָּרָא) steht allein für göttliches Schaffen; 'Himmel und Erde' bezeichnet das ganze All."
+        }
+      }
+    },
+    {
+      "v": 2,
+      "en": "And the earth was without form, and void; and darkness was upon the face of the deep. And the Spirit of God moved upon the face of the waters.",
+      "breakAfter": true,
+      "refs": [
+        "gen-1:6",
+        "gen-1:9"
+      ],
+      "inlineRefs": [
+        {
+          "en": "Spirit of God",
+          "enDyn": "Spirit of God",
+          "es": {
+            "lit": "Espíritu de Dios",
+            "dyn": "Espíritu de Dios"
+          },
+          "pt": {
+            "lit": "Espírito de Deus",
+            "dyn": "Espírito de Deus"
+          },
+          "fr": {
+            "lit": "Esprit de Dieu",
+            "dyn": "Esprit de Dieu"
+          },
+          "it": {
+            "lit": "Spirito di Dio",
+            "dyn": "Spirito di Dio"
+          },
+          "de": {
+            "lit": "Geist Gottes",
+            "dyn": "Geist Gottes"
+          },
+          "refs": [
+            "1nephi-1:12",
+            "1nephi-4:6"
+          ]
+        }
+      ],
+      "translations": {
+        "en": {
+          "dyn": "The earth was formless and empty, and darkness covered the deep waters; and the Spirit of God was hovering over the surface of the waters.",
+          "note": "'Without form, and void' translates the Hebrew rhyme 'tohu wabohu' (תֹהוּ וָבֹהוּ), an uninhabited, unshaped expanse ready to be ordered."
+        },
+        "es": {
+          "lit": "Y la tierra estaba desordenada y vacía, y las tinieblas estaban sobre la faz del abismo, y el Espíritu de Dios se movía sobre la faz de las aguas.",
+          "dyn": "La tierra aún no tenía forma y estaba vacía; la oscuridad cubría el profundo océano, y el Espíritu de Dios se cernía sobre la superficie de las aguas.",
+          "note": "'Desordenada y vacía' traduce la aliteración hebrea 'tohu wabohu' (תֹהוּ וָבֹהוּ): una extensión aún sin forma ni habitantes lista para ser ordenada."
+        },
+        "pt": {
+          "lit": "E a terra era sem forma e vazia; e havia trevas sobre a face do abismo; e o Espírito de Deus se movia sobre a face das águas.",
+          "dyn": "A terra ainda não tinha forma e estava vazia; a escuridão cobria o abismo profundo, e o Espírito de Deus pairava sobre a superfície das águas.",
+          "note": "'Sem forma e vazia' traduz a assonância hebraica 'tohu wabohu' (תֹהוּ וָבֹהוּ), indicando uma extensão ainda não organizada."
+        },
+        "fr": {
+          "lit": "La terre était informe et vide ; il y avait des ténèbres à la surface de l'abîme, et l'Esprit de Dieu se mouvait au-dessus des eaux.",
+          "dyn": "La terre était encore informe et vide ; l'obscurité recouvrait l'abîme des eaux, et l'Esprit de Dieu planait à la surface des flots.",
+          "note": "'Informe et vide' rend l'allitération hébraïque 'tohu wabohu' (תֹהוּ וָבֹהוּ), désignant une étendue encore inorganisée."
+        },
+        "it": {
+          "lit": "E la terra era informe e vuota, e le tenebre coprivano la faccia dell'abisso, e lo Spirito di Dio si muoveva sulla superficie delle acque.",
+          "dyn": "La terra era ancora priva di forma e vuota; l'oscurità avvolgeva gli abissi marini e lo Spirito di Dio aleggiava sulla superficie delle acque.",
+          "note": "'Informe e vuota' rende l'allitterazione ebraica 'tohu wabohu' (תֹהוּ וָבֹהוּ), una distesa ancora priva di ordine."
+        },
+        "de": {
+          "lit": "Und die Erde war wüst und leer, und Finsternis lag auf der Tiefe; und der Geist Gottes schwebte über den Wassern.",
+          "dyn": "Die Erde war noch gestaltlos und leer, Dunkelheit lag über der tiefen Urflut, und der Geist Gottes schwebte über der Wasserfläche.",
+          "note": "'Wüst und leer' gibt das hebräische Wortpaar 'tohu wabohu' (תֹהוּ וָבֹהוּ) wieder — eine noch ungeordnete Weite."
+        }
+      }
+    },
+    {
+      "v": 3,
+      "en": "And God said, Let there be light: and there was light.",
+      "breakAfter": false,
+      "refs": [
+        "gen-1:14",
+        "gen-1:16"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "Then God said, 'Let there be light,' and there was light."
+        },
+        "es": {
+          "lit": "Y dijo Dios: Sea la luz; y fue la luz.",
+          "dyn": "Entonces dijo Dios: «Que exista la luz», y al instante hubo luz."
+        },
+        "pt": {
+          "lit": "E disse Deus: Haja luz; e houve luz.",
+          "dyn": "Então Deus disse: «Haja luz», e logo houve luz."
+        },
+        "fr": {
+          "lit": "Dieu dit : Que la lumière soit ! Et la lumière fut.",
+          "dyn": "Alors Dieu dit : « Que la lumière paraisse », et la lumière apparut."
+        },
+        "it": {
+          "lit": "E Dio disse: Sia la luce! E la luce fu.",
+          "dyn": "Allora Dio disse: «Vi sia la luce», e subito ci fu la luce."
+        },
+        "de": {
+          "lit": "Und Gott sprach: Es werde Licht! Und es ward Licht.",
+          "dyn": "Da sprach Gott: »Es werde Licht!«, und sogleich entstand Licht."
+        }
+      }
+    },
+    {
+      "v": 4,
+      "en": "And God saw the light, that it was good: and God divided the light from the darkness.",
+      "breakAfter": false,
+      "refs": [],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "God saw that the light was good, and he separated the light from the darkness."
+        },
+        "es": {
+          "lit": "Y vio Dios que la luz era buena; y separó Dios la luz de las tinieblas.",
+          "dyn": "Dios vio que la luz era buena y separó la luz de la oscuridad."
+        },
+        "pt": {
+          "lit": "E viu Deus que a luz era boa; e fez Deus separação entre a luz e as trevas.",
+          "dyn": "Deus viu que a luz era boa e separou a luz da escuridão."
+        },
+        "fr": {
+          "lit": "Dieu vit que la lumière était bonne ; et Dieu sépara la lumière d'avec les ténèbres.",
+          "dyn": "Dieu vit que la lumière était bonne, et il sépara la lumière de l'obscurité."
+        },
+        "it": {
+          "lit": "E Dio vide che la luce era buona; e Dio separò la luce dalle tenebre.",
+          "dyn": "Dio vide che la luce era buona e separò la luce dalle tenebre."
+        },
+        "de": {
+          "lit": "Und Gott sah, dass das Licht gut war; da schied Gott das Licht von der Finsternis.",
+          "dyn": "Gott sah, dass das Licht gut war, und trennte das Licht von der Dunkelheit."
+        }
+      }
+    },
+    {
+      "v": 5,
+      "en": "And God called the light Day, and the darkness he called Night. And the evening and the morning were the first day.",
+      "breakAfter": true,
+      "refs": [],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "God called the light Day, and the darkness he called Night. Evening passed and morning came—the first day."
+        },
+        "es": {
+          "lit": "Y llamó Dios a la luz Día, y a las tinieblas llamó Noche. Y fue la tarde y la mañana un día.",
+          "dyn": "Dios llamó a la luz «Día» y a la oscuridad «Noche». Pasó la tarde y llegó la mañana: ese fue el primer día."
+        },
+        "pt": {
+          "lit": "E Deus chamou à luz Dia; e às trevas chamou Noite. E foi a tarde e a manhã, o dia primeiro.",
+          "dyn": "Deus chamou a luz de «Dia» e a escuridão de «Noite». Passou a tarde e veio a manhã: o primeiro dia."
+        },
+        "fr": {
+          "lit": "Dieu appela la lumière jour, et il appela les ténèbres nuit. Ainsi, il y eut un soir, et il y eut un matin : ce fut le premier jour.",
+          "dyn": "Dieu nomma la lumière « Jour » et l'obscurité « Nuit ». Il y eut un soir puis un matin : ce fut le premier jour."
+        },
+        "it": {
+          "lit": "E Dio chiamò la luce Giorno, e chiamò le tenebre Notte. E fu sera e fu mattina: primo giorno.",
+          "dyn": "Dio chiamò la luce «Giorno» e le tenebre «Notte». Passò la sera e venne il mattino: il primo giorno."
+        },
+        "de": {
+          "lit": "Und Gott nannte das Licht Tag, und die Finsternis nannte er Nacht. Da ward aus Abend und Morgen der erste Tag.",
+          "dyn": "Gott nannte das Licht »Tag« und die Dunkelheit »Nacht«. Es wurde Abend und wieder Morgen: der erste Tag."
+        }
+      }
+    },
+    {
+      "v": 6,
+      "en": "And God said, Let there be a firmament in the midst of the waters, and let it divide the waters from the waters.",
+      "breakAfter": false,
+      "refs": [],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "Then God said, 'Let there be a vast expanse in the middle of the waters to separate the waters below from the waters above.'"
+        },
+        "es": {
+          "lit": "Luego dijo Dios: Haya expansión en medio de las aguas, y separe las aguas de las aguas.",
+          "dyn": "Después dijo Dios: «Que haya una bóveda en medio de las aguas para separar las aguas de abajo de las aguas de arriba»."
+        },
+        "pt": {
+          "lit": "E disse Deus: Haja uma expansão no meio das águas, e haja separação entre águas e águas.",
+          "dyn": "Depois Deus disse: «Haja um firmamento no meio das águas para separar as águas de baixo das águas de cima»."
+        },
+        "fr": {
+          "lit": "Dieu dit : Qu'il y ait une étendue entre les eaux, et qu'elle sépare les eaux d'avec les eaux.",
+          "dyn": "Puis Dieu dit : « Qu'il y ait une voûte au milieu des eaux pour séparer les eaux d'en bas des eaux d'en haut. »"
+        },
+        "it": {
+          "lit": "Poi Dio disse: Vi sia una distesa in mezzo alle acque, che separi le acque dalle acque.",
+          "dyn": "Poi Dio disse: «Vi sia una volta in mezzo alle acque per separare le acque sottostanti da quelle sovrastanti»."
+        },
+        "de": {
+          "lit": "Und Gott sprach: Es werde eine Feste zwischen den Wassern, und sie scheide die Wasser von den Wassern.",
+          "dyn": "Dann sprach Gott: »Es entstehe ein Gewölbe mitten zwischen den Wassern, um die unteren Wasser von den oberen zu trennen.«"
+        }
+      }
+    },
+    {
+      "v": 7,
+      "en": "And God made the firmament, and divided the waters which were under the firmament from the waters which were above the firmament: and it was so.",
+      "breakAfter": false,
+      "refs": [],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "So God made the expanse and separated the water beneath it from the water above it. And so it happened."
+        },
+        "es": {
+          "lit": "E hizo Dios la expansión, y separó las aguas que estaban debajo de la expansión, de las aguas que estaban sobre la expansión. Y fue así.",
+          "dyn": "Dios formó esa bóveda y separó las aguas que quedaron debajo de ella de las que quedaron por encima. Y así sucedió."
+        },
+        "pt": {
+          "lit": "E fez Deus a expansão e fez separação entre as águas que estavam debaixo da expansão e as águas que estavam sobre a expansão; e assim foi.",
+          "dyn": "Deus formou esse firmamento e separou as águas que ficaram abaixo dele das que ficaram acima. E assim aconteceu."
+        },
+        "fr": {
+          "lit": "Et Dieu fit l'étendue, et il sépara les eaux qui sont au-dessous de l'étendue d'avec les eaux qui sont au-dessus de l'étendue. Et cela fut ainsi.",
+          "dyn": "Dieu façonna cette voûte et sépara les eaux situées au-dessous d'elle de celles situées au-dessus. Et il en fut ainsi."
+        },
+        "it": {
+          "lit": "E Dio fece la distesa e separò le acque che erano sotto la distesa dalle acque che erano sopra la distesa. E così fu.",
+          "dyn": "Dio formò quella volta e separò le acque sotto di essa da quelle sopra di essa. E così avvenne."
+        },
+        "de": {
+          "lit": "Da machte Gott die Feste und schied das Wasser unter der Feste von dem Wasser über der Feste. Und es geschah so.",
+          "dyn": "So schuf Gott das Himmelsgewölbe und trennte das Wasser darunter von dem Wasser darüber. Und so geschah es."
+        }
+      }
+    },
+    {
+      "v": 8,
+      "en": "And God called the firmament Heaven. And the evening and the morning were the second day.",
+      "breakAfter": true,
+      "refs": [],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "God called the expanse Sky. Evening passed and morning came—the second day."
+        },
+        "es": {
+          "lit": "Y llamó Dios a la expansión Cielos. Y fue la tarde y la mañana el día segundo.",
+          "dyn": "Dios llamó a aquella bóveda «Cielo». Pasó la tarde y llegó la mañana: el segundo día."
+        },
+        "pt": {
+          "lit": "E chamou Deus à expansão Céus; e foi a tarde e a manhã, o dia segundo.",
+          "dyn": "Deus chamou o firmamento de «Céu». Passou a tarde e veio a manhã: o segundo dia."
+        },
+        "fr": {
+          "lit": "Dieu appela l'étendue ciel. Ainsi, il y eut un soir, et il y eut un matin : ce fut le second jour.",
+          "dyn": "Dieu nomma cette voûte « Ciel ». Il y eut un soir puis un matin : ce fut le deuxième jour."
+        },
+        "it": {
+          "lit": "E Dio chiamò la distesa Cielo. E fu sera e fu mattina: secondo giorno.",
+          "dyn": "Dio chiamò quella volta «Cielo». Passò la sera e venne il mattino: il secondo giorno."
+        },
+        "de": {
+          "lit": "Und Gott nannte die Feste Himmel. Da ward aus Abend und Morgen der zweite Tag.",
+          "dyn": "Gott nannte das Gewölbe »Himmel«. Es wurde Abend und wieder Morgen: der zweite Tag."
+        }
+      }
+    },
+    {
+      "v": 9,
+      "en": "And God said, Let the waters under the heaven be gathered together unto one place, and let the dry land appear: and it was so.",
+      "breakAfter": false,
+      "refs": [
+        "1nephi-4:2"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "Then God said, 'Let the waters beneath the sky gather into one place, and let dry ground appear.' And so it happened."
+        },
+        "es": {
+          "lit": "Dijo también Dios: Júntense las aguas que están debajo de los cielos en un lugar, y descúbrase lo seco. Y fue así.",
+          "dyn": "Después dijo Dios: «Que las aguas que están debajo del cielo se reúnan en un solo lugar y aparezca la tierra seca». Y así sucedió."
+        },
+        "pt": {
+          "lit": "E disse Deus: Ajuntem-se as águas debaixo dos céus num lugar; e apareça a porção seca; e assim foi.",
+          "dyn": "Depois Deus disse: «Reúnam-se num só lugar as águas que estão debaixo do céu e apareça a terra seca». E assim aconteceu."
+        },
+        "fr": {
+          "lit": "Dieu dit : Que les eaux qui sont au-dessous du ciel se rassemblent en un seul lieu, et que le sec paraisse. Et cela fut ainsi.",
+          "dyn": "Puis Dieu dit : « Que les eaux sous le ciel se rassemblent en un seul endroit et que la terre ferme apparaisse. » Et il en fut ainsi."
+        },
+        "it": {
+          "lit": "Poi Dio disse: Le acque che sono sotto il cielo siano raccolte in un unico luogo e apparisca l'asciutto. E così fu.",
+          "dyn": "Poi Dio disse: «Le acque sotto il cielo si raccolgano in un solo luogo e appaia la terraferma». E così avvenne."
+        },
+        "de": {
+          "lit": "Und Gott sprach: Es sammle sich das Wasser unter dem Himmel an besondere Örter, dass man das Trockene sehe. Und es geschah so.",
+          "dyn": "Dann sprach Gott: »Das Wasser unter dem Himmel soll sich an einem Ort sammeln, damit das trockene Land sichtbar wird.« Und so geschah es."
+        }
+      }
+    },
+    {
+      "v": 10,
+      "en": "And God called the dry land Earth; and the gathering together of the waters called he Seas: and God saw that it was good.",
+      "breakAfter": false,
+      "refs": [],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "God called the dry ground Land, and the gathered waters he called Seas. And God saw that it was good."
+        },
+        "es": {
+          "lit": "Y llamó Dios a lo seco Tierra, y a la reunión de las aguas llamó Mares. Y vio Dios que era bueno.",
+          "dyn": "Dios llamó «Tierra» al suelo seco y «Mares» al conjunto de las aguas. Y Dios vio que era bueno."
+        },
+        "pt": {
+          "lit": "E chamou Deus à porção seca Terra; e ao ajuntamento das águas chamou Mares; e viu Deus que era bom.",
+          "dyn": "Deus chamou a parte seca de «Terra» e o conjunto das águas de «Mares». E Deus viu que era bom."
+        },
+        "fr": {
+          "lit": "Dieu appela le sec terre, et il appela l'amas des eaux mers. Dieu vit que cela était bon.",
+          "dyn": "Dieu nomma la terre ferme « Terre » et l'étendue des eaux « Mers ». Et Dieu vit que cela était bon."
+        },
+        "it": {
+          "lit": "E Dio chiamò l'asciutto Terra, e chiamò la raccolta delle acque Mari. E Dio vide che era buono.",
+          "dyn": "Dio chiamò la terraferma «Terra» e la distesa delle acque «Mari». E Dio vide che era buono."
+        },
+        "de": {
+          "lit": "Und Gott nannte das Trockene Erde, und die Sammlung der Wasser nannte er Meer. Und Gott sah, dass es gut war.",
+          "dyn": "Gott nannte das trockene Land »Erde« und die gesammelten Wasser »Meere«. Und Gott sah, dass es gut war."
+        }
+      }
+    },
+    {
+      "v": 11,
+      "en": "And God said, Let the earth bring forth grass, the herb yielding seed, and the fruit tree yielding fruit after his kind, whose seed is in itself, upon the earth: and it was so.",
+      "breakAfter": false,
+      "refs": [
+        "gen-1:29"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "Then God said, 'Let the land produce vegetation: seed-bearing plants and fruit trees on the land bearing fruit with seed in it, each according to its kind.' And so it happened."
+        },
+        "es": {
+          "lit": "Después dijo Dios: Produzca la tierra hierba verde, hierba que dé semilla; árbol de fruto que dé fruto según su género, que su semilla esté en él, sobre la tierra. Y fue así.",
+          "dyn": "Entonces dijo Dios: «Que la tierra produzca vegetación: plantas que den semilla y árboles frutales que den fruto con su semilla adentro, cada uno según su especie». Y así sucedió."
+        },
+        "pt": {
+          "lit": "E disse Deus: Produza a terra erva verde, erva que dê semente, árvore frutífera que dê fruto segundo a sua espécie, cuja semente esteja nela sobre a terra; e assim foi.",
+          "dyn": "Então Deus disse: «Produza a terra vegetação: plantas que deem semente e árvores frutíferas que deem fruto com semente dentro, cada uma segundo a sua espécie». E assim aconteceu."
+        },
+        "fr": {
+          "lit": "Puis Dieu dit : Que la terre produise de la verdure, de l'herbe portant de la semence, des arbres fruitiers donnant du fruit selon leur espèce et ayant en eux leur semence sur la terre. Et cela fut ainsi.",
+          "dyn": "Puis Dieu dit : « Que la terre fasse germer la végétation : des plantes portant semence et des arbres fruitiers donnant du fruit renfermant sa semence, chacun selon son espèce. » Et il en fut ainsi."
+        },
+        "it": {
+          "lit": "Poi Dio disse: Produca la terra della verdura, delle erbe che facciano seme e degli alberi fruttiferi che portino sulla terra del frutto contenente il proprio seme, ciascuno secondo la propria specie. E così fu.",
+          "dyn": "Poi Dio disse: «La terra produca vegetazione: piante che facciano seme e alberi da frutto che portino frutti con il proprio seme, ciascuno secondo la propria specie». E così avvenne."
+        },
+        "de": {
+          "lit": "Und Gott sprach: Es lasse die Erde aufgehen Gras und Kraut, das Samen bringe, und fruchtbare Bäume auf Erden, die ein jeder nach seiner Art Früchte tragen, in denen ihr Same ist. Und es geschah so.",
+          "dyn": "Dann sprach Gott: »Die Erde lasse Pflanzen wachsen: Gewächse, die Samen bilden, und Obstbäume, die Früchte mit eigenem Samen tragen, jede Art für sich.« Und so geschah es."
+        }
+      }
+    },
+    {
+      "v": 12,
+      "en": "And the earth brought forth grass, and herb yielding seed after his kind, and the tree yielding fruit, whose seed was in itself, after his kind: and God saw that it was good.",
+      "breakAfter": false,
+      "refs": [],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "The land produced vegetation: plants bearing seed according to their kinds and trees bearing fruit with seed in it according to their kinds. And God saw that it was good."
+        },
+        "es": {
+          "lit": "Produjo, pues, la tierra hierba verde, hierba que da semilla según su naturaleza, y árbol que da fruto, cuya semilla está en él, según su género. Y vio Dios que era bueno.",
+          "dyn": "La tierra produjo vegetación: plantas con semilla según su especie y árboles con fruto que llevaba dentro su semilla, cada uno según su especie. Y Dios vio que era bueno."
+        },
+        "pt": {
+          "lit": "E a terra produziu erva, erva dando semente conforme a sua espécie, e a árvore frutífera, cuja semente está nela conforme a sua espécie; e viu Deus que era bom.",
+          "dyn": "A terra produziu vegetação: plantas com semente segundo a sua espécie e árvores frutíferas com semente no fruto, cada uma segundo a sua espécie. E Deus viu que era bom."
+        },
+        "fr": {
+          "lit": "La terre produisit de la verdure, de l'herbe portant de la semence selon son espèce, et des arbres donnant du fruit et ayant en eux leur semence selon leur espèce. Dieu vit que cela était bon.",
+          "dyn": "La terre produisit la végétation : des plantes portant semence selon leur espèce et des arbres portant des fruits avec leur semence, chacun selon son espèce. Et Dieu vit que cela était bon."
+        },
+        "it": {
+          "lit": "E la terra produsse della verdura, delle erbe che fanno seme secondo la loro specie e degli alberi che portano del frutto contenente il proprio seme, ciascuno secondo la propria specie. E Dio vide che era buono.",
+          "dyn": "La terra produsse vegetazione: piante con seme secondo la propria specie e alberi con frutti contenenti il proprio seme, ciascuno secondo la propria specie. E Dio vide che era buono."
+        },
+        "de": {
+          "lit": "Und die Erde ließ aufgehen Gras und Kraut, das Samen brachte nach seiner Art, und Bäume, die Früchte trugen, in denen ihr Same war nach seiner Art. Und Gott sah, dass es gut war.",
+          "dyn": "Die Erde brachte Pflanzen hervor: samentragende Gewächse nach ihrer Art und Bäume, deren Früchte Samen in sich trugen, nach ihrer Art. Und Gott sah, dass es gut war."
+        }
+      }
+    },
+    {
+      "v": 13,
+      "en": "And the evening and the morning were the third day.",
+      "breakAfter": true,
+      "refs": [],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "Evening passed and morning came—the third day."
+        },
+        "es": {
+          "lit": "Y fue la tarde y la mañana el día tercero.",
+          "dyn": "Pasó la tarde y llegó la mañana: el tercer día."
+        },
+        "pt": {
+          "lit": "E foi a tarde e a manhã, o dia terceiro.",
+          "dyn": "Passou a tarde e veio a manhã: o terceiro dia."
+        },
+        "fr": {
+          "lit": "Ainsi, il y eut un soir, et il y eut un matin : ce fut le troisième jour.",
+          "dyn": "Il y eut un soir puis un matin : ce fut le troisième jour."
+        },
+        "it": {
+          "lit": "E fu sera e fu mattina: terzo giorno.",
+          "dyn": "Passò la sera e venne il mattino: il terzo giorno."
+        },
+        "de": {
+          "lit": "Da ward aus Abend und Morgen der dritte Tag.",
+          "dyn": "Es wurde Abend und wieder Morgen: der dritte Tag."
+        }
+      }
+    },
+    {
+      "v": 14,
+      "en": "And God said, Let there be lights in the firmament of the heaven to divide the day from the night; and let them be for signs, and for seasons, and for days, and years:",
+      "breakAfter": false,
+      "refs": [
+        "gen-1:3",
+        "gen-1:16"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "Then God said, 'Let there be lights in the expanse of the sky to separate day from night, and let them serve as signs to mark seasons, days, and years,",
+          "note": "Genesis calls sun and moon 'lights' (luminaries) rather than by their proper names, presenting them as created timekeepers rather than deities."
+        },
+        "es": {
+          "lit": "Dijo luego Dios: Haya lumbreras en la expansión de los cielos para separar el día de la noche; y sirvan de señales para las estaciones, para días y años,",
+          "dyn": "Después dijo Dios: «Que haya astros luminosos en la bóveda del cielo para distinguir el día de la noche, y que sirvan de señales para marcar las estaciones, los días y los años,",
+          "note": "Génesis llama al sol y a la luna 'lumbreras' sin darles nombres propios, presentándolos como marcadores creados del tiempo y no como deidades astrales."
+        },
+        "pt": {
+          "lit": "E disse Deus: Haja luminares na expansão dos céus, para haver separação entre o dia e a noite; e sejam eles para sinais e para tempos determinados e para dias e anos.",
+          "dyn": "Depois Deus disse: «Haja luzeiros no firmamento do céu para separar o dia da noite, e sirvam eles de sinais para marcar as estações, os dias e os anos,",
+          "note": "Gênesis chama o sol e a lua de 'luzeiros', apresentando-os como marcadores criados do tempo e não como divindades."
+        },
+        "fr": {
+          "lit": "Dieu dit : Qu'il y ait des luminaires dans l'étendue du ciel, pour séparer le jour d'avec la nuit ; que ce soient des signes pour marquer les époques, les jours et les années ;",
+          "dyn": "Puis Dieu dit : « Qu'il y ait des astres lumineux dans la voûte du ciel pour séparer le jour de la nuit ; qu'ils servent de repères pour marquer les saisons, les jours et les années,",
+          "note": "La Genèse désigne le soleil et la lune comme des 'luminaires', les présentant comme des repères créés du temps plutôt que des divinités."
+        },
+        "it": {
+          "lit": "Poi Dio disse: Vi siano dei luminari nella distesa dei cieli per separare il giorno dalla notte; e siano per segni e per stagioni e per giorni e per anni;",
+          "dyn": "Poi Dio disse: «Vi siano astri luminosi nella volta del cielo per distinguere il giorno dalla notte, e servano da segni per scandire le stagioni, i giorni e gli anni,",
+          "note": "La Genesi chiama sole e luna 'luminari', presentandoli come indicatori creati del tempo e non come divinità."
+        },
+        "de": {
+          "lit": "Und Gott sprach: Es werden Lichter an der Feste des Himmels, die da scheiden Tag und Nacht und geben Zeichen, Zeiten, Tage und Jahre",
+          "dyn": "Dann sprach Gott: »Es sollen Leuchten am Himmelsgewölbe entstehen, um Tag und Nacht zu scheiden und als Zeichen für Jahreszeiten, Tage und Jahre zu dienen,",
+          "note": "Genesis nennt Sonne und Mond schlicht 'Lichter', also geschaffene Zeitmesser statt astraler Gottheiten."
+        }
+      }
+    },
+    {
+      "v": 15,
+      "en": "And let them be for lights in the firmament of the heaven to give light upon the earth: and it was so.",
+      "breakAfter": false,
+      "refs": [],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "and let them shine in the expanse of the sky to give light on the earth.' And so it happened."
+        },
+        "es": {
+          "lit": "y sean por lumbreras en la expansión de los cielos para alumbrar sobre la tierra. Y fue así.",
+          "dyn": "y alumbren desde la bóveda del cielo para iluminar la tierra». Y así sucedió."
+        },
+        "pt": {
+          "lit": "E sejam para luminares na expansão dos céus, para alumiar a terra; e assim foi.",
+          "dyn": "e brilhem no firmamento do céu para iluminar a terra». E assim aconteceu."
+        },
+        "fr": {
+          "lit": "et qu'ils servent de luminaires dans l'étendue du ciel, pour éclairer la terre. Et cela fut ainsi.",
+          "dyn": "et qu'ils brillent dans la voûte du ciel pour éclairer la terre. » Et il en fut ainsi."
+        },
+        "it": {
+          "lit": "e servano da luminari nella distesa dei cieli per far luce sulla terra. E così fu.",
+          "dyn": "e risplendano nella volta del cielo per illuminare la terra». E così avvenne."
+        },
+        "de": {
+          "lit": "und seien Lichter an der Feste des Himmels, dass sie scheinen auf die Erde. Und es geschah so.",
+          "dyn": "und am Himmelsgewölbe leuchten, um die Erde zu erhellen.« Und so geschah es."
+        }
+      }
+    },
+    {
+      "v": 16,
+      "en": "And God made two great lights; the greater light to rule the day, and the lesser light to rule the night: he made the stars also.",
+      "breakAfter": false,
+      "refs": [],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "God made two great lights—the greater light to govern the day and the lesser light to govern the night—and he made the stars as well."
+        },
+        "es": {
+          "lit": "E hizo Dios las dos grandes lumbreras; la lumbrera mayor para que señorease en el día, y la lumbrera menor para que señorease en la noche; hizo también las estrellas.",
+          "dyn": "Dios hizo los dos grandes astros: el astro mayor para regir el día y el astro menor para regir la noche; hizo también las estrellas."
+        },
+        "pt": {
+          "lit": "E fez Deus os dois grandes luminares: o luminar maior para governar o dia, e o luminar menor para governar a noite; e fez as estrelas.",
+          "dyn": "Deus fez os dois grandes luzeiros: o luzeiro maior para governar o dia e o luzeiro menor para governar a noite; fez também as estrelas."
+        },
+        "fr": {
+          "lit": "Dieu fit les deux grands luminaires, le plus grand luminaire pour présider au jour, et le plus petit luminaire pour présider à la nuit ; il fit aussi les étoiles.",
+          "dyn": "Dieu fit les deux grands astres : le plus grand pour présider au jour et le plus petit pour présider à la nuit ; il fit aussi les étoiles."
+        },
+        "it": {
+          "lit": "E Dio fece i due grandi luminari: il luminare maggiore per governare il giorno, e il luminare minore per governare la notte; fece anche le stelle.",
+          "dyn": "Dio fece i due grandi astri: l'astro maggiore per reggere il giorno e l'astro minore per reggere la notte; fece anche le stelle."
+        },
+        "de": {
+          "lit": "Und Gott machte zwei große Lichter: ein großes Licht, das den Tag regiere, und ein kleines Licht, das die Nacht regiere, dazu auch die Sterne.",
+          "dyn": "Gott schuf zwei große Leuchten: die größere Leuchte zur Herrschaft über den Tag und die kleinere zur Herrschaft über die Nacht; dazu erschuf er auch die Sterne."
+        }
+      }
+    },
+    {
+      "v": 17,
+      "en": "And God set them in the firmament of the heaven to give light upon the earth,",
+      "breakAfter": false,
+      "refs": [],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "God placed them in the expanse of the sky to give light on the earth,"
+        },
+        "es": {
+          "lit": "Y las puso Dios en la expansión de los cielos para alumbrar sobre la tierra,",
+          "dyn": "Dios los colocó en la bóveda del cielo para alumbrar la tierra,"
+        },
+        "pt": {
+          "lit": "E Deus os pôs na expansão dos céus para alumiar a terra,",
+          "dyn": "Deus os colocou no firmamento do céu para iluminar a terra,"
+        },
+        "fr": {
+          "lit": "Dieu les plaça dans l'étendue du ciel, pour éclairer la terre,",
+          "dyn": "Dieu les plaça dans la voûte du ciel pour éclairer la terre,"
+        },
+        "it": {
+          "lit": "E Dio li pose nella distesa dei cieli per far luce sulla terra,",
+          "dyn": "Dio li collocò nella volta del cielo per illuminare la terra,"
+        },
+        "de": {
+          "lit": "Und Gott setzte sie an die Feste des Himmels, dass sie schienen auf die Erde",
+          "dyn": "Gott setzte sie an das Himmelsgewölbe, damit sie die Erde erhellen,"
+        }
+      }
+    },
+    {
+      "v": 18,
+      "en": "And to rule over the day and over the night, and to divide the light from the darkness: and God saw that it was good.",
+      "breakAfter": false,
+      "refs": [],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "to govern the day and the night, and to separate light from darkness. And God saw that it was good."
+        },
+        "es": {
+          "lit": "y para señorear en el día y en la noche, y para separar la luz de las tinieblas. Y vio Dios que era bueno.",
+          "dyn": "para regir el día y la noche, y para separar la luz de la oscuridad. Y Dios vio que era bueno."
+        },
+        "pt": {
+          "lit": "E para governar o dia e a noite, e para fazer separação entre a luz e as trevas; e viu Deus que era bom.",
+          "dyn": "para governar o dia e a noite e separar a luz da escuridão. E Deus viu que era bom."
+        },
+        "fr": {
+          "lit": "pour présider au jour et à la nuit, et pour séparer la lumière d'avec les ténèbres. Dieu vit que cela était bon.",
+          "dyn": "pour présider au jour et à la nuit, et séparer la lumière de l'obscurité. Et Dieu vit que cela était bon."
+        },
+        "it": {
+          "lit": "per governare il giorno e la notte e per separare la luce dalle tenebre. E Dio vide che era buono.",
+          "dyn": "per reggere il giorno e la notte e separare la luce dalle tenebre. E Dio vide che era buono."
+        },
+        "de": {
+          "lit": "und den Tag und die Nacht regierten und schieden Licht und Finsternis. Und Gott sah, dass es gut war.",
+          "dyn": "über Tag und Nacht herrschen und Licht von Dunkelheit scheiden. Und Gott sah, dass es gut war."
+        }
+      }
+    },
+    {
+      "v": 19,
+      "en": "And the evening and the morning were the fourth day.",
+      "breakAfter": true,
+      "refs": [],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "Evening passed and morning came—the fourth day."
+        },
+        "es": {
+          "lit": "Y fue la tarde y la mañana el día cuarto.",
+          "dyn": "Pasó la tarde y llegó la mañana: el cuarto día."
+        },
+        "pt": {
+          "lit": "E foi a tarde e a manhã, o dia quarto.",
+          "dyn": "Passou a tarde e veio a manhã: o quarto dia."
+        },
+        "fr": {
+          "lit": "Ainsi, il y eut un soir, et il y eut un matin : ce fut le quatrième jour.",
+          "dyn": "Il y eut un soir puis un matin : ce fut le quatrième jour."
+        },
+        "it": {
+          "lit": "E fu sera e fu mattina: quarto giorno.",
+          "dyn": "Passò la sera e venne il mattino: il quarto giorno."
+        },
+        "de": {
+          "lit": "Da ward aus Abend und Morgen der vierte Tag.",
+          "dyn": "Es wurde Abend und wieder Morgen: der vierte Tag."
+        }
+      }
+    },
+    {
+      "v": 20,
+      "en": "And God said, Let the waters bring forth abundantly the moving creature that hath life, and fowl that may fly above the earth in the open firmament of heaven.",
+      "breakAfter": false,
+      "refs": [],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "Then God said, 'Let the waters teem with living creatures, and let birds fly above the earth across the open expanse of the sky.'"
+        },
+        "es": {
+          "lit": "Dijo Dios: Produzcan las aguas seres vivientes, y aves que vuelen sobre la tierra, en la abierta expansión de los cielos.",
+          "dyn": "Después dijo Dios: «Que las aguas se llenen de seres vivientes y que vuelen aves sobre la tierra, cruzando la bóveda del cielo»."
+        },
+        "pt": {
+          "lit": "E disse Deus: Produzam as águas abundantemente répteis de alma vivente; e voem as aves sobre a face da expansão dos céus.",
+          "dyn": "Depois Deus disse: «Encham-se as águas de seres viventes, e voem aves sobre a terra pelo firmamento aberto do céu»."
+        },
+        "fr": {
+          "lit": "Dieu dit : Que les eaux produisent en abondance des animaux vivants, et que des oiseaux volent sur la terre vers l'étendue du ciel.",
+          "dyn": "Puis Dieu dit : « Que les eaux foisonnent d'êtres vivants et que des oiseaux volent au-dessus de la terre, à travers la voûte du ciel. »"
+        },
+        "it": {
+          "lit": "Poi Dio disse: Producano le acque in abbondanza esseri viventi, e volino degli uccelli sopra la terra per l'ampia distesa del cielo.",
+          "dyn": "Poi Dio disse: «Le acque pullulino di creature viventi e gli uccelli volino sopra la terra lungo l'ampia volta del cielo»."
+        },
+        "de": {
+          "lit": "Und Gott sprach: Es errege sich das Wasser mit webenden und lebendigen Tieren, und Gevögel fliege auf Erden unter der Feste des Himmels.",
+          "dyn": "Dann sprach Gott: »Das Wasser soll von lebendigen Wesen wimmeln, und Vögel sollen über die Erde hin unter dem weiten Himmelsgewölbe fliegen.«"
+        }
+      }
+    },
+    {
+      "v": 21,
+      "en": "And God created great whales, and every living creature that moveth, which the waters brought forth abundantly, after their kind, and every winged fowl after his kind: and God saw that it was good.",
+      "breakAfter": false,
+      "refs": [],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "So God created the great sea creatures and every living thing that moves in the water, teeming according to their kinds, and every winged bird according to its kind. And God saw that it was good."
+        },
+        "es": {
+          "lit": "Y creó Dios los grandes monstruos marinos, y todo ser viviente que se mueve, que las aguas produjeron según su género, y toda ave alada según su especie. Y vio Dios que era bueno.",
+          "dyn": "Dios creó los grandes animales marinos y todos los seres vivientes que se mueven en las aguas, cada uno según su especie, y toda ave con alas según su especie. Y Dios vio que era bueno."
+        },
+        "pt": {
+          "lit": "E Deus criou as grandes baleias, e todo réptil de alma vivente que as águas abundantemente produziram conforme as suas espécies, e toda ave de asas conforme a sua espécie; e viu Deus que era bom.",
+          "dyn": "Deus criou os grandes animais marinhos e todos os seres viventes que se movem nas águas, cada um segundo a sua espécie, e toda ave alada segundo a sua espécie. E Deus viu que era bom."
+        },
+        "fr": {
+          "lit": "Dieu créa les grands poissons et tous les animaux vivants qui se meuvent, et que les eaux produisirent en abondance selon leur espèce ; il créa aussi tout oiseau ailé selon son espèce. Dieu vit que cela était bon.",
+          "dyn": "Dieu créa les grands animaux marins et tous les êtres vivants qui peuplent les eaux en abondance selon leur espèce, ainsi que tout oiseau ailé selon son espèce. Et Dieu vit que cela était bon."
+        },
+        "it": {
+          "lit": "E Dio creò i grandi animali acquatici e tutti gli esseri viventi che si muovono, i quali le acque produssero in abbondanza secondo la loro specie, e ogni uccello alato secondo la sua specie. E Dio vide che era buono.",
+          "dyn": "Dio creò i grandi animali marini e ogni creatura vivente che si muove nelle acque, ciascuna secondo la propria specie, e ogni uccello alato secondo la propria specie. E Dio vide che era buono."
+        },
+        "de": {
+          "lit": "Und Gott schuf große Walfische und alles Getier, das da lebt und webt, davon das Wasser wimmelt, ein jedes nach seiner Art, und allerlei gefiedertes Gevögel, ein jedes nach seiner Art. Und Gott sah, dass es gut war.",
+          "dyn": "So erschuf Gott die großen Meerestiere und jedes lebendige Wesen, von dem das Wasser wimmelt, nach seiner Art, sowie jeden gefiederten Vogel nach seiner Art. Und Gott sah, dass es gut war."
+        }
+      }
+    },
+    {
+      "v": 22,
+      "en": "And God blessed them, saying, Be fruitful, and multiply, and fill the waters in the seas, and let fowl multiply in the earth.",
+      "breakAfter": false,
+      "refs": [
+        "gen-1:28"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "God blessed them and said, 'Be fruitful and multiply and fill the waters in the seas, and let the birds multiply on the earth.'"
+        },
+        "es": {
+          "lit": "Y Dios los bendijo, diciendo: Fructificad y multiplicaos, y llenad las aguas en los mares, y multiplíquense las aves en la tierra.",
+          "dyn": "Dios los bendijo diciendo: «Sean fecundos, multiplíquense y llenen las aguas de los mares, y que las aves se multipliquen sobre la tierra»."
+        },
+        "pt": {
+          "lit": "E Deus os abençoou, dizendo: Frutificai e multiplicai-vos, e enchei as águas nos mares; e as aves se multipliquem na terra.",
+          "dyn": "Deus os abençoou dizendo: «Sejam fecundos, multipliquem-se e encham as águas dos mares, e multipliquem-se as aves sobre a terra»."
+        },
+        "fr": {
+          "lit": "Dieu les bénit, en disant : Soyez féconds, multipliez, et remplissez les eaux des mers ; et que les oiseaux multiplient sur la terre.",
+          "dyn": "Dieu les bénit en disant : « Soyez féconds, multipliez-vous et remplissez les eaux des mers, et que les oiseaux se multiplient sur la terre. »"
+        },
+        "it": {
+          "lit": "E Dio li benedisse, dicendo: Crescete e moltiplicatevi e riempite le acque dei mari, e si moltiplichino gli uccelli sulla terra.",
+          "dyn": "Dio li benedisse dicendo: «Siate fecondi, moltiplicatevi e riempite le acque dei mari, e gli uccelli si moltiplichino sulla terra»."
+        },
+        "de": {
+          "lit": "Und Gott segnete sie und sprach: Seid fruchtbar und mehret euch und erfüllet das Wasser im Meer, und das Gevögel mehre sich auf Erden.",
+          "dyn": "Und Gott segnete sie mit den Worten: »Seid fruchtbar, vermehrt euch und füllt das Wasser der Meere, und die Vögel sollen sich auf der Erde vermehren.«"
+        }
+      }
+    },
+    {
+      "v": 23,
+      "en": "And the evening and the morning were the fifth day.",
+      "breakAfter": true,
+      "refs": [],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "Evening passed and morning came—the fifth day."
+        },
+        "es": {
+          "lit": "Y fue la tarde y la mañana el día quinto.",
+          "dyn": "Pasó la tarde y llegó la mañana: el quinto día."
+        },
+        "pt": {
+          "lit": "E foi a tarde e a manhã, o dia quinto.",
+          "dyn": "Passou a tarde e veio a manhã: o quinto dia."
+        },
+        "fr": {
+          "lit": "Ainsi, il y eut un soir, et il y eut un matin : ce fut le cinquième jour.",
+          "dyn": "Il y eut un soir puis un matin : ce fut le cinquième jour."
+        },
+        "it": {
+          "lit": "E fu sera e fu mattina: quinto giorno.",
+          "dyn": "Passò la sera e venne il mattino: il quinto giorno."
+        },
+        "de": {
+          "lit": "Da ward aus Abend und Morgen der fünfte Tag.",
+          "dyn": "Es wurde Abend und wieder Morgen: der fünfte Tag."
+        }
+      }
+    },
+    {
+      "v": 24,
+      "en": "And God said, Let the earth bring forth the living creature after his kind, cattle, and creeping thing, and beast of the earth after his kind: and it was so.",
+      "breakAfter": false,
+      "refs": [],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "Then God said, 'Let the land produce living creatures according to their kinds: livestock, creatures that move along the ground, and wild animals, each according to its kind.' And so it happened."
+        },
+        "es": {
+          "lit": "Luego dijo Dios: Produzca la tierra seres vivientes según su género, bestias y serpientes y animales de la tierra según su especie. Y fue así.",
+          "dyn": "Después dijo Dios: «Que la tierra produzca seres vivientes según su especie: ganado, animales que se arrastran por el suelo y animales silvestres, cada uno según su especie». Y así sucedió."
+        },
+        "pt": {
+          "lit": "E disse Deus: Produza a terra alma vivente conforme a sua espécie; gado, e répteis, e bestas-feras da terra conforme a sua espécie; e assim foi.",
+          "dyn": "Depois Deus disse: «Produza a terra seres viventes segundo a sua espécie: animais domésticos, animais que rastejam pelo chão e animais selvagens, cada um segundo a sua espécie». E assim aconteceu."
+        },
+        "fr": {
+          "lit": "Dieu dit : Que la terre produise des animaux vivants selon leur espèce, du bétail, des reptiles et des animaux terrestres, selon leur espèce. Et cela fut ainsi.",
+          "dyn": "Puis Dieu dit : « Que la terre produise des êtres vivants selon leur espèce : bétail, petites bêtes qui rampent et animaux sauvages, chacun selon son espèce. » Et il en fut ainsi."
+        },
+        "it": {
+          "lit": "Poi Dio disse: Produca la terra esseri viventi secondo la loro specie: bestiame, rettili e animali selvatici della terra, secondo la loro specie. E così fu.",
+          "dyn": "Poi Dio disse: «La terra produca creature viventi secondo la propria specie: bestiame, piccoli animali che strisciano e animali selvatici, ciascuno secondo la propria specie». E così avvenne."
+        },
+        "de": {
+          "lit": "Und Gott sprach: Die Erde bringe hervor lebendige Tiere, ein jedes nach seiner Art: Vieh, Gewürm und Tiere des Feldes, ein jedes nach seiner Art. Und es geschah so.",
+          "dyn": "Dann sprach Gott: »Die Erde bringe lebendige Wesen nach ihrer Art hervor: Vieh, Kriechtiere und wilde Tiere der Erde, jedes nach seiner Art.« Und so geschah es."
+        }
+      }
+    },
+    {
+      "v": 25,
+      "en": "And God made the beast of the earth after his kind, and cattle after their kind, and every thing that creepeth upon the earth after his kind: and God saw that it was good.",
+      "breakAfter": false,
+      "refs": [],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "God made the wild animals according to their kinds, the livestock according to their kinds, and every creature that moves along the ground according to its kind. And God saw that it was good."
+        },
+        "es": {
+          "lit": "E hizo Dios animales de la tierra según su género, y ganado según su género, y todo animal que se arrastra sobre la tierra según su especie. Y vio Dios que era bueno.",
+          "dyn": "Dios hizo los animales silvestres según su especie, el ganado según su especie y todo animal que se arrastra sobre la tierra según su especie. Y Dios vio que era bueno."
+        },
+        "pt": {
+          "lit": "E fez Deus as bestas-feras da terra conforme a sua espécie, e o gado conforme a sua espécie, e todo o réptil da terra conforme a sua espécie; e viu Deus que era bom.",
+          "dyn": "Deus fez os animais selvagens segundo a sua espécie, o gado segundo a sua espécie e todo animal que rasteja sobre a terra segundo a sua espécie. E Deus viu que era bom."
+        },
+        "fr": {
+          "lit": "Dieu fit les animaux de la terre selon leur espèce, le bétail selon son espèce, et tous les reptiles de la terre selon leur espèce. Dieu vit que cela était bon.",
+          "dyn": "Dieu fit les animaux sauvages selon leur espèce, le bétail selon son espèce et toutes les bêtes qui rampent sur le sol selon leur espèce. Et Dieu vit que cela était bon."
+        },
+        "it": {
+          "lit": "E Dio fece gli animali selvatici della terra secondo la loro specie, il bestiame secondo la sua specie e tutti i rettili della terra secondo la loro specie. E Dio vide che era buono.",
+          "dyn": "Dio fece gli animali selvatici secondo la propria specie, il bestiame secondo la propria specie e ogni creatura che striscia sulla terra secondo la propria specie. E Dio vide che era buono."
+        },
+        "de": {
+          "lit": "Und Gott machte die Tiere des Feldes, ein jedes nach seiner Art, und das Vieh nach seiner Art und alles Gewürm des Erdbodens nach seiner Art. Und Gott sah, dass es gut war.",
+          "dyn": "Gott erschuf die wilden Tiere nach ihrer Art, das Vieh nach seiner Art und alles, was auf dem Erdboden kriecht, nach seiner Art. Und Gott sah, dass es gut war."
+        }
+      }
+    },
+    {
+      "v": 26,
+      "en": "And God said, Let us make man in our image, after our likeness: and let them have dominion over the fish of the sea, and over the fowl of the air, and over the cattle, and over all the earth, and over every creeping thing that creepeth upon the earth.",
+      "breakAfter": false,
+      "refs": [
+        "gen-1:1",
+        "gen-1:27",
+        "gen-1:28"
+      ],
+      "inlineRefs": [
+        {
+          "en": "in our image, after our likeness",
+          "enDyn": "in our image, according to our likeness",
+          "es": {
+            "lit": "a nuestra imagen, conforme a nuestra semejanza",
+            "dyn": "a nuestra imagen, según nuestra semejanza"
+          },
+          "pt": {
+            "lit": "à nossa imagem, conforme a nossa semelhança",
+            "dyn": "à nossa imagem, conforme a nossa semelhança"
+          },
+          "fr": {
+            "lit": "à notre image, selon notre ressemblance",
+            "dyn": "à notre image, selon notre ressemblance"
+          },
+          "it": {
+            "lit": "a nostra immagine, conforme alla nostra somiglianza",
+            "dyn": "a nostra immagine, secondo la nostra somiglianza"
+          },
+          "de": {
+            "lit": "ein Bild, das uns gleich sei",
+            "dyn": "als unser Abbild, uns ähnlich"
+          },
+          "refs": [
+            "gen-1:27"
+          ]
+        }
+      ],
+      "translations": {
+        "en": {
+          "dyn": "Then God said, 'Let us make humankind in our image, according to our likeness, and let them rule over the fish of the sea, the birds of the sky, the livestock, all the earth, and every creature that moves along the ground.'",
+          "note": "'Image' (tselem) and 'likeness' (demut) establish humanity as God's royal representative and steward over creation."
+        },
+        "es": {
+          "lit": "Entonces dijo Dios: Hagamos al hombre a nuestra imagen, conforme a nuestra semejanza; y señoree en los peces de la mar, en las aves de los cielos, en las bestias, en toda la tierra, y en todo animal que se arrastra sobre la tierra.",
+          "dyn": "Entonces dijo Dios: «Hagamos al ser humano a nuestra imagen, según nuestra semejanza, para que tenga autoridad sobre los peces del mar, las aves del cielo, el ganado, toda la tierra y todo ser que se arrastra sobre ella».",
+          "note": "'Imagen' (tselem) y 'semejanza' (demut) establecen al ser humano como representante y administrador responsable de Dios sobre la creación."
+        },
+        "pt": {
+          "lit": "E disse Deus: Façamos o homem à nossa imagem, conforme a nossa semelhança; e domine sobre os peixes do mar, e sobre as aves dos céus, e sobre o gado, e sobre toda a terra, e sobre todo réptil que se move sobre a terra.",
+          "dyn": "Então Deus disse: «Façamos o ser humano à nossa imagem, conforme a nossa semelhança; que ele tenha domínio sobre os peixes do mar, as aves do céu, os animais domésticos, toda a terra e todo ser que rasteja sobre ela».",
+          "note": "'Imagem' (tselem) e 'semelhança' (demut) definem a humanidade como representante e mordoma responsável da criação."
+        },
+        "fr": {
+          "lit": "Puis Dieu dit : Faisons l'homme à notre image, selon notre ressemblance, et qu'il domine sur les poissons de la mer, sur les oiseaux du ciel, sur le bétail, sur toute la terre, et sur tous les reptiles qui rampent sur la terre.",
+          "dyn": "Puis Dieu dit : « Faisons l'être humain à notre image, selon notre ressemblance, afin qu'il exerce l'autorité sur les poissons de la mer, les oiseaux du ciel, le bétail, toute la terre et tout être qui rampe sur le sol. »",
+          "note": "'Image' (tselem) et 'ressemblance' (demut) instituent l'humanité comme représentante et intendant responsable de la création."
+        },
+        "it": {
+          "lit": "Poi Dio disse: Facciamo l'uomo a nostra immagine, conforme alla nostra somiglianza, ed essi abbiano dominio sui pesci del mare, sugli uccelli del cielo, sul bestiame, su tutta la terra e su tutti i rettili che strisciano sulla terra.",
+          "dyn": "Poi Dio disse: «Facciamo l'essere umano a nostra immagine, secondo la nostra somiglianza, perché abbia autorità sui pesci del mare, sugli uccelli del cielo, sul bestiame, su tutta la terra e su ogni creatura che striscia sul suolo».",
+          "note": "'Immagine' (tselem) e 'somiglianza' (demut) pongono l'essere umano come rappresentante e custode responsabile del creato."
+        },
+        "de": {
+          "lit": "Und Gott sprach: Lasset uns Menschen machen, ein Bild, das uns gleich sei, die da herrschen über die Fische im Meer und über die Vögel unter dem Himmel und über das Vieh und über die ganze Erde und über alles Gewürm, das auf Erden kriecht.",
+          "dyn": "Dann sprach Gott: »Lasst uns Menschen machen als unser Abbild, uns ähnlich; sie sollen herrschen über die Fische des Meeres, die Vögel des Himmels, das Vieh, die ganze Erde und alles, was auf der Erde kriecht.«",
+          "note": "'Bild' (tselem) und 'Ähnlichkeit' (demut) bestimmen den Menschen zum verantwortlichen Statthalter Gottes über die Schöpfung."
+        }
+      }
+    },
+    {
+      "v": 27,
+      "en": "So God created man in his own image, in the image of God created he him; male and female created he them.",
+      "breakAfter": false,
+      "refs": [
+        "gen-1:26"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "So God created humankind in his own image; in the image of God he created them; male and female he created them."
+        },
+        "es": {
+          "lit": "Y creó Dios al hombre a su imagen, a imagen de Dios lo creó; varón y hembra los creó.",
+          "dyn": "Así creó Dios al ser humano a su propia imagen, a imagen de Dios lo creó; hombre y mujer los creó."
+        },
+        "pt": {
+          "lit": "E criou Deus o homem à sua imagem; à imagem de Deus o criou; macho e fêmea os criou.",
+          "dyn": "Assim Deus criou o ser humano à sua própria imagem, à imagem de Deus o criou; homem e mulher os criou."
+        },
+        "fr": {
+          "lit": "Dieu créa l'homme à son image, il le créa à l'image de Dieu, il créa l'homme et la femme.",
+          "dyn": "Dieu créa donc l'être humain à son image, il le créa à l'image de Dieu ; homme et femme il les créa."
+        },
+        "it": {
+          "lit": "E Dio creò l'uomo a sua immagine; lo creò a immagine di Dio; li creò maschio e femmina.",
+          "dyn": "Così Dio creò l'essere umano a propria immagine, a immagine di Dio lo creò; maschio e femmina li creò."
+        },
+        "de": {
+          "lit": "Und Gott schuf den Menschen zu seinem Bilde, zum Bilde Gottes schuf er ihn; und schuf sie als Mann und Frau.",
+          "dyn": "So erschuf Gott den Menschen nach seinem Bild, als Bild Gottes erschuf er ihn; als Mann und Frau erschuf er sie."
+        }
+      }
+    },
+    {
+      "v": 28,
+      "en": "And God blessed them, and God said unto them, Be fruitful, and multiply, and replenish the earth, and subdue it: and have dominion over the fish of the sea, and over the fowl of the air, and over every living thing that moveth upon the earth.",
+      "breakAfter": false,
+      "refs": [
+        "gen-1:22",
+        "gen-1:26"
+      ],
+      "inlineRefs": [
+        {
+          "en": "Be fruitful, and multiply",
+          "enDyn": "Be fruitful and multiply",
+          "es": {
+            "lit": "Fructificad y multiplicaos",
+            "dyn": "Sean fecundos y multiplíquense"
+          },
+          "pt": {
+            "lit": "Frutificai e multiplicai-vos",
+            "dyn": "Sejam fecundos e multipliquem-se"
+          },
+          "fr": {
+            "lit": "Soyez féconds, multipliez",
+            "dyn": "Soyez féconds, multipliez-vous"
+          },
+          "it": {
+            "lit": "Crescete e moltiplicatevi",
+            "dyn": "Siate fecondi e moltiplicatevi"
+          },
+          "de": {
+            "lit": "Seid fruchtbar und mehret euch",
+            "dyn": "Seid fruchtbar, vermehrt euch"
+          },
+          "refs": [
+            "gen-1:22"
+          ]
+        }
+      ],
+      "translations": {
+        "en": {
+          "dyn": "God blessed them and said to them, 'Be fruitful and multiply, fill the earth and steward it; and rule over the fish of the sea, the birds of the sky, and every living creature that moves on the earth.'"
+        },
+        "es": {
+          "lit": "Y los bendijo Dios, y les dijo: Fructificad y multiplicaos; llenad la tierra, y sojuzgadla, y señoread en los peces de la mar, en las aves de los cielos, y en todas las bestias que se mueven sobre la tierra.",
+          "dyn": "Dios los bendijo y les dijo: «Sean fecundos y multiplíquense; llenen la tierra y cuídenla con autoridad, gobernando sobre los peces del mar, las aves del cielo y todo ser viviente que se mueve sobre la tierra»."
+        },
+        "pt": {
+          "lit": "E Deus os abençoou e Deus lhes disse: Frutificai e multiplicai-vos, e enchei a terra, e sujeitai-a; e dominai sobre os peixes do mar, e sobre as aves dos céus, e sobre todo o animal que se move sobre a terra.",
+          "dyn": "Deus os abençoou e lhes disse: «Sejam fecundos e multipliquem-se; encham a terra e administrem-na com cuidado; governem sobre os peixes do mar, as aves do céu e todo ser vivente que se move sobre a terra»."
+        },
+        "fr": {
+          "lit": "Dieu les bénit, et Dieu leur dit : Soyez féconds, multipliez, remplissez la terre, et l'assujettissez ; et dominez sur les poissons de la mer, sur les oiseaux du ciel, et sur tout animal qui se meut sur la terre.",
+          "dyn": "Dieu les bénit et leur dit : « Soyez féconds, multipliez-vous, remplissez la terre et mettez-la en valeur ; exercez votre autorité sur les poissons de la mer, les oiseaux du ciel et tout être vivant qui se meut sur la terre. »"
+        },
+        "it": {
+          "lit": "E Dio li benedisse; e Dio disse loro: Crescete e moltiplicatevi, riempite la terra e soggiogatela, e dominate sui pesci del mare, sugli uccelli del cielo e su ogni essere vivente che si muove sulla terra.",
+          "dyn": "Dio li benedisse e disse loro: «Siate fecondi e moltiplicatevi, riempite la terra e custoditela con responsabilità; governate sui pesci del mare, sugli uccelli del cielo e su ogni creatura vivente che si muove sulla terra»."
+        },
+        "de": {
+          "lit": "Und Gott segnete sie und sprach zu ihnen: Seid fruchtbar und mehret euch und füllet die Erde und machet sie euch untertan und herrschet über die Fische im Meer und über die Vögel unter dem Himmel und über alles Getier, das auf Erden kriecht.",
+          "dyn": "Und Gott segnete sie und sprach zu ihnen: »Seid fruchtbar, vermehrt euch, bevölkert die Erde und nehmt sie in eure Obhut; herrscht über die Fische des Meeres, die Vögel des Himmels und jedes lebendige Wesen, das sich auf der Erde regt.«"
+        }
+      }
+    },
+    {
+      "v": 29,
+      "en": "And God said, Behold, I have given you every herb bearing seed, which is upon the face of all the earth, and every tree, in the which is the fruit of a tree yielding seed; to you it shall be for meat.",
+      "breakAfter": false,
+      "refs": [
+        "gen-1:11",
+        "gen-1:30"
+      ],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "Then God said, 'Look, I have given you every seed-bearing plant on the face of the whole earth and every tree that has fruit with seed in it; they will be yours for food."
+        },
+        "es": {
+          "lit": "Y dijo Dios: He aquí que os he dado toda planta que da semilla, que está sobre toda la tierra, y todo árbol en que hay fruto y que da semilla; os serán para comer.",
+          "dyn": "Luego dijo Dios: «Miren, les doy toda planta que produce semilla sobre toda la faz de la tierra y todo árbol cuyo fruto contiene semilla: todo ello les servirá de alimento."
+        },
+        "pt": {
+          "lit": "E disse Deus: Eis que vos tenho dado toda erva que dê semente, que está sobre a face de toda a terra; e toda árvore, em que há fruto que dê semente, ser-vos-á para mantimento.",
+          "dyn": "Depois Deus disse: «Eis que dou a vocês toda planta que dá semente sobre toda a face da terra e toda árvore cujo fruto contém semente: isso lhes servirá de alimento."
+        },
+        "fr": {
+          "lit": "Et Dieu dit : Voici, je vous donne toute herbe portant de la semence et qui est à la surface de toute la terre, et tout arbre ayant en lui du fruit d'arbre et portant de la semence : ce sera votre nourriture.",
+          "dyn": "Puis Dieu dit : « Voici, je vous donne toute plante portant semence sur toute la surface de la terre et tout arbre portant du fruit avec sa semence : ce sera votre nourriture."
+        },
+        "it": {
+          "lit": "E Dio disse: Ecco, io vi do ogni erba che fa seme sulla superficie di tutta la terra e ogni albero che abbia in sé frutto d'albero facente seme; questo vi servirà di nutrimento.",
+          "dyn": "Poi Dio disse: «Ecco, io vi do ogni pianta che produce seme su tutta la superficie della terra e ogni albero che porta frutti con seme: tutto questo sarà il vostro cibo."
+        },
+        "de": {
+          "lit": "Und Gott sprach: Sehet da, ich habe euch gegeben allerlei Kraut, das Samen bringt, auf der ganzen Erde, und allerlei fruchtbare Bäume, die Samen bringen, zu eurer Speise;",
+          "dyn": "Dann sprach Gott: »Seht, ich gebe euch alle samentragenden Pflanzen auf der ganzen Erde und alle Bäume mit samentragenden Früchten: Sie sollen euch zur Nahrung dienen."
+        }
+      }
+    },
+    {
+      "v": 30,
+      "en": "And to every beast of the earth, and to every fowl of the air, and to every thing that creepeth upon the earth, wherein there is life, I have given every green herb for meat: and it was so.",
+      "breakAfter": false,
+      "refs": [],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "And to every wild animal of the earth, every bird of the sky, and every creature that moves along the ground—everything that has the breath of life—I have given every green plant for food.' And so it happened."
+        },
+        "es": {
+          "lit": "Y a toda bestia de la tierra, y a todas las aves de los cielos, y a todo lo que se arrastra sobre la tierra, en que hay vida, toda planta verde les será para comer. Y fue así.",
+          "dyn": "Y a todo animal silvestre de la tierra, a toda ave del cielo y a todo ser que se arrastra sobre la tierra y tiene aliento de vida, les doy toda planta verde como alimento». Y así sucedió."
+        },
+        "pt": {
+          "lit": "E a todo animal da terra, e a toda ave dos céus, e a todo réptil da terra, em que há alma vivente, toda erva verde será para mantimento; e assim foi.",
+          "dyn": "E a todo animal selvagem da terra, a toda ave do céu e a todo ser que rasteja sobre a terra e tem fôlego de vida, dou toda planta verde por alimento». E assim aconteceu."
+        },
+        "fr": {
+          "lit": "Et à tout animal de la terre, à tout oiseau du ciel, et à tout ce qui se meut sur la terre, ayant en soi un souffle de vie, je donne toute herbe verte pour nourriture. Et cela fut ainsi.",
+          "dyn": "Et à tout animal sauvage de la terre, à tout oiseau du ciel et à tout être qui rampe sur le sol et possède un souffle de vie, je donne toute plante verte pour nourriture. » Et il en fut ainsi."
+        },
+        "it": {
+          "lit": "E a ogni animale della terra, a ogni uccello del cielo e a tutto ciò che striscia sulla terra, in cui è alito di vita, io do ogni erba verde per nutrimento. E così fu.",
+          "dyn": "E a ogni animale selvatico della terra, a ogni uccello del cielo e a ogni creatura che striscia sul suolo e ha soffio di vita, do ogni pianta verde come cibo». E così avvenne."
+        },
+        "de": {
+          "lit": "und allem Getier auf Erden und allen Vögeln unter dem Himmel und allem Gewürm, das auf Erden lebt, habe ich allerlei grünes Kraut zur Nahrung gegeben. Und es geschah so.",
+          "dyn": "Und allen wilden Tieren der Erde, allen Vögeln des Himmels und allem, was auf der Erde kriecht und Lebensatem hat, gebe ich alle grünen Pflanzen zur Nahrung.« Und so geschah es."
+        }
+      }
+    },
+    {
+      "v": 31,
+      "en": "And God saw every thing that he had made, and, behold, it was very good. And the evening and the morning were the sixth day.",
+      "breakAfter": true,
+      "refs": [],
+      "inlineRefs": [],
+      "translations": {
+        "en": {
+          "dyn": "Then God looked at everything he had made, and indeed, it was very good. Evening passed and morning came—the sixth day."
+        },
+        "es": {
+          "lit": "Y vio Dios todo lo que había hecho, y he aquí que era bueno en gran manera. Y fue la tarde y la mañana el día sexto.",
+          "dyn": "Entonces Dios contempló todo lo que había creado, y vio que era extraordinariamente bueno. Pasó la tarde y llegó la mañana: el sexto día."
+        },
+        "pt": {
+          "lit": "E viu Deus tudo quanto tinha feito, e eis que era muito bom; e foi a tarde e a manhã, o dia sexto.",
+          "dyn": "Então Deus olhou para tudo o que havia criado, e viu que era muito bom. Passou a tarde e veio a manhã: o sexto dia."
+        },
+        "fr": {
+          "lit": "Dieu vit tout ce qu'il avait fait et voici, cela était très bon. Ainsi, il y eut un soir, et il y eut un matin : ce fut le sixième jour.",
+          "dyn": "Dieu contempla alors tout ce qu'il avait fait, et voici, c'était très bon. Il y eut un soir puis un matin : ce fut le sixième jour."
+        },
+        "it": {
+          "lit": "E Dio vide tutto quello che aveva fatto, ed ecco, era molto buono. E fu sera e fu mattina: sesto giorno.",
+          "dyn": "Allora Dio guardò tutto ciò che aveva creato, ed ecco, era davvero molto buono. Passò la sera e venne il mattino: il sesto giorno."
+        },
+        "de": {
+          "lit": "Und Gott sah an alles, was er gemacht hatte, und siehe, es war sehr gut. Da ward aus Abend und Morgen der sechste Tag.",
+          "dyn": "Da blickte Gott auf alles, was er geschaffen hatte, und siehe, es war sehr gut. Es wurde Abend und wieder Morgen: der sechste Tag."
+        }
+      }
+    }
+  ]
+}

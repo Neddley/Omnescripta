@@ -308,6 +308,20 @@
   },
   "chapters": [
     {
+      "volume": "ot",
+      "book_id": "gen",
+      "chapter": 1,
+      "path": "data/ot/gen-1.json",
+      "titles": {
+        "en": "God creates the heavens and the earth, light, sky, land, seas, plants, luminaries, living creatures, and humankind",
+        "es": "Dios crea los cielos y la tierra, la luz, el firmamento, los mares, las plantas, las lumbreras, los seres vivos y la humanidad",
+        "pt": "Deus cria os céus e a terra, a luz, o firmamento, os mares, as plantas, os luzeiros, os seres vivos e a humanidade",
+        "fr": "Dieu crée les cieux et la terre, la lumière, l'étendue, les mers, les plantes, les luminaires, les êtres vivants et l'humanité",
+        "it": "Dio crea i cieli e la terra, la luce, il firmamento, i mari, le piante, i luminari, gli esseri viventi e l'umanità",
+        "de": "Gott erschafft Himmel und Erde, Licht, Himmelsgewölbe, Meere, Pflanzen, Leuchten, Lebewesen und den Menschen"
+      }
+    },
+    {
       "volume": "bom",
       "book_id": "titlepage",
       "chapter": 1,
