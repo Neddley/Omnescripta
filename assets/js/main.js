@@ -216,18 +216,25 @@ async function openAndRenderCurrentChapter(highlightVerseNum = null) {
 }
 
 async function navigateChapter(delta) {
-  const idx = store.manifestChapters.findIndex(
+  const currentVol = store.bookVolumes[state.bookId] || state.activeVolumeFilter || "bom";
+  const volChapters = store.manifestChapters.filter(
+    c => (c.volume || store.bookVolumes[c.book_id] || "bom") === currentVol
+  );
+  const idx = volChapters.findIndex(
     c => c.book_id === state.bookId && Number(c.chapter) === Number(state.chapter)
   );
   if (idx === -1) return;
   const nextIdx = idx + delta;
-  if (nextIdx < 0 || nextIdx >= store.manifestChapters.length) return;
+  if (nextIdx < 0 || nextIdx >= volChapters.length) {
+    showToast(t("volumeBoundaryNotice") || "No hay más capítulos cargados en este volumen.");
+    return;
+  }
 
   ui.stopAudioPlayback(true);
-  const target = store.manifestChapters[nextIdx];
+  const target = volChapters[nextIdx];
   state.bookId = target.book_id;
   state.chapter = Number(target.chapter);
-  state.activeVolumeFilter = target.volume || store.bookVolumes[target.book_id] || "bom";
+  state.activeVolumeFilter = currentVol;
   savePreferences();
   ui.buildVolumeDropdown();
   ui.buildBookDropdown();
@@ -283,6 +290,8 @@ async function jumpToReference(refStr) {
   closeRefsModal();
   closeConcIndex();
   closeGlobalSearch();
+  state.activeView = "reader";
+  ui.renderHomeView();
   state.bookId = parsed.bookId;
   state.chapter = parsed.chapter;
   state.activeVolumeFilter = targetEntry.volume || store.bookVolumes[parsed.bookId] || "bom";
@@ -313,7 +322,7 @@ function initSwipeNavigation() {
     const dx = e.changedTouches[0].clientX - startX;
     const dy = e.changedTouches[0].clientY - startY;
 
-    if (Math.abs(dx) > 65 && Math.abs(dx) > Math.abs(dy) * 1.6) {
+    if (state.activeView !== "home" && Math.abs(dx) > 65 && Math.abs(dx) > Math.abs(dy) * 1.6) {
       navigateChapter(dx > 0 ? -1 : 1);
     }
   }, { passive: true });
@@ -380,8 +389,8 @@ function initKeyboardNavigation() {
       ui.openModalOverlay(document.getElementById("global-search-overlay"));
       return;
     }
-    if (e.key === "ArrowLeft") navigateChapter(-1);
-    if (e.key === "ArrowRight") navigateChapter(1);
+    if (state.activeView !== "home" && e.key === "ArrowLeft") navigateChapter(-1);
+    if (state.activeView !== "home" && e.key === "ArrowRight") navigateChapter(1);
   });
 }
 
@@ -393,8 +402,100 @@ function bindEvents() {
     ui.updateStaticTranslations();
     ui.buildBookDropdown();
     ui.buildChapterDropdown();
-    ui.renderVerses();
+    if (state.activeView === "home") {
+      ui.renderHomeView();
+    } else {
+      ui.renderVerses();
+    }
   });
+
+
+  const enterHomeView = () => {
+    ui.stopAudioPlayback(true);
+    state.activeView = "home";
+    syncUrlHash();
+    ui.renderHomeView();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
+  const enterReaderView = async (bookId, chapterNum, verseNum = null) => {
+    ui.stopAudioPlayback(true);
+    state.activeView = "reader";
+    state.bookId = bookId;
+    state.chapter = Number(chapterNum);
+    state.activeVolumeFilter = store.bookVolumes[bookId] || "bom";
+    savePreferences();
+    ui.renderHomeView();
+    ui.buildVolumeDropdown();
+    ui.buildBookDropdown();
+    ui.buildChapterDropdown();
+    await openAndRenderCurrentChapter(verseNum);
+    if (!verseNum) window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
+  const btnBrandHome = document.getElementById("btnBrandHome");
+  const btnToggleHome = document.getElementById("btnToggleHome");
+  if (btnBrandHome) btnBrandHome.addEventListener("click", enterHomeView);
+  if (btnToggleHome) {
+    btnToggleHome.addEventListener("click", async () => {
+      if (state.activeView === "home") {
+        await enterReaderView(state.bookId, state.chapter);
+      } else {
+        enterHomeView();
+      }
+    });
+  }
+
+  const homeVolSel = document.getElementById("homeVolumeSelect");
+  const homeBookSel = document.getElementById("homeBookSelect");
+  const homeChapSel = document.getElementById("homeChapterSelect");
+  if (homeVolSel) {
+    homeVolSel.addEventListener("change", () => {
+      ui.syncHomeDropdowns(homeVolSel.value, null, null);
+    });
+  }
+  if (homeBookSel) {
+    homeBookSel.addEventListener("change", () => {
+      ui.syncHomeDropdowns(homeVolSel ? homeVolSel.value : null, homeBookSel.value, null);
+    });
+  }
+  const btnHomeStart = document.getElementById("btnHomeStartReading");
+  if (btnHomeStart) {
+    btnHomeStart.addEventListener("click", async () => {
+      const bId = homeBookSel ? homeBookSel.value : state.bookId;
+      const chN = homeChapSel ? Number(homeChapSel.value) : state.chapter;
+      await enterReaderView(bId, chN);
+    });
+  }
+
+  const btnHomeResume = document.getElementById("btnHomeResume");
+  if (btnHomeResume) {
+    btnHomeResume.addEventListener("click", () => {
+      const spot = studyLog.lastSpot || initialResumeSpot;
+      if (!spot) return;
+      const targetRef = spot.includes(":") ? spot : `${spot}:1`;
+      clearInitialResumeSpot();
+      jumpToReference(targetRef);
+    });
+  }
+
+  const homeViewEl = document.getElementById("homeViewContainer");
+  if (homeViewEl) {
+    homeViewEl.addEventListener("click", async e => {
+      const volBtn = e.target.closest("[data-home-open-vol]");
+      if (volBtn) {
+        await enterReaderView(
+          volBtn.getAttribute("data-home-open-book"),
+          Number(volBtn.getAttribute("data-home-open-chap"))
+        );
+        return;
+      }
+      const newsJump = e.target.closest("[data-home-news-jump]");
+      if (newsJump) {
+        jumpToReference(newsJump.getAttribute("data-home-news-jump"));
+      }
+    });
+  }
 
   document.getElementById("volumeSelector").addEventListener("change", async e => {
     ui.stopAudioPlayback(true);
@@ -738,6 +839,8 @@ function bindEvents() {
     const btn = e.target.closest("[data-map-book]");
     if (!btn) return;
     ui.stopAudioPlayback(true);
+    state.activeView = "reader";
+    ui.renderHomeView();
     state.bookId = btn.getAttribute("data-map-book");
     state.chapter = Number(btn.getAttribute("data-map-chapter"));
     state.activeVolumeFilter = store.bookVolumes[state.bookId] || "bom";
@@ -806,7 +909,15 @@ function bindEvents() {
   });
 
   window.addEventListener("hashchange", async () => {
+    const rawHash = (window.location.hash || "").replace(/^#/, "").trim();
+    if (rawHash === "home") {
+      state.activeView = "home";
+      ui.renderHomeView();
+      return;
+    }
     const vNum = applyUrlHashIfPresent();
+    state.activeView = "reader";
+    ui.renderHomeView();
     ui.buildVolumeDropdown();
     ui.buildBookDropdown();
     ui.buildChapterDropdown();
@@ -860,15 +971,21 @@ async function initApp() {
       state.chapter = Number(last.chapter);
     }
     state.activeVolumeFilter = store.bookVolumes[state.bookId] || "bom";
-    const hashVerseNum = applyUrlHashIfPresent();
+    const rawHash = (window.location.hash || "").replace(/^#/, "").trim();
+    const hasPassageHash = Boolean(rawHash && rawHash !== "home");
+    const hashVerseNum = hasPassageHash ? applyUrlHashIfPresent() : null;
+    state.activeView = hasPassageHash ? "reader" : "home";
     ui.updateStaticTranslations();
     ui.buildVolumeDropdown();
     ui.buildBookDropdown();
     ui.buildChapterDropdown();
     ui.updateDrawerBadge();
-    await openAndRenderCurrentChapter(hashVerseNum);
-    ui.updateResumeReadingBanner();
-    ui.updateReadingProgressAndFooter();
+    ui.renderHomeView();
+    if (state.activeView === "reader") {
+      await openAndRenderCurrentChapter(hashVerseNum);
+      ui.updateResumeReadingBanner();
+      ui.updateReadingProgressAndFooter();
+    }
   } catch (err) {
     console.error("Error inicializando Omnescripta:", err);
     ui.updateStaticTranslations();

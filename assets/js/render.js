@@ -371,6 +371,15 @@ export function createRenderer(deps) {
     setText("ui-conc-modal-sub", "concModalSub");
     setText("refsModalTitle", "refsModalTitle");
     setText("refsModalSubtitle", "refsModalSub");
+    setText("ui-home-btn", "homeBtn");
+    setText("ui-home-kicker", "homeKicker");
+    setText("ui-home-hero-title", "homeHeroTitle");
+    setText("ui-home-hero-sub", "homeHeroSub");
+    setText("ui-home-resume-btn", "homeResumeBtn");
+    setText("ui-home-picker-title", "homePickerTitle");
+    setText("ui-home-open-btn", "homeOpenBtn");
+    setText("ui-home-volumes-title", "homeVolumesTitle");
+    setText("ui-home-news-label", "homeNewsLabel");
 
     const gsInput = document.getElementById("globalSearchInput");
     if (gsInput) gsInput.placeholder = t("searchPlaceholder");
@@ -1309,7 +1318,182 @@ export function createRenderer(deps) {
     }).join("");
   }
 
+
+  function syncHomeDropdowns(selectedVol = null, selectedBook = null, selectedChap = null) {
+    const volSel = document.getElementById("homeVolumeSelect");
+    const bookSel = document.getElementById("homeBookSelect");
+    const chapSel = document.getElementById("homeChapterSelect");
+    const openBtn = document.getElementById("btnHomeStartReading");
+    if (!volSel || !bookSel || !chapSel) return;
+
+    const loadedVols = new Set(
+      store.manifestChapters.map(c => c.volume || store.bookVolumes[c.book_id] || "bom")
+    );
+    const activeVol = selectedVol || (loadedVols.has(state.activeVolumeFilter) ? state.activeVolumeFilter : (store.manifestChapters[0]?.volume || "bom"));
+
+    volSel.innerHTML = store.volumeKeys.map(vk => {
+      const count = store.manifestChapters.filter(c => (c.volume || store.bookVolumes[c.book_id] || "bom") === vk).length;
+      const suffix = count > 0 ? ` (${count})` : ` (${t("homeComingSoon")})`;
+      return `<option value="${vk}" ${vk === activeVol ? "selected" : ""} ${count === 0 ? "disabled" : ""}>${escapeHtml(getVolumeLabel(vk))}${escapeHtml(suffix)}</option>`;
+    }).join("");
+
+    const booksInVol = [];
+    const seenBooks = new Set();
+    store.manifestChapters.forEach(c => {
+      const v = c.volume || store.bookVolumes[c.book_id] || "bom";
+      if (v === activeVol && !seenBooks.has(c.book_id)) {
+        seenBooks.add(c.book_id);
+        booksInVol.push(c.book_id);
+      }
+    });
+
+    const activeBook = (selectedBook && booksInVol.includes(selectedBook))
+      ? selectedBook
+      : (booksInVol.includes(state.bookId) ? state.bookId : (booksInVol[0] || ""));
+
+    bookSel.innerHTML = booksInVol.map(bId =>
+      `<option value="${bId}" ${bId === activeBook ? "selected" : ""}>${escapeHtml(getBookName(bId))}</option>`
+    ).join("");
+
+    const chapsInBook = store.manifestChapters.filter(c => c.book_id === activeBook);
+    const activeChap = (selectedChap !== null && chapsInBook.some(c => Number(c.chapter) === Number(selectedChap)))
+      ? Number(selectedChap)
+      : (chapsInBook.some(c => Number(c.chapter) === Number(state.chapter)) ? Number(state.chapter) : Number(chapsInBook[0]?.chapter ?? 1));
+
+    chapSel.innerHTML = chapsInBook.map(c => {
+      const chNum = Number(c.chapter);
+      const titleObj = c.titles || {};
+      const chTitle = titleObj[state.lang] || titleObj.en || "";
+      const shortTitle = chTitle.length > 52 ? `${chTitle.slice(0, 49)}…` : chTitle;
+      const lbl = shortTitle ? `${getChapterLabel(activeBook, chNum)} — ${shortTitle}` : getChapterLabel(activeBook, chNum);
+      return `<option value="${chNum}" ${chNum === activeChap ? "selected" : ""}>${escapeHtml(lbl)}</option>`;
+    }).join("");
+
+    if (openBtn) openBtn.disabled = chapsInBook.length === 0;
+  }
+
+  function renderHomeView() {
+    const homeSec = document.getElementById("homeViewContainer");
+    const readerSec = document.getElementById("readerViewContainer");
+    const navRow = document.getElementById("navSelectorsRow");
+    const prevArrow = document.getElementById("desktopPrevBtn");
+    const nextArrow = document.getElementById("desktopNextBtn");
+    const homeBtn = document.getElementById("btnToggleHome");
+    const isHome = state.activeView === "home";
+
+    if (homeSec) homeSec.classList.toggle("hidden", !isHome);
+    if (readerSec) readerSec.classList.toggle("hidden", isHome);
+    if (navRow) navRow.classList.toggle("hidden", isHome);
+    if (prevArrow) prevArrow.style.display = isHome ? "none" : "";
+    if (nextArrow) nextArrow.style.display = isHome ? "none" : "";
+    if (homeBtn) {
+      homeBtn.style.backgroundColor = isHome ? "var(--accent)" : "";
+      homeBtn.style.color = isHome ? "#ffffff" : "";
+    }
+
+    if (!isHome) return;
+
+    // 1. Continue reading CTA
+    const resumeSpot = studyLog.lastSpot || getInitialResumeSpot();
+    const resumeCard = document.getElementById("homeResumeCard");
+    const resumeLbl = document.getElementById("homeResumeTargetLabel");
+    if (resumeCard && resumeLbl) {
+      if (resumeSpot) {
+        resumeLbl.textContent = formatRefId(resumeSpot);
+        resumeCard.classList.remove("hidden");
+      } else {
+        resumeCard.classList.add("hidden");
+      }
+    }
+
+    // 2. Quick Selector
+    syncHomeDropdowns();
+
+    // 3. Volume cards
+    const grid = document.getElementById("homeVolumesGrid");
+    const globalBadge = document.getElementById("homeGlobalCoverageBadge");
+    if (globalBadge) {
+      globalBadge.textContent = t("homeTotalChaptersBadge").replace("{n}", String(store.manifestChapters.length));
+    }
+    if (grid) {
+      grid.innerHTML = store.volumeKeys.map(vk => {
+        const chaps = store.manifestChapters.filter(c => (c.volume || store.bookVolumes[c.book_id] || "bom") === vk);
+        const count = chaps.length;
+        const readCount = chaps.filter(c => studyLog.readChapters.includes(`${c.book_id}-${c.chapter}`)).length;
+        const booksList = Array.from(new Set(chaps.map(c => getBookName(c.book_id)))).join(" • ");
+        const firstEntry = chaps[0];
+
+        if (count === 0) {
+          return `
+            <div class="rounded-2xl p-4 subtle-box opacity-60 flex flex-col justify-between gap-3">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-1">
+                  <h4 class="font-bold text-sm">${escapeHtml(getVolumeLabel(vk))}</h4>
+                  <span class="text-[10px] font-semibold px-2 py-0.5 rounded-full subtle-box">${escapeHtml(t("homeComingSoon"))}</span>
+                </div>
+                <p class="text-xs opacity-75">${escapeHtml(t("homeChaptersLoaded").replace("{n}", "0"))}</p>
+              </div>
+            </div>
+          `;
+        }
+
+        return `
+          <div class="rounded-2xl p-4 subtle-box hover:border-blue-500/60 transition flex flex-col justify-between gap-3 shadow-2xs">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-1">
+                <h4 class="font-bold text-sm sm:text-base">${escapeHtml(getVolumeLabel(vk))}</h4>
+                <span class="text-[11px] font-semibold px-2 py-0.5 rounded-full" style="background-color: var(--accent-soft); color: var(--accent-soft-text);">
+                  ${escapeHtml(t("homeChaptersLoaded").replace("{n}", String(count)))}
+                </span>
+              </div>
+              <p class="text-xs opacity-80 line-clamp-2 mt-1">${escapeHtml(booksList)}</p>
+              ${readCount > 0 ? `<p class="text-[11px] font-medium text-emerald-600 dark:text-emerald-400 mt-1.5">✓ ${escapeHtml(t("readProgressRatio").replace("{read}", String(readCount)).replace("{total}", String(count)))}</p>` : ""}
+            </div>
+            <div class="pt-1 flex items-center justify-between gap-2">
+              <button type="button" data-home-open-vol="${vk}" data-home-open-book="${firstEntry.book_id}" data-home-open-chap="${firstEntry.chapter}" class="min-h-[38px] px-3 py-1.5 rounded-xl text-xs font-semibold cursor-pointer hover:opacity-90 transition" style="background-color: var(--accent-soft); color: var(--accent-soft-text);">
+                ${escapeHtml(t("homeExploreVolBtn"))}
+              </button>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    // 4. Release notes
+    const verEl = document.getElementById("homeManifestVersion");
+    const notesList = document.getElementById("homeReleaseNotesList");
+    const notes = (store.manifest && Array.isArray(store.manifest.release_notes)) ? store.manifest.release_notes : [];
+    if (verEl && store.manifest) {
+      verEl.textContent = `v${store.manifest.version || "1.0.0"}`;
+    }
+    if (notesList) {
+      notesList.innerHTML = notes.map(item => {
+        const tag = (item.tag && (item.tag[state.lang] || item.tag.en)) || "";
+        const title = (item.title && (item.title[state.lang] || item.title.en)) || "";
+        const body = (item.body && (item.body[state.lang] || item.body.en)) || "";
+        const jumpBtn = item.jumpRef
+          ? `<button type="button" data-home-news-jump="${escapeHtml(item.jumpRef)}" class="mt-2.5 inline-flex items-center gap-1 text-xs font-semibold cursor-pointer hover:underline" style="color: var(--accent);">${escapeHtml(t("goToVerse"))}</button>`
+          : "";
+        return `
+          <article class="rounded-xl p-3.5 border border-slate-200/70 dark:border-slate-700/70 bg-white/50 dark:bg-slate-900/40 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-1">
+                <span class="text-[11px] font-mono opacity-70">${escapeHtml(item.version || "")}</span>
+                ${tag ? `<span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded-full" style="background-color: var(--accent-soft); color: var(--accent-soft-text);">${escapeHtml(tag)}</span>` : ""}
+              </div>
+              <h4 class="text-xs sm:text-sm font-bold leading-snug">${escapeHtml(title)}</h4>
+              <p class="text-xs opacity-80 mt-1 leading-relaxed">${escapeHtml(body)}</p>
+            </div>
+            ${jumpBtn}
+          </article>
+        `;
+      }).join("");
+    }
+  }
+
   return {
+    syncHomeDropdowns,
+    renderHomeView,
     applyTheme,
     applyFontSize,
     applyDensity,
