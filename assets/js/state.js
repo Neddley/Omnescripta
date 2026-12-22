@@ -23,7 +23,8 @@ export const state = {
   density: "comfortable",
   ttsRate: 1,
   activeVolumeFilter: "bom",
-  bmModalTab: "saved"
+  bmModalTab: "saved",
+  activeView: "home"
 };
 
 export const studyLog = {
@@ -107,6 +108,14 @@ export function saveStudyLog(onBadgeUpdate) {
 }
 
 export function syncUrlHash(vNum = null, onBadgeUpdate = null) {
+  if (state.activeView === "home") {
+    try {
+      if (window.location.hash && window.location.hash !== "#home") {
+        history.replaceState(null, "", "#home");
+      }
+    } catch (e) {}
+    return;
+  }
   const spot = vNum ? `${state.bookId}-${state.chapter}:${vNum}` : `${state.bookId}-${state.chapter}`;
   if (studyLog.lastSpot !== spot) {
     studyLog.lastSpot = spot;

@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "default_volume": "bom",
   "default_book": "1nephi",
   "default_chapter": 2,
@@ -516,6 +516,64 @@
         "it": "Lehi profetizza la cattività e il ritorno dei Giudei, il Messia, Giovanni Battista e la dispersione e il raduno di Israele",
         "de": "Lehi prophezeit Gefangenschaft und Rückkehr der Juden, den Messias, Johannes den Täufer sowie Zerstreuung und Sammlung Israels"
       }
+    }
+  ],
+  "release_notes": [
+    {
+      "version": "v1.1 • 2026-12",
+      "tag": {
+        "en": "New",
+        "es": "Nuevo",
+        "pt": "Novo",
+        "fr": "Nouveau",
+        "it": "Novità",
+        "de": "Neu"
+      },
+      "title": {
+        "en": "Home Hub & Genesis 1 (Old Testament) added",
+        "es": "Portada de inicio y Génesis 1 (Antiguo Testamento)",
+        "pt": "Página inicial e Gênesis 1 (Antigo Testamento)",
+        "fr": "Page d'accueil et Genèse 1 (Ancien Testament)",
+        "it": "Pagina iniziale e Genesi 1 (Antico Testamento)",
+        "de": "Startseite und Genesis 1 (Altes Testament)"
+      },
+      "body": {
+        "en": "Added a clean Home view to choose volume, book, and chapter directly, resume reading, and inspect coverage. Genesis 1 (31 verses) is now live with full literal and dynamic translations in 5 languages, notes, and cross-references.",
+        "es": "Se incorporó una portada de inicio para elegir volumen, libro y capítulo, retomar la lectura y ver el estado de cobertura. Además, ya está disponible Génesis 1 (31 versículos) con traducción literal y dinámica en 5 idiomas, notas y referencias cruzadas.",
+        "pt": "Adicionada uma página inicial para escolher volume, livro e capítulo, retomar a leitura e acompanhar a cobertura. Gênesis 1 (31 versículos) já está disponível com tradução literal e dinâmica em 5 idiomas, notas e referências cruzadas.",
+        "fr": "Ajout d'une page d'accueil pour choisir volume, livre et chapitre, reprendre la lecture et suivre l'avancement. Genèse 1 (31 versets) est désormais disponible avec traduction littérale et dynamique en 5 langues, notes et renvois.",
+        "it": "Aggiunta una pagina iniziale per scegliere volume, libro e capitolo, riprendere la lettura e monitorare la copertura. Genesi 1 (31 versetti) è ora disponibile con traduzione letterale e dinamica in 5 lingue, note e riferimenti incrociati.",
+        "de": "Neue Startseite zum direkten Auswählen von Band, Buch und Kapitel, zum Weiterlesen und zur Fortschrittsübersicht. Zudem ist Genesis 1 (31 Verse) mit wörtlicher und dynamischer Übersetzung in 5 Sprachen, Anmerkungen und Querverweisen verfügbar."
+      },
+      "jumpRef": "gen-1:1"
+    },
+    {
+      "version": "v1.0 • 2026-12",
+      "tag": {
+        "en": "Update",
+        "es": "Actualización",
+        "pt": "Atualização",
+        "fr": "Mise à jour",
+        "it": "Aggiornamento",
+        "de": "Update"
+      },
+      "title": {
+        "en": "1 Nephi 3 & 4 completed in all 5 languages",
+        "es": "1 Nefi 3 y 4 completos en los 5 idiomas",
+        "pt": "1 Néfi 3 e 4 completos nos 5 idiomas",
+        "fr": "1 Néphi 3 et 4 complets dans les 5 langues",
+        "it": "1 Nefi 3 e 4 completi nelle 5 lingue",
+        "de": "1 Nephi 3 und 4 in allen 5 Sprachen vervollständigt"
+      },
+      "body": {
+        "en": "Completed full literal and dynamic translations (ES, PT, FR, IT, DE), inline concordances, and historical/literary context cards for 1 Nephi 3–4, plus strict volume boundary navigation.",
+        "es": "Se completaron las traducciones literales y dinámicas en ES, PT, FR, IT y DE, concordancias inline y fichas de contexto histórico-literario para 1 Nefi 3 y 4, junto con navegación acotada por volumen.",
+        "pt": "Concluídas as traduções literais e dinâmicas em ES, PT, FR, IT e DE, concordâncias inline e contexto histórico-literário para 1 Néfi 3 e 4, além da navegação restrita por volume.",
+        "fr": "Traductions littérales et dynamiques achevées en ES, PT, FR, IT et DE, concordances intégrées et contexte historique et littéraire pour 1 Néphi 3 et 4, avec navigation limitée au volume actif.",
+        "it": "Completate le traduzioni letterali e dinamiche in ES, PT, FR, IT e DE, concordanze inline e contesto storico-letterario per 1 Nefi 3 e 4, con navigazione delimitata al singolo volume.",
+        "de": "Vollständige wörtliche und dynamische Übersetzungen in ES, PT, FR, IT und DE, Inline-Konkordanzen sowie historisch-literarischer Kontext für 1 Nephi 3 und 4 samt bandgebundener Navigation."
+      },
+      "jumpRef": "1nephi-4:1"
     }
   ]
 }

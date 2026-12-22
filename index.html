@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="./assets/img/favicon.svg" />
   <title>Omnescripta — Todas las Escrituras, en lenguaje moderno</title>
-  <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
@@ -24,9 +24,10 @@
     <div class="max-w-7xl mx-auto">
       <!-- Fila 1: Marca, Concordancias, Idioma y Botón Desplegable Móvil -->
       <div class="flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
-        <div class="flex items-center gap-2.5 min-w-0 flex-1">
+        <div class="flex items-center gap-2 min-w-0 flex-1">
+          <button id="btnBrandHome" type="button" class="flex items-center gap-2.5 min-w-0 text-left cursor-pointer hover:opacity-90 transition rounded-xl focus:outline-none" title="Inicio — Omnescripta" aria-label="Ir al inicio">
           <!-- Logo Liahona (esfera de bronce de curiosa hechura con husos) -->
-          <span class="inline-flex items-center justify-center w-9 h-9 rounded-xl shadow-sm shrink-0 border border-amber-500/40 bg-gradient-to-br from-amber-50 via-amber-100 to-amber-200 dark:from-slate-800 dark:via-slate-800 dark:to-amber-950/60" title="Omnescripta — Liahona" role="img" aria-label="Logo Liahona">
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded-xl shadow-sm shrink-0 border border-amber-500/40 bg-gradient-to-br from-amber-50 via-amber-100 to-amber-200 dark:from-slate-800 dark:via-slate-800 dark:to-amber-950/60" aria-hidden="true">
             <svg viewBox="0 0 64 64" class="w-7 h-7" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
               <defs>
                 <radialGradient id="liahonaBrass" cx="35%" cy="30%" r="70%">
@@ -67,6 +68,11 @@
             <h1 id="ui-app-title" class="text-sm sm:text-base font-bold tracking-tight truncate">Omnescripta</h1>
             <p id="ui-app-subtitle" class="text-xs opacity-75 truncate">Todas las Escrituras, en lenguaje moderno</p>
           </div>
+          </button>
+          <button id="btnToggleHome" type="button" class="min-h-[38px] px-2.5 py-1.5 rounded-lg text-xs font-semibold subtle-box hover:opacity-90 flex items-center gap-1.5 shrink-0 cursor-pointer transition" aria-label="Inicio">
+            <span aria-hidden="true">⌂</span>
+            <span id="ui-home-btn">Inicio</span>
+          </button>
         </div>
 
         <div class="flex items-center justify-end gap-1.5 sm:gap-2 shrink-0 max-w-full">
@@ -216,8 +222,66 @@
   <button id="desktopPrevBtn" type="button" class="desktop-nav-arrow desktop-nav-left" aria-label="Anterior">‹</button>
   <button id="desktopNextBtn" type="button" class="desktop-nav-arrow desktop-nav-right" aria-label="Siguiente">›</button>
 
-  <!-- Área Principal de Lectura (con soporte de gestos táctiles en móvil/tablet) -->
+  <!-- Área Principal (Vista Inicio + Vista Lector con gestos táctiles en móvil/tablet) -->
   <main id="readerTouchArea" class="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-6 lg:px-16 py-5">
+    <!-- Vista Portada / Hub de Volúmenes y Novedades -->
+    <section id="homeViewContainer" class="hidden max-w-5xl mx-auto space-y-6 pb-4" aria-label="Portada de estudio">
+      <!-- Hero compacto -->
+      <div class="rounded-2xl p-5 sm:p-7 border border-amber-500/25 shadow-xs" style="background: linear-gradient(135deg, var(--card-bg) 0%, var(--accent-soft) 100%);">
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+          <div class="space-y-1.5 max-w-2xl">
+            <span id="ui-home-kicker" class="inline-block text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full" style="background-color: var(--accent-soft); color: var(--accent-soft-text);">Estudio comparativo gratuito</span>
+            <h2 id="ui-home-hero-title" class="text-xl sm:text-3xl font-extrabold tracking-tight">Explora las Escrituras en lenguaje claro y comparativo</h2>
+            <p id="ui-home-hero-sub" class="text-xs sm:text-sm opacity-85 leading-relaxed">Compara el texto original en inglés junto con traducciones literales y dinámicas en 6 idiomas, notas lingüísticas, glosario y concordancias temáticas.</p>
+          </div>
+          <div id="homeResumeCard" class="hidden shrink-0">
+            <button id="btnHomeResume" type="button" class="w-full md:w-auto min-h-[46px] px-4 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs sm:text-sm font-semibold shadow-sm flex items-center justify-center gap-2 cursor-pointer transition">
+              <span aria-hidden="true">↪</span>
+              <span id="ui-home-resume-btn">Continuar leyendo</span>
+              <span id="homeResumeTargetLabel" class="font-bold underline decoration-white/60"></span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Selector rápido Volumen -> Libro -> Capítulo -->
+        <div class="mt-5 pt-4 border-t border-slate-300/40 dark:border-slate-700/50">
+          <p id="ui-home-picker-title" class="text-xs font-bold uppercase tracking-wider opacity-75 mb-2.5">Selección directa de lectura</p>
+          <div class="grid grid-cols-1 sm:grid-cols-4 gap-2.5">
+            <select id="homeVolumeSelect" aria-label="Seleccionar volumen" class="custom-select min-h-[44px] rounded-xl px-3 py-2 text-xs sm:text-sm font-semibold w-full cursor-pointer"></select>
+            <select id="homeBookSelect" aria-label="Seleccionar libro" class="custom-select min-h-[44px] rounded-xl px-3 py-2 text-xs sm:text-sm font-medium w-full cursor-pointer"></select>
+            <select id="homeChapterSelect" aria-label="Seleccionar capítulo" class="custom-select min-h-[44px] rounded-xl px-3 py-2 text-xs sm:text-sm font-medium w-full cursor-pointer"></select>
+            <button id="btnHomeStartReading" type="button" class="min-h-[44px] px-4 py-2 rounded-xl font-bold text-xs sm:text-sm text-white bg-blue-600 hover:bg-blue-700 shadow-xs flex items-center justify-center gap-1.5 cursor-pointer transition">
+              <span id="ui-home-open-btn">Abrir capítulo</span>
+              <span aria-hidden="true">→</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tarjetas de Volúmenes Canónicos -->
+      <div>
+        <div class="flex items-center justify-between mb-3">
+          <h3 id="ui-home-volumes-title" class="text-sm sm:text-base font-bold tracking-tight">Obras y volúmenes</h3>
+          <span id="homeGlobalCoverageBadge" class="text-xs font-medium opacity-75"></span>
+        </div>
+        <div id="homeVolumesGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3"></div>
+      </div>
+
+      <!-- Novedades y Registro de Entregas -->
+      <div class="rounded-2xl p-4 sm:p-5 subtle-box">
+        <div class="flex items-center justify-between mb-3">
+          <h3 id="ui-home-news-title" class="text-sm sm:text-base font-bold tracking-tight flex items-center gap-2">
+            <span aria-hidden="true">✦</span>
+            <span id="ui-home-news-label">Novedades y actualizaciones</span>
+          </h3>
+          <span id="homeManifestVersion" class="text-[11px] font-semibold px-2 py-0.5 rounded-full" style="background-color: var(--accent-soft); color: var(--accent-soft-text);"></span>
+        </div>
+        <div id="homeReleaseNotesList" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
+      </div>
+    </section>
+
+    <!-- Vista Lector de Capítulos -->
+    <div id="readerViewContainer">
     <!-- Encabezado del Capítulo Actual -->
     <div class="mb-5 text-center">
       <div id="resumeReadingWrap" class="mb-2.5 hidden flex justify-center">
@@ -323,6 +387,7 @@
         <span aria-hidden="true">→</span>
       </button>
     </nav>
+    </div>
   </main>
 
   <!-- Pie de Página -->
