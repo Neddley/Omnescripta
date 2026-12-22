@@ -33,7 +33,9 @@
         "1nephi-1:14",
         "1nephi-1:20",
         "1nephi-2:1",
-        "1nephi-2:19"
+        "1nephi-2:19",
+        "1nephi-3:7",
+        "1nephi-4:1"
       ]
     },
     {
@@ -51,7 +53,8 @@
         "1nephi-0:2",
         "1nephi-2:20",
         "1nephi-2:21",
-        "1nephi-2:22"
+        "1nephi-2:22",
+        "1nephi-4:14"
       ]
     },
     {
@@ -111,7 +114,10 @@
         "1nephi-1:17",
         "1nephi-2:16",
         "1nephi-2:19",
-        "1nephi-2:22"
+        "1nephi-2:22",
+        "1nephi-3:7",
+        "1nephi-4:6",
+        "1nephi-4:18"
       ]
     },
     {
@@ -130,7 +136,10 @@
         "1nephi-2:9",
         "1nephi-2:10",
         "1nephi-2:11",
-        "1nephi-2:18"
+        "1nephi-2:18",
+        "1nephi-3:28",
+        "1nephi-3:31",
+        "1nephi-4:4"
       ]
     },
     {
@@ -149,7 +158,11 @@
         "testimonies-1:2",
         "testimonies-2:2",
         "1nephi-1:2",
-        "1nephi-1:17"
+        "1nephi-1:17",
+        "1nephi-3:3",
+        "1nephi-3:19",
+        "1nephi-4:16",
+        "1nephi-4:24"
       ]
     },
     {
@@ -170,6 +183,27 @@
         "1nephi-2:5",
         "1nephi-2:6",
         "1nephi-2:8"
+      ]
+    },
+    {
+      "id": "laban-zoram",
+      "category": "people",
+      "terms": {
+        "en": "Laban and Zoram (custodian of the brass plates and covenant companion)",
+        "es": "Labán y Zoram (custodio de las planchas de bronce y compañero de convenio)",
+        "pt": "Labão e Zorã (guardião das placas de latão e companheiro de convênio)",
+        "fr": "Laban et Zoram (gardien des plaques d'airain et compagnon d'alliance)",
+        "it": "Labano e Zoram (custode delle tavole di ottone e compagno di alleanza)",
+        "de": "Laban und Zoram (Hüter der Messingplatten und Bundesgefährte)"
+      },
+      "refs": [
+        "1nephi-3:3",
+        "1nephi-3:13",
+        "1nephi-3:25",
+        "1nephi-4:8",
+        "1nephi-4:18",
+        "1nephi-4:20",
+        "1nephi-4:35"
       ]
     }
   ],
@@ -595,6 +629,74 @@
         "it": "Avvisato in sogno, Lehi lascia casa e beni verso il deserto. Emergono reazioni opposte tra Laman e Lemuele e il giovane Nefi.",
         "de": "Im Traum gewarnt, zieht Lehi mit seiner Familie in die Wildnis. Laman und Lemuel murren, während Nephi betet und persönliche Bestätigung erhält."
       }
+    },
+    "1nephi-3": {
+      "date": {
+        "en": "c. 597 BC",
+        "es": "h. 597 a. C.",
+        "pt": "c. 597 a.C.",
+        "fr": "v. 597 av. J.-C.",
+        "it": "c. 597 a.C.",
+        "de": "ca. 597 v. Chr."
+      },
+      "author": {
+        "en": "Nephi, son of Lehi",
+        "es": "Nefi, hijo de Lehi",
+        "pt": "Néfi, filho de Leí",
+        "fr": "Néphi, fils de Léhi",
+        "it": "Nefi, figlio di Lehi",
+        "de": "Nephi, Sohn Lehis"
+      },
+      "setting": {
+        "en": "From the Valley of Lemuel back to Jerusalem and a nearby rock cavity",
+        "es": "Desde el valle de Lemuel de regreso a Jerusalén y la cavidad de una peña cercana",
+        "pt": "Do vale de Lemuel de volta a Jerusalém e à cavidade de uma rocha próxima",
+        "fr": "De la vallée de Lémuel jusqu'à Jérusalem et au creux d'un rocher voisin",
+        "it": "Dalla valle di Lemuele fino a Gerusalemme e all'incavo di una roccia vicina",
+        "de": "Vom Tal Lemuel zurück nach Jerusalem und zu einer nahen Felshöhle"
+      },
+      "summary": {
+        "en": "Lehi sends his sons back to Jerusalem to obtain the plates of brass from Laban. After two failed attempts—first by lot and then by offering their family wealth—Laman and Lemuel beat Nephi with a rod until an angel intervenes and promises Laban will be delivered into their hands.",
+        "es": "Lehi envía a sus hijos de regreso a Jerusalén para obtener las planchas de bronce en poder de Labán. Tras fracasar dos intentos —primero echando suertes y luego ofreciendo las riquezas familiares—, Lamán y Lemuel golpean a Nefi con una vara hasta que un ángel interviene y promete que Labán será entregado en sus manos.",
+        "pt": "Leí envia seus filhos de volta a Jerusalém para obter as placas de latão de Labão. Após duas tentativas frustradas —primeiro por sorteio e depois oferecendo os bens da família—, Lamã e Lemuel espancam Néfi com uma vara até um anjo intervir e prometer que Labão será entregue em suas mãos.",
+        "fr": "Léhi renvoie ses fils à Jérusalem pour obtenir les plaques d'airain détenues par Laban. Après deux échecs — d'abord par tirage au sort, puis en offrant leurs richesses familiales —, Laman et Lémuel frappent Néphi d'une verge jusqu'à l'intervention d'un ange promettant que Laban leur sera livré.",
+        "it": "Lehi rimanda i figli a Gerusalemme per ottenere le tavole di ottone da Labano. Dopo due tentativi falliti — prima tirando a sorte e poi offrendo le ricchezze di famiglia —, Laman e Lemuele percuotono Nefi con una verga finché un angelo interviene promettendo che Labano sarà consegnato nelle loro mani.",
+        "de": "Lehi schickt seine Söhne nach Jerusalem zurück, um die Messingplatten von Laban zu holen. Nach zwei gescheiterten Versuchen — erst durch das Los, dann im Tausch gegen ihren Familienbesitz — schlagen Laman und Lemuel Nephi mit einem Stock, bis ein Engel erscheint und verheißt, dass Laban in ihre Hände gegeben wird."
+      }
+    },
+    "1nephi-4": {
+      "date": {
+        "en": "c. 597 BC",
+        "es": "h. 597 a. C.",
+        "pt": "c. 597 a.C.",
+        "fr": "v. 597 av. J.-C.",
+        "it": "c. 597 a.C.",
+        "de": "ca. 597 v. Chr."
+      },
+      "author": {
+        "en": "Nephi, son of Lehi",
+        "es": "Nefi, hijo de Lehi",
+        "pt": "Néfi, filho de Leí",
+        "fr": "Néphi, fils de Léhi",
+        "it": "Nefi, figlio di Lehi",
+        "de": "Nephi, Sohn Lehis"
+      },
+      "setting": {
+        "en": "Inside Jerusalem by night (Laban's house and treasury) and outside the city walls",
+        "es": "Dentro de Jerusalén de noche (casa y tesoro de Labán) y fuera de las murallas",
+        "pt": "Dentro de Jerusalém à noite (casa e tesouro de Labão) e fora das muralhas",
+        "fr": "Dans Jérusalem de nuit (maison et trésor de Laban) et hors des remparts",
+        "it": "Dentro Gerusalemme di notte (casa e tesoro di Labano) e fuori dalle mura",
+        "de": "Nachts in Jerusalem (Labans Haus und Schatzkammer) sowie vor den Stadtmauern"
+      },
+      "summary": {
+        "en": "Encouraging his brothers with the example of Moses at the Red Sea, Nephi enters Jerusalem alone by night led by the Spirit. Finding Laban drunken, Nephi obeys the Spirit's command to slay him, dons Laban's garments, retrieves the plates of brass from the treasury, and secures Zoram's oath to join them in the wilderness.",
+        "es": "Animando a sus hermanos con el ejemplo de Moisés en el Mar Rojo, Nefi entra solo de noche en Jerusalén guiado por el Espíritu. Al hallar a Labán ebrio, obedece el mandato del Espíritu de darle muerte, viste sus ropas, recupera las planchas de bronce del tesoro y obtiene el juramento de Zoram de acompañarlos al desierto.",
+        "pt": "Encorajando seus irmãos com o exemplo de Moisés no Mar Vermelho, Néfi entra sozinho em Jerusalém à noite guiado pelo Espírito. Encontrando Labão embriagado, obedece à ordem do Espírito de matá-lo, veste suas roupas, recupera as placas de latão do tesouro e obtém o juramento de Zorã para acompanhá-los ao deserto.",
+        "fr": "Encourageant ses frères par l'exemple de Moïse à la mer Rouge, Néphi pénètre seul de nuit dans Jérusalem, conduit par l'Esprit. Trouvant Laban ivre, il obéit à l'ordre de l'Esprit de le tuer, revêt ses habits, récupère les plaques d'airain au trésor et obtient le serment de Zoram de les suivre au désert.",
+        "it": "Incoraggiando i fratelli con l'esempio di Mosè al Mar Rosso, Nefi entra solo di notte a Gerusalemme guidato dallo Spirito. Trovato Labano ubriaco, obbedisce al comando dello Spirito di ucciderlo, indossa le sue vesti, recupera le tavole di ottone dal tesoro e ottiene il giuramento di Zoram di unirsi a loro nel deserto.",
+        "de": "Nephi ermutigt seine Brüder mit dem Beispiel Moses am Roten Meer und schleicht nachts allein, vom Geist geführt, nach Jerusalem. Als er Laban betrunken vorfindet, gehorcht er dem Gebot des Geistes, tötet ihn, legt seine Kleider an, holt die Messingplatten aus der Schatzkammer und gewinnt Zorams Eid, mit ihnen in die Wildnis zu ziehen."
+      }
     }
   },
   "verse_changes": {
@@ -940,6 +1042,48 @@
           "fr": "sens ancien de 'sore' (= sévère) clarifié",
           "it": "senso antico di 'sore' (= severo) chiarito",
           "de": "älterer Sinn von 'sore' (= schwer) geklärt"
+        }
+      }
+    ],
+    "1nephi-3:7": [
+      {
+        "old": "giveth / commandeth / save he shall",
+        "new": "gives / commands / unless he",
+        "why": {
+          "en": "archaic verb inflections and 'save' (= unless) modernized",
+          "es": "formas verbales antiguas y 'save' (= a menos que) actualizadas",
+          "pt": "flexões verbais antigas e 'save' (= a menos que) atualizadas",
+          "fr": "formes verbales anciennes et 'save' (= à moins que) modernisées",
+          "it": "forme verbali antiche e 'save' (= a meno che) aggiornate",
+          "de": "alte Verbformen und 'save' (= es sei denn) modernisiert"
+        }
+      }
+    ],
+    "1nephi-4:13": [
+      {
+        "old": "slayeth / dwindle and perish",
+        "new": "slays / decline and perish",
+        "why": {
+          "en": "historical -eth ending and idiom clarified",
+          "es": "terminación '-eth' y expresión clásica aclaradas",
+          "pt": "terminação '-eth' e expressão clássica esclarecidas",
+          "fr": "terminaison '-eth' et tournure classique clarifiées",
+          "it": "desinenza '-eth' e locuzione classica chiarite",
+          "de": "Endung '-eth' und klassische Wendung geklärt"
+        }
+      }
+    ],
+    "1nephi-4:19": [
+      {
+        "old": "every whit",
+        "new": "every single piece",
+        "why": {
+          "en": "archaic adverbial phrase ('every whit' = completely) updated",
+          "es": "locución arcaica ('every whit' = por completo / cada prenda) actualizada",
+          "pt": "locução arcaica ('every whit' = por completo) atualizada",
+          "fr": "locution archaïque ('every whit' = entièrement) modernisée",
+          "it": "locuzione arcaica ('every whit' = del tutto) aggiornata",
+          "de": "altertümliche Wendung ('every whit' = ganz und gar) modernisiert"
         }
       }
     ]
