@@ -85,15 +85,18 @@ body {
 /* Resaltado interactivo de concordancias dentro del texto del versículo */
 .conc-inline-link {
   display: inline;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
   font: inherit;
   line-height: inherit;
   text-align: inherit;
   border: none;
   background-color: var(--accent-soft);
-  color: var(--accent);
+  color: var(--accent-soft-text);
   border-bottom: 2px dotted var(--accent);
-  border-radius: 4px;
-  padding: 1px 4px;
+  border-radius: 5px;
+  padding: 0.08em 0.34em;
+  margin: 0 0.06em;
   cursor: pointer;
   transition: background-color 0.15s ease, color 0.15s ease;
 }
