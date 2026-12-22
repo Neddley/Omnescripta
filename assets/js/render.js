@@ -1475,7 +1475,7 @@ export function createRenderer(deps) {
           ? `<button type="button" data-home-news-jump="${escapeHtml(item.jumpRef)}" class="mt-2.5 inline-flex items-center gap-1 text-xs font-semibold cursor-pointer hover:underline" style="color: var(--accent);">${escapeHtml(t("goToVerse"))}</button>`
           : "";
         return `
-          <article class="rounded-xl p-3.5 border border-slate-200/70 dark:border-slate-700/70 bg-white/50 dark:bg-slate-900/40 flex flex-col justify-between">
+          <article class="release-note-card rounded-xl p-3.5 flex flex-col justify-between">
             <div>
               <div class="flex items-center justify-between gap-2 mb-1">
                 <span class="text-[11px] font-mono opacity-70">${escapeHtml(item.version || "")}</span>
