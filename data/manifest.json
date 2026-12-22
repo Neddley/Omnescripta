@@ -453,12 +453,12 @@
       "chapter": 6,
       "path": "data/bom/1nephi-6.json",
       "titles": {
-        "en": "Nephi explains why he writes of the things of God rather than a full genealogy",
-        "es": "Nefi explica por qué escribe de las cosas de Dios en lugar de una genealogía completa",
-        "pt": "Néfi explica por que escreve sobre as coisas de Deus em vez de uma genealogia completa",
-        "fr": "Néphi explique pourquoi il écrit des choses de Dieu plutôt que d'une généalogie complète",
-        "it": "Nefi spiega perché scrive delle cose di Dio anziché di una genealogia completa",
-        "de": "Nephi erklärt, warum er über die Dinge Gottes statt über eine vollständige Genealogie schreibt"
+        "en": "Nephi explains why he omits Lehi's genealogy and writes only the things of God to persuade men to be saved",
+        "es": "Nefi explica por qué omite la genealogía de Lehi y escribe solo las cosas de Dios para persuadir a los hombres a salvarse",
+        "pt": "Néfi explica por que omite a genealogia de Leí e escreve somente as coisas de Deus para persuadir os homens a serem salvos",
+        "fr": "Néphi explique pourquoi il omet la généalogie de Léhi et n'écrit que les choses de Dieu afin de persuader les hommes d'être sauvés",
+        "it": "Nefi spiega perché omette la genealogia di Lehi e scrive soltanto le cose di Dio per persuadere gli uomini a essere salvati",
+        "de": "Nephi erklärt, warum er Lehis Stammbaum auslässt und nur die Dinge Gottes schreibt, um die Menschen zur Errettung zu bewegen"
       }
     },
     {
@@ -496,7 +496,7 @@
       "path": "data/bom/1nephi-9.json",
       "titles": {
         "en": "Nephi makes two sets of records; the plates of Nephi are called the other plates",
-        "es": "Nefi hace dos conjuntos de anales; las planchas de Nefi se llaman las otras planchas",
+        "es": "Nefi hace dos conjuntos de anales; las planchas de Nefi se llaman las outras planchas",
         "pt": "Néfi faz dois conjuntos de registros; as placas de Néfi são chamadas as outras placas",
         "fr": "Néphi fait deux séries d'annales ; les plaques de Néphi sont appelées les autres plaques",
         "it": "Nefi prepara due serie di annali; le tavole di Nefi sono dette le altre tavole",
@@ -518,62 +518,5 @@
       }
     }
   ],
-  "release_notes": [
-    {
-      "version": "v1.1 • 2026-12",
-      "tag": {
-        "en": "New",
-        "es": "Nuevo",
-        "pt": "Novo",
-        "fr": "Nouveau",
-        "it": "Novità",
-        "de": "Neu"
-      },
-      "title": {
-        "en": "Home Hub & Genesis 1 (Old Testament) added",
-        "es": "Portada de inicio y Génesis 1 (Antiguo Testamento)",
-        "pt": "Página inicial e Gênesis 1 (Antigo Testamento)",
-        "fr": "Page d'accueil et Genèse 1 (Ancien Testament)",
-        "it": "Pagina iniziale e Genesi 1 (Antico Testamento)",
-        "de": "Startseite und Genesis 1 (Altes Testament)"
-      },
-      "body": {
-        "en": "Added a clean Home view to choose volume, book, and chapter directly, resume reading, and inspect coverage. Genesis 1 (31 verses) is now live with full literal and dynamic translations in 5 languages, notes, and cross-references.",
-        "es": "Se incorporó una portada de inicio para elegir volumen, libro y capítulo, retomar la lectura y ver el estado de cobertura. Además, ya está disponible Génesis 1 (31 versículos) con traducción literal y dinámica en 5 idiomas, notas y referencias cruzadas.",
-        "pt": "Adicionada uma página inicial para escolher volume, livro e capítulo, retomar a leitura e acompanhar a cobertura. Gênesis 1 (31 versículos) já está disponível com tradução literal e dinâmica em 5 idiomas, notas e referências cruzadas.",
-        "fr": "Ajout d'une page d'accueil pour choisir volume, livre et chapitre, reprendre la lecture et suivre l'avancement. Genèse 1 (31 versets) est désormais disponible avec traduction littérale et dynamique en 5 langues, notes et renvois.",
-        "it": "Aggiunta una pagina iniziale per scegliere volume, libro e capitolo, riprendere la lettura e monitorare la copertura. Genesi 1 (31 versetti) è ora disponibile con traduzione letterale e dinamica in 5 lingue, note e riferimenti incrociati.",
-        "de": "Neue Startseite zum direkten Auswählen von Band, Buch und Kapitel, zum Weiterlesen und zur Fortschrittsübersicht. Zudem ist Genesis 1 (31 Verse) mit wörtlicher und dynamischer Übersetzung in 5 Sprachen, Anmerkungen und Querverweisen verfügbar."
-      },
-      "jumpRef": "gen-1:1"
-    },
-    {
-      "version": "v1.0 • 2026-12",
-      "tag": {
-        "en": "Update",
-        "es": "Actualización",
-        "pt": "Atualização",
-        "fr": "Mise à jour",
-        "it": "Aggiornamento",
-        "de": "Update"
-      },
-      "title": {
-        "en": "1 Nephi 3 & 4 completed in all 5 languages",
-        "es": "1 Nefi 3 y 4 completos en los 5 idiomas",
-        "pt": "1 Néfi 3 e 4 completos nos 5 idiomas",
-        "fr": "1 Néphi 3 et 4 complets dans les 5 langues",
-        "it": "1 Nefi 3 e 4 completi nelle 5 lingue",
-        "de": "1 Nephi 3 und 4 in allen 5 Sprachen vervollständigt"
-      },
-      "body": {
-        "en": "Completed full literal and dynamic translations (ES, PT, FR, IT, DE), inline concordances, and historical/literary context cards for 1 Nephi 3–4, plus strict volume boundary navigation.",
-        "es": "Se completaron las traducciones literales y dinámicas en ES, PT, FR, IT y DE, concordancias inline y fichas de contexto histórico-literario para 1 Nefi 3 y 4, junto con navegación acotada por volumen.",
-        "pt": "Concluídas as traduções literais e dinâmicas em ES, PT, FR, IT e DE, concordâncias inline e contexto histórico-literário para 1 Néfi 3 e 4, além da navegação restrita por volume.",
-        "fr": "Traductions littérales et dynamiques achevées en ES, PT, FR, IT et DE, concordances intégrées et contexte historique et littéraire pour 1 Néphi 3 et 4, avec navigation limitée au volume actif.",
-        "it": "Completate le traduzioni letterali e dinamiche in ES, PT, FR, IT e DE, concordanze inline e contesto storico-letterario per 1 Nefi 3 e 4, con navigazione delimitata al singolo volume.",
-        "de": "Vollständige wörtliche und dynamische Übersetzungen in ES, PT, FR, IT und DE, Inline-Konkordanzen sowie historisch-literarischer Kontext für 1 Nephi 3 und 4 samt bandgebundener Navigation."
-      },
-      "jumpRef": "1nephi-4:1"
-    }
-  ]
+  "release_notes": []
 }

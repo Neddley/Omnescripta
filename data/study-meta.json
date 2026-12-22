@@ -800,6 +800,40 @@
         "it": "Strutturato in due triadi simmetriche di giorni — formando gli ambiti nei giorni 1–3 (luce, volta celeste, terra e mari) e popolandoli nei giorni 4–6 (luminari, vita marina e aerea, animali terrestri e umanità) —, Genesi 1 presenta la creazione come un'opera ordinata e buona coronata dall'essere umano a immagine di Dio.",
         "de": "Aufgebaut in zwei symmetrischen Tagestriaden — Gestaltung der Lebensräume an den Tagen 1–3 (Licht, Himmelsgewölbe, Land/Meere) und deren Füllung an den Tagen 4–6 (Leuchten, Wasser- und Lufttiere, Landtiere und Menschheit) — stellt Genesis 1 die Schöpfung als geordnetes, gutes Werk dar, gekrönt vom Menschen als Abbild Gottes."
       }
+    },
+    "1nephi-5": {
+      "date": {
+        "en": "c. 597 BC",
+        "es": "h. 597 a. C.",
+        "pt": "c. 597 a.C.",
+        "fr": "v. 597 av. J.-C.",
+        "it": "c. 597 a.C.",
+        "de": "ca. 597 v. Chr."
+      },
+      "author": {
+        "en": "Nephi, son of Lehi",
+        "es": "Nefi, hijo de Lehi",
+        "pt": "Néfi, filho de Leí",
+        "fr": "Néphi, fils de Léhi",
+        "it": "Nefi, figlio di Lehi",
+        "de": "Nephi, Sohn Lehis"
+      },
+      "setting": {
+        "en": "Lehi's camp in the valley of Lemuel near the Red Sea",
+        "es": "Campamento de Lehi en el valle de Lemuel, cerca del Mar Rojo",
+        "pt": "Acampamento de Leí no vale de Lemuel, perto do Mar Vermelho",
+        "fr": "Camp de Léhi dans la vallée de Lémuel, près de la mer Rouge",
+        "it": "Accampamento di Lehi nella valle di Lemuele, presso il Mar Rosso",
+        "de": "Lehis Lager im Tal Lemuel nahe dem Roten Meer"
+      },
+      "summary": {
+        "en": "Upon the safe return of Lehi's sons with the plates of brass, Sariah's sorrow turns into joyful witness, and the family offers thanksgiving sacrifices. Lehi searches the plates—finding the five books of Moses, Jewish history, prophetic writings including Jeremiah, and his genealogy from Joseph of Egypt—and prophesies that the plates will endure forever and reach all nations of his seed.",
+        "es": "Al regresar a salvo los hijos de Lehi con las planchas de bronce, la aflicción de Saríah se transforma en un testimonio gozoso y la familia ofrece sacrificios de gratitud. Lehi escudriña las planchas —hallando los cinco libros de Moisés, la historia de los judíos, escritos proféticos incluido Jeremías y su genealogía desde José de Egipto— y profetiza que perdurarán para siempre y llegarán a todas las naciones de su posteridad.",
+        "pt": "Com o retorno seguro dos filhos de Leí trazendo as placas de latão, a tristeza de Saria transforma-se em testemunho alegre e a família oferece sacrifícios de gratidão. Leí examina as placas — encontrando os cinco livros de Moisés, a história dos judeus, escritos proféticos incluindo Jeremias e sua genealogia desde José do Egito — e profetiza que elas jamais perecerão e alcançarão todas as nações de sua descendência.",
+        "fr": "Au retour sain et sauf des fils de Léhi avec les plaques d'airain, le chagrin de Sariah se change en témoignage joyeux et la famille offre des sacrifices d'action de grâce. Léhi sonde les plaques — y découvrant les cinq livres de Moïse, l'histoire des Juifs, les écrits prophétiques dont Jérémie et sa généalogie depuis Joseph d'Égypte — et prophétise qu'elles ne périront jamais et parviendront à toutes les nations de sa postérité.",
+        "it": "Al ritorno in salvo dei figli di Lehi con le tavole di ottone, il dolore di Saria si muta in gioiosa testimonianza e la famiglia offre sacrifici di ringraziamento. Lehi scruta le tavole — trovandovi i cinque libri di Mosè, la storia dei Giudei, gli scritti profetici tra cui Geremia e la propria genealogia da Giuseppe d'Egitto — e profetizza che non periranno mai e raggiungeranno tutte le nazioni della sua discendenza.",
+        "de": "Nach der glücklichen Rückkehr von Lehis Söhnen mit den Messingplatten wandelt sich Sarias Kummer in freudiges Zeugnis, und die Familie bringt Dankopfer dar. Lehi erforscht die Platten — findet darin die fünf Bücher Mose, die Geschichte der Juden, prophetische Schriften einschließlich Jeremias sowie seinen Stammbaum von Josef aus Ägypten — und prophezeit, dass die Platten niemals vergehen und alle Nationen seiner Nachkommen erreichen werden."
+      }
     }
   },
   "verse_changes": {
@@ -1229,6 +1263,48 @@
           "fr": "archaïsme 'meat' (= nourriture) modernisé",
           "it": "arcaismo 'meat' (= cibo) aggiornato",
           "de": "älteres 'meat' (= Nahrung) modernisiert"
+        }
+      }
+    ],
+    "1nephi-5:2": [
+      {
+        "old": "visionary man / are no more",
+        "new": "dreamer / are gone",
+        "why": {
+          "en": "sarcastic sense of 'visionary' and classic euphemism 'are no more' clarified",
+          "es": "sentido crítico de «visionario» (soñador) y eufemismo «ya no existen» aclarados",
+          "pt": "sentido crítico de «visionário» (sonhador) e expressão clássica esclarecidos",
+          "fr": "nuance critique de « visionnaire » et tournure classique « ne sont plus » clarifiées",
+          "it": "senso critico di «visionario» (sognatore) ed eufemismo classico chiariti",
+          "de": "abwertender Sinn von »visionär« (Träumer) und klassische Wendung geklärt"
+        }
+      }
+    ],
+    "1nephi-5:4": [
+      {
+        "old": "had tarried at Jerusalem",
+        "new": "would have stayed in Jerusalem",
+        "why": {
+          "en": "archaic verb 'tarry' (remain/delay) and subjunctive mood modernized",
+          "es": "verbo arcaico «tarry» (quedarse/demorarse) y subjuntivo aclarados",
+          "pt": "verbo arcaico «tarry» (permanecer) e modo subjuntivo modernizados",
+          "fr": "verbe archaïque « tarry » (rester/tarder) et conditionnel modernisés",
+          "it": "verbo arcaico «tarry» (rimanere) e periodo ipotetico modernizzati",
+          "de": "altertümliches Verb »tarry« (bleiben/verweilen) und Konjunktiv modernisiert"
+        }
+      }
+    ],
+    "1nephi-5:8": [
+      {
+        "old": "of a surety / hath",
+        "new": "for certain / has",
+        "why": {
+          "en": "archaic adverbial phrase ('of a surety') and '-th' verb ending updated",
+          "es": "locución arcaica «of a surety» (con toda seguridad) y verbo clásico actualizados",
+          "pt": "locução arcaica «of a surety» (com certeza) e forma verbal clássica atualizadas",
+          "fr": "locution archaïque « of a surety » (avec certitude) et forme ancienne modernisées",
+          "it": "locuzione arcaica «of a surety» (con certezza) e forma verbale aggiornate",
+          "de": "altertümliche Wendung »of a surety« (mit Gewissheit) und Verbform modernisiert"
         }
       }
     ]

@@ -15,32 +15,33 @@
       "en": "And it came to pass that after we had come down into the wilderness unto our father, behold, he was filled with joy, and also my mother, Sariah, was exceedingly glad, for she truly had mourned because of us.",
       "breakAfter": false,
       "refs": [
-        "1nephi-2:20"
+        "1nephi-2:5",
+        "1nephi-4:38"
       ],
       "inlineRefs": [],
       "translations": {
         "en": {
-          "dyn": "And it came to pass that after we had come down into the wilderness unto our father, behold, he was filled with joy, and also my mother, Sariah, was exceedingly glad, for she truly had mourned because of us."
+          "dyn": "After we came down into the wilderness to our father, he was filled with joy, and my mother, Sariah, was overjoyed as well, for she had truly been mourning for us."
         },
         "es": {
-          "lit": "[ES · Lit] Y aconteció que after we had come down into the desierto a our padre, behold, he was filled with joy, and also my madre, Saríah, was exceedingly glad, for she truly had mourned because of us.",
-          "dyn": "[ES · Din] Y aconteció que after we had come down into the desierto a our padre, behold, he was filled with joy, and also my madre, Saríah, was exceedingly glad, for she truly had mourned because of us."
+          "lit": "Y aconteció que después que hubimos descendido al desierto hasta nuestro padre, he aquí, él se llenó de gozo, y también mi madre, Saríah, se alegró en extremo, porque verdaderamente había hecho duelo a causa de nosotros.",
+          "dyn": "Después de bajar al desierto hasta donde estaba nuestro padre, él se llenó de alegría, y también mi madre, Saríah, se puso sumamente contenta, pues de verdad había estado llorando nuestra ausencia."
         },
         "pt": {
-          "lit": "[PT · Lit] E aconteceu que after we had come down into the deserto a our pai, behold, he was filled with joy, and also my mãe, Saria, was exceedingly glad, for she truly had mourned because of us.",
-          "dyn": "[PT · Din] E aconteceu que after we had come down into the deserto a our pai, behold, he was filled with joy, and also my mãe, Saria, was exceedingly glad, for she truly had mourned because of us."
+          "lit": "E aconteceu que, depois de termos descido ao deserto até nosso pai, eis que ele se encheu de alegria, e também minha mãe, Saria, alegrou-se extremamente, pois verdadeiramente havia pranteado por causa de nós.",
+          "dyn": "Depois que descemos ao deserto até nosso pai, ele ficou cheio de alegria, e minha mãe, Saria, também ficou imensamente feliz, porque realmente havia lamentado por nossa causa."
         },
         "fr": {
-          "lit": "[FR · Lit] Et il arriva que after we had come down into the désert à our père, behold, he was filled with joy, and also my mère, Sariah, was exceedingly glad, for she truly had mourned because of us.",
-          "dyn": "[FR · Din] Et il arriva que after we had come down into the désert à our père, behold, he was filled with joy, and also my mère, Sariah, was exceedingly glad, for she truly had mourned because of us."
+          "lit": "Et il arriva qu'après que nous fûmes descendus dans le désert auprès de notre père, voici, il fut rempli de joie, et ma mère, Sariah, fut aussi extrêmement heureuse, car elle avait vraiment mené deuil à cause de nous.",
+          "dyn": "Une fois redescendus dans le désert auprès de notre père, celui-ci fut rempli de joie, et ma mère, Sariah, fut tout aussi comblée de bonheur, car elle avait réellement pleuré notre perte."
         },
         "it": {
-          "lit": "[IT · Lit] E avvenne che after we had come down into the deserto a our padre, behold, he was filled with joy, and also my madre, Saria, was exceedingly glad, for she truly had mourned because of us.",
-          "dyn": "[IT · Din] E avvenne che after we had come down into the deserto a our padre, behold, he was filled with joy, and also my madre, Saria, was exceedingly glad, for she truly had mourned because of us."
+          "lit": "E avvenne che, dopo che fummo scesi nel deserto da nostro padre, ecco, egli fu pieno di gioia, e anche mia madre, Saria, fu estremamente lieta, poiché aveva veramente fatto cordoglio a causa di noi.",
+          "dyn": "Dopo essere scesi nel deserto da nostro padre, egli fu colmo di gioia, e anche mia madre, Saria, fu felicissima, perché aveva davvero pianto per noi."
         },
         "de": {
-          "lit": "[DE · Lit] Und es begab sich, dass after we had come down into the Wildnis zu our Vater, behold, he was filled with joy, and also my Mutter, Saria, was exceedingly glad, for she truly had mourned because of us.",
-          "dyn": "[DE · Din] Und es begab sich, dass after we had come down into the Wildnis zu our Vater, behold, he was filled with joy, and also my Mutter, Saria, was exceedingly glad, for she truly had mourned because of us."
+          "lit": "Und es begab sich, dass, nachdem wir in die Wildnis zu unserem Vater hinabgezogen waren, siehe, er von Freude erfüllt wurde, und auch meine Mutter Saria war überaus froh, denn sie hatte wahrhaftig um uns getrauert.",
+          "dyn": "Als wir in die Wildnis zu unserem Vater hinabkamen, wurde er von Freude erfüllt, und auch meine Mutter Saria war überglücklich, denn sie hatte wirklich um uns getrauert."
         }
       }
     },
@@ -52,30 +53,65 @@
         "1nephi-2:11",
         "1nephi-3:14"
       ],
-      "inlineRefs": [],
+      "inlineRefs": [
+        {
+          "en": "visionary man",
+          "enDyn": "visionary man",
+          "es": {
+            "lit": "hombre visionario",
+            "dyn": "soñador"
+          },
+          "pt": {
+            "lit": "homem visionário",
+            "dyn": "sonhador"
+          },
+          "fr": {
+            "lit": "homme visionnaire",
+            "dyn": "visionnaire"
+          },
+          "it": {
+            "lit": "uomo visionario",
+            "dyn": "sognatore"
+          },
+          "de": {
+            "lit": "träumerischer Mann",
+            "dyn": "Träumer"
+          },
+          "refs": [
+            "1nephi-2:11",
+            "1nephi-5:4"
+          ]
+        }
+      ],
       "translations": {
         "en": {
-          "dyn": "For she had supposed that we had perished in the wilderness; and she also had complained against my father, telling him that he was a visionary man; saying: Behold thou hast led us forth from the land of our inheritance, and my sons are no more, and we perish in the wilderness."
+          "dyn": "She had assumed that we had perished in the wilderness, and she had also complained against my father, calling him a visionary man and saying: \"Look, you have led us away from the land of our inheritance; my sons are gone, and now we are perishing in the wilderness.\"",
+          "note": "Echoes Laman and Lemuel's charge in 1 Nephi 2:11; in biblical usage 'visionary' here is used pejoratively to mean an impractical dreamer."
         },
         "es": {
-          "lit": "[ES · Lit] For she had supposed that we had perished in the desierto; and she also had complained against my padre, telling him that he was a visionary man; saying: Behold thou hast led us forth from the land of our inheritance, and my sons are no more, and we perish in the desierto.",
-          "dyn": "[ES · Din] For she had supposed that we had perished in the desierto; and she also had complained against my padre, telling him that he was a visionary man; saying: Behold thou hast led us forth from the land of our inheritance, and my sons are no more, and we perish in the desierto."
+          "lit": "Porque ella había supuesto que habíamos perecido en el desierto; y también se había quejado contra mi padre, diciéndole que era un hombre visionario, diciendo: He aquí, nos has sacado de la tierra de nuestra herencia, y mis hijos ya no existen, y perecemos en el desierto.",
+          "dyn": "Ella había dado por hecho que habíamos muerto en el desierto y también le había reclamado a mi padre llamándolo soñador: «Mira, nos sacaste de la tierra de nuestra herencia, mis hijos ya no viven y nosotros vamos a morir en el desierto».",
+          "note": "Retoma el reproche de Lamán y Lemuel en 1 Nefi 2:11; aquí «visionario» tiene sentido crítico, equivalente a iluso o soñador."
         },
         "pt": {
-          "lit": "[PT · Lit] For she had supposed that we had perished in the deserto; and she also had complained against my pai, telling him that he was a visionary man; saying: Behold thou hast led us forth from the land of our inheritance, and my sons are no more, and we perish in the deserto.",
-          "dyn": "[PT · Din] For she had supposed that we had perished in the deserto; and she also had complained against my pai, telling him that he was a visionary man; saying: Behold thou hast led us forth from the land of our inheritance, and my sons are no more, and we perish in the deserto."
+          "lit": "Pois ela havia suposto que tínhamos perecido no deserto; e também se havia queixado contra meu pai, dizendo-lhe que era um homem visionário, dizendo: Eis que nos tiraste da terra de nossa herança, e meus filhos já não existem, e perecemos no deserto.",
+          "dyn": "Ela tinha imaginado que havíamos morrido no deserto e também havia reclamado de meu pai, chamando-o de sonhador: «Veja, você nos tirou da terra da nossa herança, meus filhos já não existem e estamos morrendo no deserto».",
+          "note": "Retoma a acusação de Lamã e Lemuel em 1 Néfi 2:11; aqui «visionário» é usado em tom de censura, como alguém iludido por visões."
         },
         "fr": {
-          "lit": "[FR · Lit] For she had supposed that we had perished in the désert; and she also had complained against my père, telling him that he was a visionary man; saying: Behold thou hast led us forth from the land of our inheritance, and my sons are no more, and we perish in the désert.",
-          "dyn": "[FR · Din] For she had supposed that we had perished in the désert; and she also had complained against my père, telling him that he was a visionary man; saying: Behold thou hast led us forth from the land of our inheritance, and my sons are no more, and we perish in the désert."
+          "lit": "Car elle avait supposé que nous avions péri dans le désert ; et elle s'était aussi plainte contre mon père, lui disant qu'il était un homme visionnaire, disant : Voici, tu nous as fait sortir du pays de notre héritage, et mes fils ne sont plus, et nous périssons dans le désert.",
+          "dyn": "Elle avait cru que nous avions péri dans le désert et s'en était aussi prise à mon père, le traitant de visionnaire : « Regarde, tu nous as fait quitter le pays de notre héritage, mes fils ne sont plus, et nous allons périr dans le désert. »",
+          "note": "Fait écho au reproche de Laman et Lémuel en 1 Néphi 2:11 ; le terme « visionnaire » est employé ici de manière péjorative."
         },
         "it": {
-          "lit": "[IT · Lit] For she had supposed that we had perished in the deserto; and she also had complained against my padre, telling him that he was a visionary man; saying: Behold thou hast led us forth from the land of our inheritance, and my sons are no more, and we perish in the deserto.",
-          "dyn": "[IT · Din] For she had supposed that we had perished in the deserto; and she also had complained against my padre, telling him that he was a visionary man; saying: Behold thou hast led us forth from the land of our inheritance, and my sons are no more, and we perish in the deserto."
+          "lit": "Poiché ella aveva supposto che fossimo periti nel deserto; e si era anche lamentata contro mio padre, dicendogli che era un uomo visionario, dicendo: Ecco, ci hai condotti fuori dalla terra della nostra eredità, e i miei figli non sono più, e noi periamo nel deserto.",
+          "dyn": "Aveva pensato che fossimo morti nel deserto e si era anche lamentata con mio padre dandogli del sognatore: «Ecco, ci hai portati via dalla terra della nostra eredità, i miei figli non ci sono più e noi moriamo nel deserto».",
+          "note": "Riprende l'accusa di Laman e Lemuele in 1 Nefi 2:11; qui «visionario» ha valore critico, nel senso di illuso."
         },
         "de": {
-          "lit": "[DE · Lit] For she had supposed that we had perished in the Wildnis; and she also had complained against my Vater, telling him that he was a visionary man; saying: Behold thou hast led us forth from the land of our inheritance, and my sons are no more, and we perish in the Wildnis.",
-          "dyn": "[DE · Din] For she had supposed that we had perished in the Wildnis; and she also had complained against my Vater, telling him that he was a visionary man; saying: Behold thou hast led us forth from the land of our inheritance, and my sons are no more, and we perish in the Wildnis."
+          "lit": "Denn sie hatte angenommen, dass wir in der Wildnis umgekommen seien; und sie hatte sich auch gegen meinen Vater beklagt und ihm gesagt, er sei ein träumerischer Mann, und sprach: Siehe, du hast uns aus dem Land unseres Erbteils weggeführt, und meine Söhne sind nicht mehr, und wir kommen in der Wildnis um.",
+          "dyn": "Sie hatte gedacht, wir seien in der Wildnis umgekommen, und hatte meinem Vater Vorwürfe gemacht und ihn einen Träumer genannt: »Sieh, du hast uns aus dem Land unseres Erbes weggeführt, meine Söhne leben nicht mehr, und wir kommen in der Wildnis um.«",
+          "note": "Greift den Vorwurf Lamans und Lemuels aus 1 Nephi 2:11 auf; »visionär/träumerisch« ist hier abwertend gemeint."
         }
       }
     },
@@ -84,32 +120,32 @@
       "en": "And after this manner of language had my mother complained against my father.",
       "breakAfter": true,
       "refs": [
-        "1nephi-2:20"
+        "1nephi-5:2"
       ],
       "inlineRefs": [],
       "translations": {
         "en": {
-          "dyn": "And after this manner of language had my mother complained against my father."
+          "dyn": "That is how my mother had complained against my father."
         },
         "es": {
-          "lit": "[ES · Lit] And after this manner of language had my madre complained against my padre.",
-          "dyn": "[ES · Din] And after this manner of language had my madre complained against my padre."
+          "lit": "Y con esta manera de hablar se había quejado mi madre contra mi padre.",
+          "dyn": "Con palabras como esas se había quejado mi madre contra mi padre."
         },
         "pt": {
-          "lit": "[PT · Lit] And after this manner of language had my mãe complained against my pai.",
-          "dyn": "[PT · Din] And after this manner of language had my mãe complained against my pai."
+          "lit": "E dessa maneira de falar havia minha mãe se queixado contra meu pai.",
+          "dyn": "Foi com palavras assim que minha mãe havia reclamado de meu pai."
         },
         "fr": {
-          "lit": "[FR · Lit] And after this manner of language had my mère complained against my père.",
-          "dyn": "[FR · Din] And after this manner of language had my mère complained against my père."
+          "lit": "Et c'est en ces termes que ma mère s'était plainte contre mon père.",
+          "dyn": "C'est en ces termes que ma mère s'était plainte auprès de mon père."
         },
         "it": {
-          "lit": "[IT · Lit] And after this manner of language had my madre complained against my padre.",
-          "dyn": "[IT · Din] And after this manner of language had my madre complained against my padre."
+          "lit": "E con questo modo di parlare mia madre si era lamentata contro mio padre.",
+          "dyn": "Con parole simili mia madre si era lamentata con mio padre."
         },
         "de": {
-          "lit": "[DE · Lit] And after this manner of language had my Mutter complained against my Vater.",
-          "dyn": "[DE · Din] And after this manner of language had my Mutter complained against my Vater."
+          "lit": "Und auf diese Weise hatte sich meine Mutter gegen meinen Vater beklagt.",
+          "dyn": "Mit solchen Worten hatte sich meine Mutter bei meinem Vater beklagt."
         }
       }
     },
@@ -118,32 +154,34 @@
       "en": "And it had come to pass that my father spake unto her, saying: I know that I am a visionary man; for if I had not seen the things of God in a vision I should not have known the goodness of God, but had tarried at Jerusalem, and had perished with my brethren.",
       "breakAfter": false,
       "refs": [
-        "1nephi-2:20"
+        "1nephi-1:18",
+        "1nephi-2:1",
+        "1nephi-2:2"
       ],
       "inlineRefs": [],
       "translations": {
         "en": {
-          "dyn": "And it had come to pass that my father spake unto her, saying: I know that I am a visionary man; for if I had not seen the things of God in a vision I should not have known the goodness of God, but had tarried at Jerusalem, and had perished with my brethren."
+          "dyn": "My father had answered her, saying: \"I know that I am a visionary man; for if I had not seen the things of God in a vision, I would not have known the goodness of God, but would have stayed in Jerusalem and perished with my brothers.\""
         },
         "es": {
-          "lit": "[ES · Lit] And it had come to pass that my padre spake a her, saying: I know that I am a visionary man; for if I had not seen the things of Dios in a vision I should not have known the goodness of Dios, but had tarried at Jerusalén, and had perished with my hermanos.",
-          "dyn": "[ES · Din] And it had come to pass that my padre spake a her, saying: I know that I am a visionary man; for if I had not seen the things of Dios in a vision I should not have known the goodness of Dios, but had tarried at Jerusalén, and had perished with my hermanos."
+          "lit": "Y había acontecido que mi padre le habló, diciendo: Sé que soy un hombre visionario; porque si no hubiera visto las cosas de Dios en una visión, no habría conocido la bondad de Dios, sino que me habría quedado en Jerusalén y habría perecido con mis hermanos.",
+          "dyn": "Entonces mi padre le respondió: «Sé que soy un hombre de visiones; si no hubiera visto las cosas de Dios en visión, no habría conocido su bondad, sino que me habría quedado en Jerusalén y habría muerto junto con mis hermanos»."
         },
         "pt": {
-          "lit": "[PT · Lit] And it had come to pass that my pai spake a her, saying: I know that I am a visionary man; for if I had not seen the things of Deus in a vision I should not have known the goodness of Deus, but had tarried at Jerusalém, and had perished with my irmãos.",
-          "dyn": "[PT · Din] And it had come to pass that my pai spake a her, saying: I know that I am a visionary man; for if I had not seen the things of Deus in a vision I should not have known the goodness of Deus, but had tarried at Jerusalém, and had perished with my irmãos."
+          "lit": "E acontecera que meu pai lhe falara, dizendo: Sei que sou um homem visionário; pois, se eu não tivesse visto as coisas de Deus em visão, não teria conhecido a bondade de Deus, mas teria permanecido em Jerusalém e perecido com meus irmãos.",
+          "dyn": "Meu pai lhe respondeu: «Eu sei que sou um homem de visões; se eu não tivesse visto as coisas de Deus em visão, não teria conhecido a bondade de Deus, mas teria ficado em Jerusalém e morrido com meus irmãos»."
         },
         "fr": {
-          "lit": "[FR · Lit] And it had come to pass that my père spake à her, saying: I know that I am a visionary man; for if I had not seen the things of Dieu in a vision I should not have known the goodness of Dieu, but had tarried at Jérusalem, and had perished with my frères.",
-          "dyn": "[FR · Din] And it had come to pass that my père spake à her, saying: I know that I am a visionary man; for if I had not seen the things of Dieu in a vision I should not have known the goodness of Dieu, but had tarried at Jérusalem, and had perished with my frères."
+          "lit": "Et il était arrivé que mon père lui avait parlé, disant : Je sais que je suis un homme visionnaire ; car si je n'avais pas vu les choses de Dieu en vision, je n'aurais pas connu la bonté de Dieu, mais je serais resté à Jérusalem et j'aurais péri avec mes frères.",
+          "dyn": "Mon père lui avait répondu : « Je sais que je suis un homme de visions ; si je n'avais pas vu les choses de Dieu en vision, je n'aurais pas connu sa bonté, mais je serais resté à Jérusalem et j'aurais péri avec mes frères. »"
         },
         "it": {
-          "lit": "[IT · Lit] And it had come to pass that my padre spake a her, saying: I know that I am a visionary man; for if I had not seen the things of Dio in a vision I should not have known the goodness of Dio, but had tarried at Gerusalemme, and had perished with my fratelli.",
-          "dyn": "[IT · Din] And it had come to pass that my padre spake a her, saying: I know that I am a visionary man; for if I had not seen the things of Dio in a vision I should not have known the goodness of Dio, but had tarried at Gerusalemme, and had perished with my fratelli."
+          "lit": "Ed era avvenuto che mio padre le aveva parlato, dicendo: So di essere un uomo visionario; poiché, se non avessi visto le cose di Dio in visione, non avrei conosciuto la bontà di Dio, ma sarei rimasto a Gerusalemme e sarei perito con i miei fratelli.",
+          "dyn": "Mio padre le aveva risposto: «So di essere un uomo di visioni; se non avessi visto le cose di Dio in visione, non avrei conosciuto la sua bontà, ma sarei rimasto a Gerusalemme e sarei morto con i miei fratelli»."
         },
         "de": {
-          "lit": "[DE · Lit] And it had come to pass that my Vater spake zu her, saying: I know that I am a visionary man; for if I had not seen the things of Gott in a vision I should not have known the goodness of Gott, but had tarried at Jerusalem, and had perished with my Brüder.",
-          "dyn": "[DE · Din] And it had come to pass that my Vater spake zu her, saying: I know that I am a visionary man; for if I had not seen the things of Gott in a vision I should not have known the goodness of Gott, but had tarried at Jerusalem, and had perished with my Brüder."
+          "lit": "Und es hatte sich begeben, dass mein Vater zu ihr sprach und sagte: Ich weiß, dass ich ein träumerischer Mann bin; denn hätte ich die Dinge Gottes nicht in einer Vision gesehen, so hätte ich die Güte Gottes nicht erkannt, sondern wäre in Jerusalem geblieben und mit meinen Brüdern umgekommen.",
+          "dyn": "Mein Vater hatte ihr geantwortet: »Ich weiß, dass ich ein Mann der Visionen bin; hätte ich die Dinge Gottes nicht in einer Vision geschaut, hätte ich Gottes Güte nicht erkannt, sondern wäre in Jerusalem geblieben und mit meinen Brüdern umgekommen.«"
         }
       }
     },
@@ -152,32 +190,62 @@
       "en": "But behold, I have obtained a land of promise, in the which things I do rejoice; yea, and I know that the Lord will deliver my sons out of the hands of Laban, and bring them down again unto us in the wilderness.",
       "breakAfter": false,
       "refs": [
-        "1nephi-2:20"
+        "1nephi-2:20",
+        "1nephi-4:14"
       ],
-      "inlineRefs": [],
+      "inlineRefs": [
+        {
+          "en": "land of promise",
+          "enDyn": "land of promise",
+          "es": {
+            "lit": "tierra de promisión",
+            "dyn": "tierra prometida"
+          },
+          "pt": {
+            "lit": "terra da promissão",
+            "dyn": "terra prometida"
+          },
+          "fr": {
+            "lit": "terre de promesse",
+            "dyn": "terre promise"
+          },
+          "it": {
+            "lit": "terra di promessa",
+            "dyn": "terra promessa"
+          },
+          "de": {
+            "lit": "Land der Verheißung",
+            "dyn": "verheißenes Land"
+          },
+          "refs": [
+            "1nephi-2:20",
+            "1nephi-5:22"
+          ]
+        }
+      ],
       "translations": {
         "en": {
-          "dyn": "But behold, I have obtained a land of promise, in the which things I do rejoice; yea, and I know that the Lord will deliver my sons out of the hands of Laban, and bring them down again unto us in the wilderness."
+          "dyn": "\"Instead, look—I have been promised a land of promise, and I rejoice in these things; yes, and I know that the Lord will rescue my sons from Laban's hands and bring them back down to us in the wilderness.\""
         },
         "es": {
-          "lit": "[ES · Lit] Pero he aquí, I have obtained a tierra de promisión, in the which things I do rejoice; yea, and I know that el Señor will deliver my sons out of the hands of Labán, and bring them down again a us in the desierto.",
-          "dyn": "[ES · Din] Pero he aquí, I have obtained a tierra de promisión, in the which things I do rejoice; yea, and I know that el Señor will deliver my sons out of the hands of Labán, and bring them down again a us in the desierto."
+          "lit": "Mas he aquí, he obtenido una tierra de promisión, en las cuales cosas me regocijo; sí, y sé que el Señor librará a mis hijos de las manos de Labán, y los hará descender de nuevo a nosotros en el desierto.",
+          "dyn": "»Pero mira, he recibido la promesa de una tierra prometida, y por eso me alegro; sí, y sé que el Señor librará a mis hijos de las manos de Labán y los traerá de vuelta con nosotros al desierto»."
         },
         "pt": {
-          "lit": "[PT · Lit] Mas eis que, I have obtained a terra de promessa, in the which things I do rejoice; yea, and I know that o Senhor will deliver my sons out of the hands of Labão, and bring them down again a us in the deserto.",
-          "dyn": "[PT · Din] Mas eis que, I have obtained a terra de promessa, in the which things I do rejoice; yea, and I know that o Senhor will deliver my sons out of the hands of Labão, and bring them down again a us in the deserto."
+          "lit": "Mas eis que obtive uma terra da promissão, nas quais coisas me regozijo; sim, e sei que o Senhor livrará meus filhos das mãos de Labão e os trará novamente até nós no deserto.",
+          "dyn": "»Mas veja, recebi uma terra prometida, e nisso me alegro; sim, e sei que o Senhor livrará meus filhos das mãos de Labão e os trará de volta para nós no deserto»."
         },
         "fr": {
-          "lit": "[FR · Lit] Mais voici, I have obtained a terre de promission, in the which things I do rejoice; yea, and I know that le Seigneur will deliver my sons out of the hands of Laban, and bring them down again à us in the désert.",
-          "dyn": "[FR · Din] Mais voici, I have obtained a terre de promission, in the which things I do rejoice; yea, and I know that le Seigneur will deliver my sons out of the hands of Laban, and bring them down again à us in the désert."
+          "lit": "Mais voici, j'ai obtenu une terre de promesse, choses dont je me réjouis ; oui, et je sais que le Seigneur délivrera mes fils des mains de Laban et les ramènera vers nous dans le désert.",
+          "dyn": "» Mais vois, j'ai obtenu la promesse d'une terre promise, et je m'en réjouis ; oui, et je sais que le Seigneur délivrera mes fils des mains de Laban et les ramènera vers nous dans le désert. »"
         },
         "it": {
-          "lit": "[IT · Lit] Ma ecco, I have obtained a terra di promessa, in the which things I do rejoice; yea, and I know that il Signore will deliver my sons out of the hands of Labano, and bring them down again a us in the deserto.",
-          "dyn": "[IT · Din] Ma ecco, I have obtained a terra di promessa, in the which things I do rejoice; yea, and I know that il Signore will deliver my sons out of the hands of Labano, and bring them down again a us in the deserto."
+          "lit": "Ma ecco, ho ottenuto una terra di promessa, nelle quali cose io gioisco; sì, e so che il Signore libererà i miei figli dalle mani di Labano e li ricondurrà da noi nel deserto.",
+          "dyn": "»Ma ecco, ho ottenuto una terra promessa, e di questo gioisco; sì, e so che il Signore libererà i miei figli dalle mani di Labano e li riporterà da noi nel deserto»."
         },
         "de": {
-          "lit": "[DE · Lit] Aber siehe, I have obtained a verheißenes Land, in the which things I do rejoice; yea, and I know that der Herr will deliver my sons out of the hands of Laban, and bring them down again zu us in the Wildnis.",
-          "dyn": "[DE · Din] Aber siehe, I have obtained a verheißenes Land, in the which things I do rejoice; yea, and I know that der Herr will deliver my sons out of the hands of Laban, and bring them down again zu us in the Wildnis."
+          "lit": "Aber siehe, ich habe ein Land der Verheißung erlangt, worüber ich mich freue; ja, und ich weiß, dass der Herr meine Söhne aus den Händen Labans befreien und sie wieder zu uns in die Wildnis herabbringen wird.",
+          "dyn": "»Doch siehe, mir wurde ein verheißenes Land zugesagt, und darüber freue ich mich; ja, und ich weiß, dass der Herr meine Söhne aus Labans Händen retten und wieder zu uns in die Wildnis zurückbringen wird.«"
         }
       }
     },
@@ -186,32 +254,33 @@
       "en": "And after this manner of language did my father, Lehi, comfort my mother, Sariah, concerning us, while we journeyed in the wilderness up to the land of Jerusalem, to obtain the record of the Jews.",
       "breakAfter": true,
       "refs": [
-        "1nephi-2:20"
+        "1nephi-3:3",
+        "1nephi-3:4"
       ],
       "inlineRefs": [],
       "translations": {
         "en": {
-          "dyn": "And after this manner of language did my father, Lehi, comfort my mother, Sariah, concerning us, while we journeyed in the wilderness up to the land of Jerusalem, to obtain the record of the Jews."
+          "dyn": "With words like these my father, Lehi, comforted my mother, Sariah, about us while we were traveling through the wilderness up to the land of Jerusalem to obtain the record of the Jews."
         },
         "es": {
-          "lit": "[ES · Lit] And after this manner of language did my padre, Lehi, comfort my madre, Saríah, concerning us, while we journeyed in the desierto up to the land of Jerusalén, to obtain the registro of the judíos.",
-          "dyn": "[ES · Din] And after this manner of language did my padre, Lehi, comfort my madre, Saríah, concerning us, while we journeyed in the desierto up to the land of Jerusalén, to obtain the registro of the judíos."
+          "lit": "Y con esta manera de hablar consoló mi padre, Lehi, a mi madre, Saríah, respecto a nosotros, mientras viajábamos en el desierto subiendo a la tierra de Jerusalén para obtener los anales de los judíos.",
+          "dyn": "Con palabras así consolaba mi padre, Lehi, a mi madre, Saríah, respecto a nosotros, mientras viajábamos por el desierto rumbo a Jerusalén para conseguir los registros de los judíos."
         },
         "pt": {
-          "lit": "[PT · Lit] And after this manner of language did my pai, Leí, comfort my mãe, Saria, concerning us, while we journeyed in the deserto up to the land of Jerusalém, to obtain the registro of the judeus.",
-          "dyn": "[PT · Din] And after this manner of language did my pai, Leí, comfort my mãe, Saria, concerning us, while we journeyed in the deserto up to the land of Jerusalém, to obtain the registro of the judeus."
+          "lit": "E dessa maneira de falar consolou meu pai, Leí, a minha mãe, Saria, a nosso respeito, enquanto viajávamos no deserto subindo à terra de Jerusalém para obter o registro dos judeus.",
+          "dyn": "Foi com palavras assim que meu pai, Leí, consolou minha mãe, Saria, a nosso respeito, enquanto viajávamos pelo deserto rumo a Jerusalém para buscar os registros dos judeus."
         },
         "fr": {
-          "lit": "[FR · Lit] And after this manner of language did my père, Léhi, comfort my mère, Sariah, concerning us, while we journeyed in the désert up to the land of Jérusalem, to obtain the récit of the Juifs.",
-          "dyn": "[FR · Din] And after this manner of language did my père, Léhi, comfort my mère, Sariah, concerning us, while we journeyed in the désert up to the land of Jérusalem, to obtain the récit of the Juifs."
+          "lit": "Et c'est en ces termes que mon père, Léhi, consola ma mère, Sariah, à notre sujet, tandis que nous voyagions dans le désert en montant vers le pays de Jérusalem pour obtenir les annales des Juifs.",
+          "dyn": "C'est par de telles paroles que mon père, Léhi, réconforta ma mère, Sariah, à notre sujet pendant que nous traversions le désert vers Jérusalem pour rapporter les annales des Juifs."
         },
         "it": {
-          "lit": "[IT · Lit] And after this manner of language did my padre, Lehi, comfort my madre, Saria, concerning us, while we journeyed in the deserto up to the land of Gerusalemme, to obtain the resoconto of the Giudei.",
-          "dyn": "[IT · Din] And after this manner of language did my padre, Lehi, comfort my madre, Saria, concerning us, while we journeyed in the deserto up to the land of Gerusalemme, to obtain the resoconto of the Giudei."
+          "lit": "E con questo modo di parlare mio padre, Lehi, confortò mia madre, Saria, riguardo a noi, mentre viaggiavamo nel deserto salendo verso la terra di Gerusalemme per ottenere gli annali dei Giudei.",
+          "dyn": "Con parole simili mio padre, Lehi, confortava mia madre, Saria, riguardo a noi, mentre percorrevamo il deserto verso Gerusalemme per ottenere gli annali dei Giudei."
         },
         "de": {
-          "lit": "[DE · Lit] And after this manner of language did my Vater, Lehi, comfort my Mutter, Saria, concerning us, while we journeyed in the Wildnis up to the land of Jerusalem, to obtain the Bericht of the Juden.",
-          "dyn": "[DE · Din] And after this manner of language did my Vater, Lehi, comfort my Mutter, Saria, concerning us, while we journeyed in the Wildnis up to the land of Jerusalem, to obtain the Bericht of the Juden."
+          "lit": "Und auf diese Weise tröstete mein Vater Lehi meine Mutter Saria unsertwegen, während wir in der Wildnis hinauf in das Land Jerusalem zogen, um den Bericht der Juden zu erlangen.",
+          "dyn": "Mit solchen Worten tröstete mein Vater Lehi meine Mutter Saria unsertwegen, während wir durch die Wildnis hinauf nach Jerusalem zogen, um die Aufzeichnungen der Juden zu holen."
         }
       }
     },
@@ -220,32 +289,33 @@
       "en": "And when we had returned to the tent of my father, behold their joy was full, and my mother was comforted.",
       "breakAfter": false,
       "refs": [
-        "1nephi-2:20"
+        "1nephi-2:15",
+        "1nephi-5:1"
       ],
       "inlineRefs": [],
       "translations": {
         "en": {
-          "dyn": "And when we had returned to the tent of my father, behold their joy was full, and my mother was comforted."
+          "dyn": "When we returned to my father's tent, their joy was complete, and my mother was comforted."
         },
         "es": {
-          "lit": "[ES · Lit] And when we had returned to the tienda of my padre, behold their joy was full, and my madre was comforted.",
-          "dyn": "[ES · Din] And when we had returned to the tienda of my padre, behold their joy was full, and my madre was comforted."
+          "lit": "Y cuando hubimos regresado a la tienda de mi padre, he aquí, su gozo fue completo, y mi madre fue consolada.",
+          "dyn": "Cuando regresamos a la tienda de mi padre, su alegría fue completa y mi madre quedó consolada."
         },
         "pt": {
-          "lit": "[PT · Lit] And when we had returned to the tenda of my pai, behold their joy was full, and my mãe was comforted.",
-          "dyn": "[PT · Din] And when we had returned to the tenda of my pai, behold their joy was full, and my mãe was comforted."
+          "lit": "E, quando voltamos à tenda de meu pai, eis que a alegria deles foi completa, e minha mãe foi consolada.",
+          "dyn": "Quando voltamos à tenda de meu pai, a alegria deles foi plena e minha mãe ficou consolada."
         },
         "fr": {
-          "lit": "[FR · Lit] And when we had returned to the tente of my père, behold their joy was full, and my mère was comforted.",
-          "dyn": "[FR · Din] And when we had returned to the tente of my père, behold their joy was full, and my mère was comforted."
+          "lit": "Et lorsque nous fûmes revenus à la tente de mon père, voici, leur joie fut pleine, et ma mère fut consolée.",
+          "dyn": "Quand nous sommes revenus à la tente de mon père, leur joie fut totale et ma mère fut consolée."
         },
         "it": {
-          "lit": "[IT · Lit] And when we had returned to the tenda of my padre, behold their joy was full, and my madre was comforted.",
-          "dyn": "[IT · Din] And when we had returned to the tenda of my padre, behold their joy was full, and my madre was comforted."
+          "lit": "E quando fummo tornati alla tenda di mio padre, ecco, la loro gioia fu piena, e mia madre fu confortata.",
+          "dyn": "Quando tornammo alla tenda di mio padre, la loro gioia fu piena e mia madre fu consolata."
         },
         "de": {
-          "lit": "[DE · Lit] And when we had returned to the Zelt of my Vater, behold their joy was full, and my Mutter was comforted.",
-          "dyn": "[DE · Din] And when we had returned to the Zelt of my Vater, behold their joy was full, and my Mutter was comforted."
+          "lit": "Und als wir zum Zelt meines Vaters zurückgekehrt waren, siehe, da war ihre Freude vollkommen, und meine Mutter war getröstet.",
+          "dyn": "Als wir zum Zelt meines Vaters zurückkehrten, war ihre Freude vollkommen, und meine Mutter war getröstet."
         }
       }
     },
@@ -254,32 +324,68 @@
       "en": "And she spake, saying: Now I know of a surety that the Lord hath commanded my husband to flee into the wilderness; yea, and I also know of a surety that the Lord hath protected my sons, and delivered them out of the hands of Laban, and given them power whereby they could accomplish the thing which the Lord hath commanded them. And after this manner of language did she speak.",
       "breakAfter": false,
       "refs": [
-        "1nephi-2:20"
+        "1nephi-3:7",
+        "1nephi-4:1"
       ],
-      "inlineRefs": [],
+      "inlineRefs": [
+        {
+          "en": "accomplish the thing which the Lord hath commanded them",
+          "enDyn": "accomplish what the Lord commanded them to do",
+          "es": {
+            "lit": "cumplir lo que el Señor les ha mandado",
+            "dyn": "cumplir lo que el Señor les mandó"
+          },
+          "pt": {
+            "lit": "cumprir o que o Senhor lhes ordenou",
+            "dyn": "cumprir o que o Senhor lhes ordenou"
+          },
+          "fr": {
+            "lit": "accomplir la chose que le Seigneur leur a commandée",
+            "dyn": "accomplir ce que le Seigneur leur avait commandé"
+          },
+          "it": {
+            "lit": "compiere la cosa che il Signore ha loro comandato",
+            "dyn": "compiere ciò che il Signore aveva loro comandato"
+          },
+          "de": {
+            "lit": "das vollbringen konnten, was der Herr ihnen geboten hat",
+            "dyn": "zu vollbringen, was der Herr ihnen geboten hatte"
+          },
+          "refs": [
+            "1nephi-3:7",
+            "1nephi-4:1"
+          ]
+        }
+      ],
       "translations": {
         "en": {
-          "dyn": "And she spake, saying: Now I know of a surety that the Lord hath commanded my husband to flee into the wilderness; yea, and I also know of a surety that the Lord hath protected my sons, and delivered them out of the hands of Laban, and given them power whereby they could accomplish the thing which the Lord hath commanded them. And after this manner of language did she speak."
+          "dyn": "She said: \"Now I know for certain that the Lord commanded my husband to flee into the wilderness; yes, and I also know for certain that the Lord protected my sons, rescued them from Laban's hands, and gave them power to accomplish what the Lord commanded them to do.\" That is how she spoke.",
+          "note": "Sariah echoes Nephi's exact covenant formula from 1 Nephi 3:7 ('accomplish the thing which the Lord hath commanded'), marking her own spiritual confirmation."
         },
         "es": {
-          "lit": "Y ella habló, diciendo: Ahora sé con certeza que el Señor ha mandado a mi esposo que huya al desierto; sí, y también sé con certeza que el Señor ha protegido a mis hijos, y los ha librado de las manos de Labán, y les ha dado poder por medio del cual pudieron cumplir aquello que el Señor les había mandado. Y de esta manera habló ella.",
-          "dyn": "Entonces ella dijo: «Ahora sé con toda certeza que el Señor ordenó a mi esposo huir al desierto; y también sé que Dios protegió a mis hijos, los libró de Labán y les dio fuerza para cumplir lo que les había mandado»."
+          "lit": "Y habló, diciendo: Ahora sé con certeza que el Señor ha mandado a mi esposo huir al desierto; sí, y también sé con certeza que el Señor ha protegido a mis hijos, y los ha librado de las manos de Labán, y les ha dado poder mediante el cual pudieron cumplir lo que el Señor les ha mandado. Y con esta manera de hablar se expresó.",
+          "dyn": "Entonces dijo: «Ahora sé con toda seguridad que el Señor le ordenó a mi esposo huir al desierto; sí, y también sé con seguridad que el Señor protegió a mis hijos, los libró de las manos de Labán y les dio poder para cumplir lo que el Señor les mandó». Con palabras así se expresó.",
+          "note": "Saríah retoma la misma expresión de fe de Nefi en 1 Nefi 3:7 («cumplir lo que el Señor ha mandado»), sellando su propio testimonio."
         },
         "pt": {
-          "lit": "[PT · Lit] And she spake, saying: Now I know of a surety that o Senhor hath ordenou my husband to flee into the deserto; yea, and I also know of a surety that o Senhor hath protected my sons, and delivered them out of the hands of Labão, and given them power whereby they could accomplish the thing which o Senhor hath ordenou them. And after this manner of language did she speak.",
-          "dyn": "[PT · Din] And she spake, saying: Now I know of a surety that o Senhor hath ordenou my husband to flee into the deserto; yea, and I also know of a surety that o Senhor hath protected my sons, and delivered them out of the hands of Labão, and given them power whereby they could accomplish the thing which o Senhor hath ordenou them. And after this manner of language did she speak."
+          "lit": "E falou, dizendo: Agora sei com certeza que o Senhor ordenou a meu marido que fugisse para o deserto; sim, e também sei com certeza que o Senhor protegeu meus filhos, e os livrou das mãos de Labão, e deu-lhes poder pelo qual puderam cumprir o que o Senhor lhes ordenou. E dessa maneira de falar ela se expressou.",
+          "dyn": "Ela disse: «Agora tenho certeza de que o Senhor ordenou ao meu marido que fugisse para o deserto; sim, e também tenho certeza de que o Senhor protegeu meus filhos, livrou-os das mãos de Labão e deu-lhes poder para cumprir o que o Senhor lhes ordenou». Foi assim que ela falou.",
+          "note": "Saria ecoa a própria fórmula de fé de Néfi em 1 Néfi 3:7 («cumprir o que o Senhor ordenou»), expressando sua confirmação pessoal."
         },
         "fr": {
-          "lit": "[FR · Lit] And she spake, saying: Now I know of a surety that le Seigneur hath commanda my husband to flee into the désert; yea, and I also know of a surety that le Seigneur hath protected my sons, and delivered them out of the hands of Laban, and given them power whereby they could accomplish the thing which le Seigneur hath commanda them. And after this manner of language did she speak.",
-          "dyn": "[FR · Din] And she spake, saying: Now I know of a surety that le Seigneur hath commanda my husband to flee into the désert; yea, and I also know of a surety that le Seigneur hath protected my sons, and delivered them out of the hands of Laban, and given them power whereby they could accomplish the thing which le Seigneur hath commanda them. And after this manner of language did she speak."
+          "lit": "Et elle parla, disant : Maintenant je sais avec certitude que le Seigneur a commandé à mon mari de fuir dans le désert ; oui, et je sais aussi avec certitude que le Seigneur a protégé mes fils, et les a délivrés des mains de Laban, et leur a donné le pouvoir par lequel ils ont pu accomplir la chose que le Seigneur leur a commandée. Et c'est en ces termes qu'elle parla.",
+          "dyn": "Elle déclara : « Maintenant je sais avec certitude que le Seigneur a ordonné à mon mari de fuir au désert ; oui, et je sais aussi avec certitude que le Seigneur a protégé mes fils, les a délivrés des mains de Laban et leur a donné le pouvoir d'accomplir ce que le Seigneur leur avait commandé. » C'est ainsi qu'elle s'exprima.",
+          "note": "Sariah reprend la formulation exacte de Néphi en 1 Néphi 3:7, témoignant de sa propre confirmation spirituelle."
         },
         "it": {
-          "lit": "[IT · Lit] And she spake, saying: Now I know of a surety that il Signore hath comandò my husband to flee into the deserto; yea, and I also know of a surety that il Signore hath protected my sons, and delivered them out of the hands of Labano, and given them power whereby they could accomplish the thing which il Signore hath comandò them. And after this manner of language did she speak.",
-          "dyn": "[IT · Din] And she spake, saying: Now I know of a surety that il Signore hath comandò my husband to flee into the deserto; yea, and I also know of a surety that il Signore hath protected my sons, and delivered them out of the hands of Labano, and given them power whereby they could accomplish the thing which il Signore hath comandò them. And after this manner of language did she speak."
+          "lit": "Ed ella parlò, dicendo: Ora so con certezza che il Signore ha comandato a mio marito di fuggire nel deserto; sì, e so anche con certezza che il Signore ha protetto i miei figli, e li ha liberati dalle mani di Labano, e ha dato loro potere mediante il quale poterono compiere la cosa che il Signore ha loro comandato. E con questo modo di parlare ella parlò.",
+          "dyn": "Disse: «Ora so con certezza che il Signore ha comandato a mio marito di fuggire nel deserto; sì, e so anche con certezza che il Signore ha protetto i miei figli, li ha liberati dalle mani di Labano e ha dato loro il potere di compiere ciò che il Signore aveva loro comandato». Così parlò.",
+          "note": "Saria riprende la stessa formula di fede di Nefi in 1 Nefi 3:7, segnando la propria conferma personale."
         },
         "de": {
-          "lit": "[DE · Lit] And she spake, saying: Now I know of a surety that der Herr hath gebot my husband to flee into the Wildnis; yea, and I also know of a surety that der Herr hath protected my sons, and delivered them out of the hands of Laban, and given them power whereby they could accomplish the thing which der Herr hath gebot them. And after this manner of language did she speak.",
-          "dyn": "[DE · Din] And she spake, saying: Now I know of a surety that der Herr hath gebot my husband to flee into the Wildnis; yea, and I also know of a surety that der Herr hath protected my sons, and delivered them out of the hands of Laban, and given them power whereby they could accomplish the thing which der Herr hath gebot them. And after this manner of language did she speak."
+          "lit": "Und sie sprach und sagte: Nun weiß ich mit Gewissheit, dass der Herr meinem Mann geboten hat, in die Wildnis zu fliehen; ja, und ich weiß auch mit Gewissheit, dass der Herr meine Söhne beschützt und sie aus den Händen Labans befreit und ihnen Macht gegeben hat, wodurch sie das vollbringen konnten, was der Herr ihnen geboten hat. Und auf diese Weise sprach sie.",
+          "dyn": "Sie sagte: »Jetzt weiß ich mit Gewissheit, dass der Herr meinem Mann geboten hat, in die Wildnis zu fliehen; ja, und ich weiß auch gewiss, dass der Herr meine Söhne beschützt, sie aus Labans Händen gerettet und ihnen Kraft gegeben hat, zu vollbringen, was der Herr ihnen geboten hatte.« So sprach sie.",
+          "note": "Saria greift Nephis Glaubenswortlaut aus 1 Nephi 3:7 auf und bezeugt damit ihre eigene Bestätigung."
         }
       }
     },
@@ -288,32 +394,66 @@
       "en": "And it came to pass that they did rejoice exceedingly, and did offer sacrifice and burnt offerings unto the Lord; and they gave thanks unto the God of Israel.",
       "breakAfter": true,
       "refs": [
-        "1nephi-2:20"
+        "1nephi-2:7"
       ],
-      "inlineRefs": [],
+      "inlineRefs": [
+        {
+          "en": "sacrifice and burnt offerings",
+          "enDyn": "sacrifices and burnt offerings",
+          "es": {
+            "lit": "sacrificios y holocaustos",
+            "dyn": "sacrificios y holocaustos"
+          },
+          "pt": {
+            "lit": "sacrifícios e holocaustos",
+            "dyn": "sacrifícios e holocaustos"
+          },
+          "fr": {
+            "lit": "des sacrifices et des holocaustes",
+            "dyn": "des sacrifices et des holocaustes"
+          },
+          "it": {
+            "lit": "sacrifici e olocausti",
+            "dyn": "sacrifici e olocausti"
+          },
+          "de": {
+            "lit": "Schlachtopfer und Brandopfer",
+            "dyn": "Opfer und Brandopfer"
+          },
+          "refs": [
+            "1nephi-2:7"
+          ]
+        }
+      ],
       "translations": {
         "en": {
-          "dyn": "And it came to pass that they did rejoice exceedingly, and did offer sacrifice and burnt offerings unto the Lord; and they gave thanks unto the God of Israel."
+          "dyn": "They rejoiced deeply, offered sacrifices and burnt offerings to the Lord, and gave thanks to the God of Israel.",
+          "note": "Thanksgiving sacrifices ('todah' / peace offerings alongside burnt offerings) were customary under the Law of Moses after safe deliverance."
         },
         "es": {
-          "lit": "[ES · Lit] Y aconteció que they did rejoice exceedingly, and did offer sacrifice and burnt offerings a el Señor; and they gave thanks a the Dios of Israel.",
-          "dyn": "[ES · Din] Y aconteció que they did rejoice exceedingly, and did offer sacrifice and burnt offerings a el Señor; and they gave thanks a the Dios of Israel."
+          "lit": "Y aconteció que se regocijaron en extremo, y ofrecieron sacrificios y holocaustos al Señor; y dieron gracias al Dios de Israel.",
+          "dyn": "Entonces se alegraron muchísimo, ofrecieron sacrificios y holocaustos al Señor y dieron gracias al Dios de Israel.",
+          "note": "Bajo la ley de Moisés, los sacrificios de acción de gracias acompañados de holocaustos eran habituales tras una liberación."
         },
         "pt": {
-          "lit": "[PT · Lit] E aconteceu que they did rejoice exceedingly, and did offer sacrifice and burnt offerings a o Senhor; and they gave thanks a the Deus of Israel.",
-          "dyn": "[PT · Din] E aconteceu que they did rejoice exceedingly, and did offer sacrifice and burnt offerings a o Senhor; and they gave thanks a the Deus of Israel."
+          "lit": "E aconteceu que se regozijaram extremamente, e ofereceram sacrifícios e holocaustos ao Senhor; e deram graças ao Deus de Israel.",
+          "dyn": "Eles se alegraram muito, ofereceram sacrifícios e holocaustos ao Senhor e deram graças ao Deus de Israel.",
+          "note": "Sob a Lei de Moisés, sacrifícios de ação de graças acompanhados de holocaustos eram comuns após um livramento."
         },
         "fr": {
-          "lit": "[FR · Lit] Et il arriva que they did rejoice exceedingly, and did offer sacrifice and burnt offerings à le Seigneur; and they gave thanks à the Dieu of Israël.",
-          "dyn": "[FR · Din] Et il arriva que they did rejoice exceedingly, and did offer sacrifice and burnt offerings à le Seigneur; and they gave thanks à the Dieu of Israël."
+          "lit": "Et il arriva qu'ils se réjouirent extrêmement, et offrirent des sacrifices et des holocaustes au Seigneur ; et ils rendirent grâces au Dieu d'Israël.",
+          "dyn": "Ils se réjouirent profondément, offrirent des sacrifices et des holocaustes au Seigneur et rendirent grâce au Dieu d'Israël.",
+          "note": "Selon la loi de Moïse, les sacrifices d'action de grâce accompagnés d'holocaustes suivaient une délivrance."
         },
         "it": {
-          "lit": "[IT · Lit] E avvenne che they did rejoice exceedingly, and did offer sacrifice and burnt offerings a il Signore; and they gave thanks a the Dio of Israele.",
-          "dyn": "[IT · Din] E avvenne che they did rejoice exceedingly, and did offer sacrifice and burnt offerings a il Signore; and they gave thanks a the Dio of Israele."
+          "lit": "E avvenne che gioirono estremamente, e offrirono sacrifici e olocausti al Signore; e resero grazie al Dio d'Israele.",
+          "dyn": "Gioirono moltissimo, offrirono sacrifici e olocausti al Signore e resero grazie al Dio d'Israele.",
+          "note": "Secondo la legge di Mosè, i sacrifici di ringraziamento insieme agli olocausti erano consueti dopo una liberazione."
         },
         "de": {
-          "lit": "[DE · Lit] Und es begab sich, dass they did rejoice exceedingly, and did offer sacrifice and burnt offerings zu der Herr; and they gave thanks zu the Gott of Israel.",
-          "dyn": "[DE · Din] Und es begab sich, dass they did rejoice exceedingly, and did offer sacrifice and burnt offerings zu der Herr; and they gave thanks zu the Gott of Israel."
+          "lit": "Und es begab sich, dass sie sich überaus freuten und dem Herrn Schlachtopfer und Brandopfer darbrachten; und sie dankten dem Gott Israels.",
+          "dyn": "Sie freuten sich überaus, brachten dem Herrn Opfer und Brandopfer dar und dankten dem Gott Israels.",
+          "note": "Nach dem Gesetz des Mose waren Dank- und Brandopfer nach einer Errettung üblich."
         }
       }
     },
@@ -322,32 +462,63 @@
       "en": "And after they had given thanks unto the God of Israel, my father, Lehi, took the records which were engraven upon the plates of brass, and he did search them from the beginning.",
       "breakAfter": false,
       "refs": [
-        "1nephi-2:20"
+        "1nephi-3:3",
+        "1nephi-4:24",
+        "1nephi-4:38"
       ],
-      "inlineRefs": [],
+      "inlineRefs": [
+        {
+          "en": "plates of brass",
+          "enDyn": "brass plates",
+          "es": {
+            "lit": "planchas de bronce",
+            "dyn": "planchas de bronce"
+          },
+          "pt": {
+            "lit": "placas de latão",
+            "dyn": "placas de latão"
+          },
+          "fr": {
+            "lit": "plaques d'airain",
+            "dyn": "plaques d'airain"
+          },
+          "it": {
+            "lit": "tavole di ottone",
+            "dyn": "tavole di ottone"
+          },
+          "de": {
+            "lit": "Platten aus Messing",
+            "dyn": "Messingplatten"
+          },
+          "refs": [
+            "1nephi-3:3",
+            "1nephi-5:18"
+          ]
+        }
+      ],
       "translations": {
         "en": {
-          "dyn": "And after they had given thanks unto the God of Israel, my father, Lehi, took the records which were engraven upon the plates of brass, and he did search them from the beginning."
+          "dyn": "After they had given thanks to the God of Israel, my father, Lehi, took the records engraved on the brass plates and examined them from the very beginning."
         },
         "es": {
-          "lit": "[ES · Lit] And after they had given thanks a the Dios of Israel, my padre, Lehi, took the anales which were engraven upon the planchas de bronce, and he did search them from the beginning.",
-          "dyn": "[ES · Din] And after they had given thanks a the Dios of Israel, my padre, Lehi, took the anales which were engraven upon the planchas de bronce, and he did search them from the beginning."
+          "lit": "Y después que hubieron dado gracias al Dios de Israel, mi padre, Lehi, tomó los anales que estaban grabados sobre las planchas de bronce, y los escudriñó desde el principio.",
+          "dyn": "Después de dar gracias al Dios de Israel, mi padre, Lehi, tomó los registros grabados en las planchas de bronce y los examinó desde el principio."
         },
         "pt": {
-          "lit": "[PT · Lit] And after they had given thanks a the Deus of Israel, my pai, Leí, took the registros which were engraven upon the placas de latão, and he did search them from the beginning.",
-          "dyn": "[PT · Din] And after they had given thanks a the Deus of Israel, my pai, Leí, took the registros which were engraven upon the placas de latão, and he did search them from the beginning."
+          "lit": "E, depois de terem dado graças ao Deus de Israel, meu pai, Leí, tomou os registros que estavam gravados nas placas de latão e examinou-os desde o princípio.",
+          "dyn": "Depois de darem graças ao Deus de Israel, meu pai, Leí, pegou os registros gravados nas placas de latão e os examinou desde o começo."
         },
         "fr": {
-          "lit": "[FR · Lit] And after they had given thanks à the Dieu of Israël, my père, Léhi, took the annales which were engraven upon the plaques d'airain, and he did search them from the beginning.",
-          "dyn": "[FR · Din] And after they had given thanks à the Dieu of Israël, my père, Léhi, took the annales which were engraven upon the plaques d'airain, and he did search them from the beginning."
+          "lit": "Et après qu'ils eurent rendu grâces au Dieu d'Israël, mon père, Léhi, prit les annales qui étaient gravées sur les plaques d'airain, et il les sonda depuis le commencement.",
+          "dyn": "Après avoir rendu grâce au Dieu d'Israël, mon père, Léhi, prit les annales gravées sur les plaques d'airain et les examina depuis le début."
         },
         "it": {
-          "lit": "[IT · Lit] And after they had given thanks a the Dio of Israele, my padre, Lehi, took the annali which were engraven upon the tavole di ottone, and he did search them from the beginning.",
-          "dyn": "[IT · Din] And after they had given thanks a the Dio of Israele, my padre, Lehi, took the annali which were engraven upon the tavole di ottone, and he did search them from the beginning."
+          "lit": "E dopo che ebbero reso grazie al Dio d'Israele, mio padre, Lehi, prese gli annali che erano incisi sulle tavole di ottone e li scrutò fin dal principio.",
+          "dyn": "Dopo aver reso grazie al Dio d'Israele, mio padre, Lehi, prese gli annali incisi sulle tavole di ottone e li esaminò fin dall'inizio."
         },
         "de": {
-          "lit": "[DE · Lit] And after they had given thanks zu the Gott of Israel, my Vater, Lehi, took the Aufzeichnungen which were engraven upon the Messingplatten, and he did search them from the beginning.",
-          "dyn": "[DE · Din] And after they had given thanks zu the Gott of Israel, my Vater, Lehi, took the Aufzeichnungen which were engraven upon the Messingplatten, and he did search them from the beginning."
+          "lit": "Und nachdem sie dem Gott Israels gedankt hatten, nahm mein Vater Lehi die Aufzeichnungen, die auf den Platten aus Messing eingraviert waren, und erforschte sie von Anfang an.",
+          "dyn": "Nachdem sie dem Gott Israels gedankt hatten, nahm mein Vater Lehi die auf den Messingplatten eingravierten Aufzeichnungen und studierte sie von Anfang an."
         }
       }
     },
@@ -356,39 +527,68 @@
       "en": "And he beheld that they did contain the five books of Moses, which gave an account of the creation of the world, and also of Adam and Eve, who were our first parents;",
       "breakAfter": false,
       "refs": [
-        "1nephi-3:3",
-        "1nephi-3:20"
+        "gen-1:1",
+        "gen-1:27"
       ],
-      "inlineRefs": [],
+      "inlineRefs": [
+        {
+          "en": "creation of the world",
+          "enDyn": "creation of the world",
+          "es": {
+            "lit": "creación del mundo",
+            "dyn": "creación del mundo"
+          },
+          "pt": {
+            "lit": "criação do mundo",
+            "dyn": "criação do mundo"
+          },
+          "fr": {
+            "lit": "création du monde",
+            "dyn": "création du monde"
+          },
+          "it": {
+            "lit": "creazione del mondo",
+            "dyn": "creazione del mondo"
+          },
+          "de": {
+            "lit": "Erschaffung der Welt",
+            "dyn": "Erschaffung der Welt"
+          },
+          "refs": [
+            "gen-1:1",
+            "gen-1:31"
+          ]
+        }
+      ],
       "translations": {
         "en": {
-          "dyn": "And he beheld that they did contain the five books of Moses, which gave an account of the creation of the world, and also of Adam and Eve, who were our first parents;",
-          "note": "Summarizes the contents of the plates of brass: the five books of Moses, histories, and prophecies."
+          "dyn": "He saw that they contained the five books of Moses, which gave an account of the creation of the world as well as of Adam and Eve, our first parents;",
+          "note": "The Pentateuch (Torah): Genesis, Exodus, Leviticus, Numbers, and Deuteronomy."
         },
         "es": {
-          "lit": "[ES · Lit] And he beheld that they did contain the five books of Moisés, which gave an account of the creation of the world, and also of Adam and Eve, who were our first parents;",
-          "dyn": "[ES · Din] And he beheld that they did contain the five books of Moisés, which gave an account of the creation of the world, and also of Adam and Eve, who were our first parents;",
-          "note": "Resume el contenido de las planchas de bronce: los cinco libros de Moisés, crónicas y profecías."
+          "lit": "Y vio que contenían los cinco libros de Moisés, los cuales daban una relación de la creación del mundo, y también de Adán y Eva, quienes fueron nuestros primeros padres;",
+          "dyn": "Vio que contenían los cinco libros de Moisés, que relataban la creación del mundo y también la historia de Adán y Eva, nuestros primeros padres;",
+          "note": "El Pentateuco (la Torá): Génesis, Éxodo, Levítico, Números y Deuteronomio."
         },
         "pt": {
-          "lit": "[PT · Lit] And he beheld that they did contain the five books of Moisés, which gave an account of the creation of the world, and also of Adam and Eve, who were our first parents;",
-          "dyn": "[PT · Din] And he beheld that they did contain the five books of Moisés, which gave an account of the creation of the world, and also of Adam and Eve, who were our first parents;",
-          "note": "Resume o conteúdo das placas de latão: os cinco livros de Moisés, crônicas e profecias."
+          "lit": "E viu que continham os cinco livros de Moisés, os quais davam um relato da criação do mundo, e também de Adão e Eva, que foram nossos primeiros pais;",
+          "dyn": "Ele viu que continham os cinco livros de Moisés, com o relato da criação do mundo e também de Adão e Eva, nossos primeiros pais;",
+          "note": "O Pentateuco (a Torá): Gênesis, Êxodo, Levítico, Números e Deuteronômio."
         },
         "fr": {
-          "lit": "[FR · Lit] And he beheld that they did contain the five books of Moïse, which gave an account of the creation of the world, and also of Adam and Eve, who were our first parents;",
-          "dyn": "[FR · Din] And he beheld that they did contain the five books of Moïse, which gave an account of the creation of the world, and also of Adam and Eve, who were our first parents;",
-          "note": "Résume le contenu des plaques d'airain : les cinq livres de Moïse, chroniques et prophéties."
+          "lit": "Et il vit qu'elles contenaient les cinq livres de Moïse, qui donnaient le récit de la création du monde, et aussi d'Adam et Ève, qui furent nos premiers parents ;",
+          "dyn": "Il constata qu'elles contenaient les cinq livres de Moïse, relatant la création du monde ainsi que l'histoire d'Adam et Ève, nos premiers parents ;",
+          "note": "Le Pentateuque (la Torah) : Genèse, Exode, Lévitique, Nombres et Deutéronome."
         },
         "it": {
-          "lit": "[IT · Lit] And he beheld that they did contain the five books of Mosè, which gave an account of the creation of the world, and also of Adam and Eve, who were our first parents;",
-          "dyn": "[IT · Din] And he beheld that they did contain the five books of Mosè, which gave an account of the creation of the world, and also of Adam and Eve, who were our first parents;",
-          "note": "Riassume il contenuto delle tavole di ottone: i cinque libri di Mosè, cronache e profezie."
+          "lit": "E vide che contenevano i cinque libri di Mosè, i quali davano un resoconto della creazione del mondo, e anche di Adamo ed Eva, che furono i nostri primi genitori;",
+          "dyn": "Vide che contenevano i cinque libri di Mosè, con il racconto della creazione del mondo e anche di Adamo ed Eva, i nostri primi genitori;",
+          "note": "Il Pentateuco (la Torah): Genesi, Esodo, Levitico, Numeri e Deuteronomio."
         },
         "de": {
-          "lit": "[DE · Lit] And he beheld that they did contain the five books of Mose, which gave an account of the creation of the world, and also of Adam and Eve, who were our first parents;",
-          "dyn": "[DE · Din] And he beheld that they did contain the five books of Mose, which gave an account of the creation of the world, and also of Adam and Eve, who were our first parents;",
-          "note": "Fasst den Inhalt der Messingplatten zusammen: die fünf Bücher Mose, Chroniken und Prophezeiungen."
+          "lit": "Und er sah, dass sie die fünf Bücher Moses enthielten, die einen Bericht über die Erschaffung der Welt gaben und auch über Adam und Eva, die unsere ersten Eltern waren;",
+          "dyn": "Er sah, dass sie die fünf Bücher Mose enthielten, die von der Erschaffung der Welt sowie von Adam und Eva, unseren ersten Eltern, berichteten;",
+          "note": "Der Pentateuch (die Tora): Genesis, Exodus, Levitikus, Numeri und Deuteronomium."
         }
       }
     },
@@ -397,66 +597,101 @@
       "en": "And also a record of the Jews from the beginning, even down to the commencement of the reign of Zedekiah, king of Judah;",
       "breakAfter": false,
       "refs": [
-        "1nephi-2:20"
+        "1nephi-1:4"
       ],
       "inlineRefs": [],
       "translations": {
         "en": {
-          "dyn": "And also a record of the Jews from the beginning, even down to the commencement of the reign of Zedekiah, king of Judah;"
+          "dyn": "and also a historical record of the Jews from the beginning down to the start of the reign of King Zedekiah of Judah;"
         },
         "es": {
-          "lit": "[ES · Lit] And also a registro of the judíos from the beginning, even down to the commencement of the reign of Sedequías, king of Judah;",
-          "dyn": "[ES · Din] And also a registro of the judíos from the beginning, even down to the commencement of the reign of Sedequías, king of Judah;"
+          "lit": "y también una historia de los judíos desde el principio, aun hasta el comienzo del reinado de Sedequías, rey de Judá;",
+          "dyn": "también contenían la historia de los judíos desde el principio hasta el comienzo del reinado de Sedequías, rey de Judá;"
         },
         "pt": {
-          "lit": "[PT · Lit] And also a registro of the judeus from the beginning, even down to the commencement of the reign of Zedequias, king of Judah;",
-          "dyn": "[PT · Din] And also a registro of the judeus from the beginning, even down to the commencement of the reign of Zedequias, king of Judah;"
+          "lit": "e também um registro dos judeus desde o princípio, até o começo do reinado de Zedequias, rei de Judá;",
+          "dyn": "também traziam a história dos judeus desde o início até o começo do reinado de Zedequias, rei de Judá;"
         },
         "fr": {
-          "lit": "[FR · Lit] And also a récit of the Juifs from the beginning, even down to the commencement of the reign of Sédécias, king of Judah;",
-          "dyn": "[FR · Din] And also a récit of the Juifs from the beginning, even down to the commencement of the reign of Sédécias, king of Judah;"
+          "lit": "et aussi des annales des Juifs depuis le commencement jusqu'au début du règne de Sédécias, roi de Juda ;",
+          "dyn": "ainsi que l'histoire des Juifs depuis l'origine jusqu'au début du règne de Sédécias, roi de Juda ;"
         },
         "it": {
-          "lit": "[IT · Lit] And also a resoconto of the Giudei from the beginning, even down to the commencement of the reign of Sedechia, king of Judah;",
-          "dyn": "[IT · Din] And also a resoconto of the Giudei from the beginning, even down to the commencement of the reign of Sedechia, king of Judah;"
+          "lit": "e anche una storia dei Giudei dal principio fino all'inizio del regno di Sedechia, re di Giuda;",
+          "dyn": "inoltre una storia dei Giudei dalle origini fino all'inizio del regno di Sedechia, re di Giuda;"
         },
         "de": {
-          "lit": "[DE · Lit] And also a Bericht of the Juden from the beginning, even down to the commencement of the reign of Zedekia, king of Judah;",
-          "dyn": "[DE · Din] And also a Bericht of the Juden from the beginning, even down to the commencement of the reign of Zedekia, king of Judah;"
+          "lit": "und auch einen Bericht über die Juden von Anfang an bis zum Beginn der Regierung Zedekias, des Königs von Juda;",
+          "dyn": "außerdem eine Geschichte der Juden von den Anfängen bis zum Beginn der Herrschaft König Zedekias von Juda;"
         }
       }
     },
     {
       "v": 13,
       "en": "And also the prophecies of the holy prophets, from the beginning, even down to the commencement of the reign of Zedekiah; and also many prophecies which have been spoken by the mouth of Jeremiah.",
-      "breakAfter": false,
+      "breakAfter": true,
       "refs": [
-        "1nephi-2:20"
+        "1nephi-1:4",
+        "1nephi-1:13"
       ],
-      "inlineRefs": [],
+      "inlineRefs": [
+        {
+          "en": "Jeremiah",
+          "enDyn": "Jeremiah",
+          "es": {
+            "lit": "Jeremías",
+            "dyn": "Jeremías"
+          },
+          "pt": {
+            "lit": "Jeremias",
+            "dyn": "Jeremias"
+          },
+          "fr": {
+            "lit": "Jérémie",
+            "dyn": "Jérémie"
+          },
+          "it": {
+            "lit": "Geremia",
+            "dyn": "Geremia"
+          },
+          "de": {
+            "lit": "Jeremia",
+            "dyn": "Jeremia"
+          },
+          "refs": [
+            "1nephi-7:14"
+          ]
+        }
+      ],
       "translations": {
         "en": {
-          "dyn": "And also the prophecies of the holy prophets, from the beginning, even down to the commencement of the reign of Zedekiah; and also many prophecies which have been spoken by the mouth of Jeremiah."
+          "dyn": "as well as the prophecies of the holy prophets from the beginning down to the start of Zedekiah's reign, including many prophecies spoken by Jeremiah.",
+          "note": "Jeremiah prophesied in Jerusalem from c. 627 BC into Zedekiah's reign (597–586 BC), making him Lehi's contemporary."
         },
         "es": {
-          "lit": "[ES · Lit] And also the prophecies of the holy profetas, from the beginning, even down to the commencement of the reign of Sedequías; and also many prophecies which have been spoken by the mouth of Jeremías.",
-          "dyn": "[ES · Din] And also the prophecies of the holy profetas, from the beginning, even down to the commencement of the reign of Sedequías; and also many prophecies which have been spoken by the mouth of Jeremías."
+          "lit": "y también las profecías de los santos profetas, desde el principio, aun hasta el comienzo del reinado de Sedequías; y también muchas profecías que habían sido declaradas por boca de Jeremías.",
+          "dyn": "y también las profecías de los santos profetas desde el principio hasta el comienzo del reinado de Sedequías, incluidas muchas profecías pronunciadas por Jeremías.",
+          "note": "Jeremías profetizó en Jerusalén desde h. 627 a. C. hasta el reinado de Sedequías (597–586 a. C.), por lo que fue contemporáneo de Lehi."
         },
         "pt": {
-          "lit": "[PT · Lit] And also the prophecies of the holy profetas, from the beginning, even down to the commencement of the reign of Zedequias; and also many prophecies which have been spoken by the mouth of Jeremias.",
-          "dyn": "[PT · Din] And also the prophecies of the holy profetas, from the beginning, even down to the commencement of the reign of Zedequias; and also many prophecies which have been spoken by the mouth of Jeremias."
+          "lit": "e também as profecias dos santos profetas, desde o princípio, até o começo do reinado de Zedequias; e também muitas profecias que haviam sido proferidas pela boca de Jeremias.",
+          "dyn": "bem como as profecias dos santos profetas desde o início até o começo do reinado de Zedequias, incluindo muitas profecias anunciadas por Jeremias.",
+          "note": "Jeremias profetizou em Jerusalém desde c. 627 a.C. até o reinado de Zedequias (597–586 a.C.), sendo contemporâneo de Leí."
         },
         "fr": {
-          "lit": "[FR · Lit] And also the prophecies of the holy prophètes, from the beginning, even down to the commencement of the reign of Sédécias; and also many prophecies which have been spoken by the mouth of Jérémie.",
-          "dyn": "[FR · Din] And also the prophecies of the holy prophètes, from the beginning, even down to the commencement of the reign of Sédécias; and also many prophecies which have been spoken by the mouth of Jérémie."
+          "lit": "et aussi les prophéties des saints prophètes, depuis le commencement jusqu'au début du règne de Sédécias ; et aussi beaucoup de prophéties qui avaient été prononcées par la bouche de Jérémie.",
+          "dyn": "ainsi que les prophéties des saints prophètes depuis l'origine jusqu'au début du règne de Sédécias, y compris de nombreuses prophéties prononcées par Jérémie.",
+          "note": "Jérémie exerça son ministère à Jérusalem dès v. 627 av. J.-C. jusque sous Sédécias (597–586 av. J.-C.), en tant que contemporain de Léhi."
         },
         "it": {
-          "lit": "[IT · Lit] And also the prophecies of the holy profeti, from the beginning, even down to the commencement of the reign of Sedechia; and also many prophecies which have been spoken by the mouth of Geremia.",
-          "dyn": "[IT · Din] And also the prophecies of the holy profeti, from the beginning, even down to the commencement of the reign of Sedechia; and also many prophecies which have been spoken by the mouth of Geremia."
+          "lit": "e anche le profezie dei santi profeti, dal principio fino all'inizio del regno di Sedechia; e anche molte profezie che erano state pronunciate dalla bocca di Geremia.",
+          "dyn": "e anche le profezie dei santi profeti dalle origini fino all'inizio del regno di Sedechia, comprese molte profezie pronunciate da Geremia.",
+          "note": "Geremia profetizzò a Gerusalemme dal 627 a.C. circa fino al regno di Sedechia (597–586 a.C.), risultando contemporaneo di Lehi."
         },
         "de": {
-          "lit": "[DE · Lit] And also the prophecies of the holy Propheten, from the beginning, even down to the commencement of the reign of Zedekia; and also many prophecies which have been spoken by the mouth of Jeremia.",
-          "dyn": "[DE · Din] And also the prophecies of the holy Propheten, from the beginning, even down to the commencement of the reign of Zedekia; and also many prophecies which have been spoken by the mouth of Jeremia."
+          "lit": "und auch die Prophezeiungen der heiligen Propheten von Anfang an bis zum Beginn der Regierung Zedekias; und auch viele Prophezeiungen, die durch den Mund Jeremias gesprochen worden waren.",
+          "dyn": "sowie die Prophezeiungen der heiligen Propheten von den Anfängen bis zum Beginn der Herrschaft Zedekias, darunter viele Prophezeiungen, die Jeremia verkündet hatte.",
+          "note": "Jeremia wirkte ab ca. 627 v. Chr. bis in die Zeit Zedekias (597–586 v. Chr.) in Jerusalem und war somit ein Zeitgenosse Lehis."
         }
       }
     },
@@ -465,32 +700,67 @@
       "en": "And it came to pass that my father, Lehi, also found upon the plates of brass a genealogy of his fathers; wherefore he knew that he was a descendant of Joseph; yea, even that Joseph who was the son of Jacob, who was sold into Egypt, and who was preserved by the hand of the Lord, that he might preserve his father, Jacob, and all his household from perishing with famine.",
       "breakAfter": false,
       "refs": [
-        "1nephi-6:2"
+        "1nephi-3:3",
+        "1nephi-6:1"
       ],
-      "inlineRefs": [],
+      "inlineRefs": [
+        {
+          "en": "descendant of Joseph",
+          "enDyn": "descendant of Joseph",
+          "es": {
+            "lit": "descendiente de José",
+            "dyn": "descendiente de José"
+          },
+          "pt": {
+            "lit": "descendente de José",
+            "dyn": "descendente de José"
+          },
+          "fr": {
+            "lit": "descendant de Joseph",
+            "dyn": "descendait de Joseph"
+          },
+          "it": {
+            "lit": "discendente di Giuseppe",
+            "dyn": "discendente di Giuseppe"
+          },
+          "de": {
+            "lit": "Nachkomme Josefs",
+            "dyn": "Nachkomme Josefs"
+          },
+          "refs": [
+            "1nephi-5:16"
+          ]
+        }
+      ],
       "translations": {
         "en": {
-          "dyn": "And it came to pass that my father, Lehi, also found upon the plates of brass a genealogy of his fathers; wherefore he knew that he was a descendant of Joseph; yea, even that Joseph who was the son of Jacob, who was sold into Egypt, and who was preserved by the hand of the Lord, that he might preserve his father, Jacob, and all his household from perishing with famine."
+          "dyn": "My father, Lehi, also found on the brass plates a genealogy of his ancestors, so he knew he was a descendant of Joseph—the very Joseph, son of Jacob, who was sold into Egypt and preserved by the hand of the Lord so that he could save his father, Jacob, and his entire household from perishing in famine.",
+          "note": "Alma 10:3 later specifies that Lehi's lineage came through Manasseh, elder son of Joseph."
         },
         "es": {
-          "lit": "Y aconteció que mi padre Lehi también halló sobre las planchas de bronce una genealogía de sus padres; por tanto, supo que era descendiente de José; sí, aquel José que fue hijo de Jacob, que fue vendido a Egipto y que fue preservado por la mano del Señor, para que pudiese preservar a su padre Jacob y a toda su casa de perecer de hambre.",
-          "dyn": "En las planchas de bronce, Lehi también encontró su genealogía y supo que descendía de José —el hijo de Jacob vendido a Egipto a quien Dios preservó para salvar de la hambruna a su padre y a toda su familia—."
+          "lit": "Y aconteció que mi padre, Lehi, también halló sobre las planchas de bronce una genealogía de sus padres; por lo que supo que era descendiente de José; sí, aquel mismo José que fue hijo de Jacob, el que fue vendido para Egipto, y que fue preservado por la mano del Señor a fin de que preservara a su padre, Jacob, y a toda su casa de perecer de hambre.",
+          "dyn": "Mi padre, Lehi, también encontró en las planchas de bronce la genealogía de sus antepasados, y así supo que era descendiente de José, aquel hijo de Jacob que fue vendido a Egipto y preservado por la mano del Señor para salvar del hambre a su padre Jacob y a toda su familia.",
+          "note": "Más adelante, Alma 10:3 precisa que el linaje de Lehi provenía de Manasés, hijo mayor de José."
         },
         "pt": {
-          "lit": "[PT · Lit] E aconteceu que my pai, Leí, also found upon the placas de latão a genealogia of his fathers; wherefore he knew that he was a descendant of José; yea, even that José who was the son of Jacó, who was sold into Egito, and who was preserved by the hand of o Senhor, that he might preserve his pai, Jacó, and all his household from perishing with famine.",
-          "dyn": "[PT · Din] E aconteceu que my pai, Leí, also found upon the placas de latão a genealogia of his fathers; wherefore he knew that he was a descendant of José; yea, even that José who was the son of Jacó, who was sold into Egito, and who was preserved by the hand of o Senhor, that he might preserve his pai, Jacó, and all his household from perishing with famine."
+          "lit": "E aconteceu que meu pai, Leí, também encontrou nas placas de latão uma genealogia de seus pais; pelo que soube que era descendente de José; sim, aquele mesmo José que foi filho de Jacó, que foi vendido para o Egito e que foi preservado pela mão do Senhor para que pudesse preservar seu pai, Jacó, e toda a sua casa de perecerem de fome.",
+          "dyn": "Meu pai, Leí, também encontrou nas placas de latão a genealogia de seus antepassados e assim soube que era descendente de José — aquele filho de Jacó que foi vendido ao Egito e preservado pela mão do Senhor para salvar seu pai Jacó e toda a família da fome.",
+          "note": "Mais adiante, Alma 10:3 especifica que a linhagem de Leí vinha de Manassés, filho mais velho de José."
         },
         "fr": {
-          "lit": "[FR · Lit] Et il arriva que my père, Léhi, also found upon the plaques d'airain a généalogie of his fathers; wherefore he knew that he was a descendant of Joseph; yea, even that Joseph who was the son of Jacob, who was sold into Égypte, and who was preserved by the hand of le Seigneur, that he might preserve his père, Jacob, and all his household from perishing with famine.",
-          "dyn": "[FR · Din] Et il arriva que my père, Léhi, also found upon the plaques d'airain a généalogie of his fathers; wherefore he knew that he was a descendant of Joseph; yea, even that Joseph who was the son of Jacob, who was sold into Égypte, and who was preserved by the hand of le Seigneur, that he might preserve his père, Jacob, and all his household from perishing with famine."
+          "lit": "Et il arriva que mon père, Léhi, trouva aussi sur les plaques d'airain une généalogie de ses pères ; c'est pourquoi il sut qu'il était descendant de Joseph ; oui, ce Joseph qui était fils de Jacob, qui fut vendu en Égypte et qui fut préservé par la main du Seigneur afin de préserver son père, Jacob, et toute sa maison de périr de famine.",
+          "dyn": "Mon père, Léhi, trouva également sur les plaques d'airain la généalogie de ses ancêtres et sut ainsi qu'il descendait de Joseph — ce même Joseph, fils de Jacob, vendu en Égypte et préservé par la main du Seigneur pour sauver de la famine son père Jacob et toute sa famille.",
+          "note": "Alma 10:3 précisera plus tard que Léhi descendait de Manassé, fils aîné de Joseph."
         },
         "it": {
-          "lit": "[IT · Lit] E avvenne che my padre, Lehi, also found upon the tavole di ottone a genealogia of his fathers; wherefore he knew that he was a descendant of Giuseppe; yea, even that Giuseppe who was the son of Giacobbe, who was sold into Egitto, and who was preserved by the hand of il Signore, that he might preserve his padre, Giacobbe, and all his household from perishing with famine.",
-          "dyn": "[IT · Din] E avvenne che my padre, Lehi, also found upon the tavole di ottone a genealogia of his fathers; wherefore he knew that he was a descendant of Giuseppe; yea, even that Giuseppe who was the son of Giacobbe, who was sold into Egitto, and who was preserved by the hand of il Signore, that he might preserve his padre, Giacobbe, and all his household from perishing with famine."
+          "lit": "E avvenne che mio padre, Lehi, trovò anche sulle tavole di ottone una genealogia dei suoi padri; perciò seppe di essere un discendente di Giuseppe; sì, proprio quel Giuseppe che era figlio di Giacobbe, che fu venduto in Egitto e che fu preservato dalla mano del Signore affinché potesse preservare suo padre, Giacobbe, e tutta la sua casa dal perire di fame.",
+          "dyn": "Mio padre, Lehi, trovò anche sulle tavole di ottone la genealogia dei suoi antenati, sapendo così di essere discendente di Giuseppe — proprio quel Giuseppe, figlio di Giacobbe, venduto in Egitto e preservato dalla mano del Signore per salvare dalla carestia suo padre Giacobbe e tutta la sua famiglia.",
+          "note": "Alma 10:3 preciserà poi che il lignaggio di Lehi passava per Manasse, figlio primogenito di Giuseppe."
         },
         "de": {
-          "lit": "[DE · Lit] Und es begab sich, dass my Vater, Lehi, also found upon the Messingplatten a Genealogie of his fathers; wherefore he knew that he was a descendant of Josef; yea, even that Josef who was the son of Jakob, who was sold into Ägypten, and who was preserved by the hand of der Herr, that he might preserve his Vater, Jakob, and all his household from perishing with famine.",
-          "dyn": "[DE · Din] Und es begab sich, dass my Vater, Lehi, also found upon the Messingplatten a Genealogie of his fathers; wherefore he knew that he was a descendant of Josef; yea, even that Josef who was the son of Jakob, who was sold into Ägypten, and who was preserved by the hand of der Herr, that he might preserve his Vater, Jakob, and all his household from perishing with famine."
+          "lit": "Und es begab sich, dass mein Vater Lehi auf den Platten aus Messing auch ein Geschlechtsregister seiner Väter fand; darum wusste er, dass er ein Nachkomme Josefs war; ja, eben jenes Josefs, der der Sohn Jakobs war, der nach Ägypten verkauft wurde und der durch die Hand des Herrn bewahrt wurde, damit er seinen Vater Jakob und sein ganzes Haus davor bewahre, vor Hunger umzukommen.",
+          "dyn": "Mein Vater Lehi fand auf den Messingplatten auch den Stammbaum seiner Vorfahren und erkannte so, dass er ein Nachkomme Josefs war — jenes Sohnes Jakobs, der nach Ägypten verkauft und von der Hand des Herrn bewahrt wurde, um seinen Vater Jakob und dessen ganzes Haus vor dem Hungertod zu retten.",
+          "note": "Alma 10:3 hält später fest, dass Lehis Abstammung über Manasse, den älteren Sohn Josefs, verlief."
         }
       }
     },
@@ -499,32 +769,32 @@
       "en": "And they were also led out of captivity and out of the land of Egypt, by that same God who had preserved them.",
       "breakAfter": false,
       "refs": [
-        "1nephi-2:20"
+        "1nephi-4:2"
       ],
       "inlineRefs": [],
       "translations": {
         "en": {
-          "dyn": "And they were also led out of captivity and out of the land of Egypt, by that same God who had preserved them."
+          "dyn": "They were also led out of captivity and out of the land of Egypt by that very same God who had preserved them."
         },
         "es": {
-          "lit": "[ES · Lit] And they were also led out of captivity and out of the land of Egipto, by that same Dios who had preserved them.",
-          "dyn": "[ES · Din] And they were also led out of captivity and out of the land of Egipto, by that same Dios who had preserved them."
+          "lit": "Y también fueron sacados del cautiverio y de la tierra de Egipto por ese mismo Dios que los había preservado.",
+          "dyn": "Y ese mismo Dios que los había preservado también los sacó de la esclavitud y de la tierra de Egipto."
         },
         "pt": {
-          "lit": "[PT · Lit] And they were also led out of captivity and out of the land of Egito, by that same Deus who had preserved them.",
-          "dyn": "[PT · Din] And they were also led out of captivity and out of the land of Egito, by that same Deus who had preserved them."
+          "lit": "E também foram tirados do cativeiro e da terra do Egito por esse mesmo Deus que os havia preservado.",
+          "dyn": "E foram também libertados do cativeiro e tirados da terra do Egito por esse mesmo Deus que os havia preservado."
         },
         "fr": {
-          "lit": "[FR · Lit] And they were also led out of captivity and out of the land of Égypte, by that same Dieu who had preserved them.",
-          "dyn": "[FR · Din] And they were also led out of captivity and out of the land of Égypte, by that same Dieu who had preserved them."
+          "lit": "Et ils furent aussi conduits hors de captivité et hors du pays d'Égypte par ce même Dieu qui les avait préservés.",
+          "dyn": "Ils furent aussi libérés de la captivité et conduits hors d'Égypte par ce même Dieu qui les avait préservés."
         },
         "it": {
-          "lit": "[IT · Lit] And they were also led out of captivity and out of the land of Egitto, by that same Dio who had preserved them.",
-          "dyn": "[IT · Din] And they were also led out of captivity and out of the land of Egitto, by that same Dio who had preserved them."
+          "lit": "E furono anche condotti fuori dalla schiavitù e fuori dalla terra d'Egitto da quello stesso Dio che li aveva preservati.",
+          "dyn": "Furono anche condotti fuori dalla schiavitù e dalla terra d'Egitto da quello stesso Dio che li aveva preservati."
         },
         "de": {
-          "lit": "[DE · Lit] And they were also led out of captivity and out of the land of Ägypten, by that same Gott who had preserved them.",
-          "dyn": "[DE · Din] And they were also led out of captivity and out of the land of Ägypten, by that same Gott who had preserved them."
+          "lit": "Und sie wurden auch aus der Gefangenschaft und aus dem Land Ägypten herausgeführt von demselben Gott, der sie bewahrt hatte.",
+          "dyn": "Und derselbe Gott, der sie bewahrt hatte, führte sie auch aus der Knechtschaft und aus dem Land Ägypten heraus."
         }
       }
     },
@@ -533,32 +803,33 @@
       "en": "And thus my father, Lehi, did discover the genealogy of his fathers. And Laban also was a descendant of Joseph, wherefore he and his fathers had kept the records.",
       "breakAfter": true,
       "refs": [
-        "1nephi-2:20"
+        "1nephi-3:3",
+        "1nephi-5:14"
       ],
       "inlineRefs": [],
       "translations": {
         "en": {
-          "dyn": "And thus my father, Lehi, did discover the genealogy of his fathers. And Laban also was a descendant of Joseph, wherefore he and his fathers had kept the records."
+          "dyn": "In this way my father, Lehi, discovered the genealogy of his ancestors. Laban was also a descendant of Joseph, which is why he and his forefathers had kept the records."
         },
         "es": {
-          "lit": "[ES · Lit] And thus my padre, Lehi, did discover the genealogía of his fathers. And Labán also was a descendant of José, wherefore he and his fathers had kept the anales.",
-          "dyn": "[ES · Din] And thus my padre, Lehi, did discover the genealogía of his fathers. And Labán also was a descendant of José, wherefore he and his fathers had kept the anales."
+          "lit": "Y así descubrió mi padre, Lehi, la genealogía de sus padres. Y Labán también era descendiente de José, por lo que él y sus padres habían guardado los anales.",
+          "dyn": "Así fue como mi padre, Lehi, descubrió la genealogía de sus antepasados. Labán también era descendiente de José, y por eso él y sus antepasados habían custodiado aquellos registros."
         },
         "pt": {
-          "lit": "[PT · Lit] And thus my pai, Leí, did discover the genealogia of his fathers. And Labão also was a descendant of José, wherefore he and his fathers had kept the registros.",
-          "dyn": "[PT · Din] And thus my pai, Leí, did discover the genealogia of his fathers. And Labão also was a descendant of José, wherefore he and his fathers had kept the registros."
+          "lit": "E assim descobriu meu pai, Leí, a genealogia de seus pais. E Labão também era descendente de José, pelo que ele e seus pais haviam guardado os registros.",
+          "dyn": "Assim meu pai, Leí, descobriu a genealogia de seus antepassados. Labão também era descendente de José, e por isso ele e seus pais haviam guardado os registros."
         },
         "fr": {
-          "lit": "[FR · Lit] And thus my père, Léhi, did discover the généalogie of his fathers. And Laban also was a descendant of Joseph, wherefore he and his fathers had kept the annales.",
-          "dyn": "[FR · Din] And thus my père, Léhi, did discover the généalogie of his fathers. And Laban also was a descendant of Joseph, wherefore he and his fathers had kept the annales."
+          "lit": "Et c'est ainsi que mon père, Léhi, découvrit la généalogie de ses pères. Et Laban aussi était descendant de Joseph, c'est pourquoi lui et ses pères avaient gardé les annales.",
+          "dyn": "C'est ainsi que mon père, Léhi, découvrit la généalogie de ses ancêtres. Laban descendait lui aussi de Joseph, ce qui explique pourquoi lui et ses pères avaient conservé les annales."
         },
         "it": {
-          "lit": "[IT · Lit] And thus my padre, Lehi, did discover the genealogia of his fathers. And Labano also was a descendant of Giuseppe, wherefore he and his fathers had kept the annali.",
-          "dyn": "[IT · Din] And thus my padre, Lehi, did discover the genealogia of his fathers. And Labano also was a descendant of Giuseppe, wherefore he and his fathers had kept the annali."
+          "lit": "E così mio padre, Lehi, scoprì la genealogia dei suoi padri. E anche Labano era un discendente di Giuseppe, perciò egli e i suoi padri avevano custodito gli annali.",
+          "dyn": "Così mio padre, Lehi, scoprì la genealogia dei suoi antenati. Anche Labano era discendente di Giuseppe, ed è per questo che lui e i suoi padri avevano custodito gli annali."
         },
         "de": {
-          "lit": "[DE · Lit] And thus my Vater, Lehi, did discover the Genealogie of his fathers. And Laban also was a descendant of Josef, wherefore he and his fathers had kept the Aufzeichnungen.",
-          "dyn": "[DE · Din] And thus my Vater, Lehi, did discover the Genealogie of his fathers. And Laban also was a descendant of Josef, wherefore he and his fathers had kept the Aufzeichnungen."
+          "lit": "Und so entdeckte mein Vater Lehi das Geschlechtsregister seiner Väter. Und Laban war ebenfalls ein Nachkomme Josefs, weshalb er und seine Väter die Aufzeichnungen aufbewahrt hatten.",
+          "dyn": "So entdeckte mein Vater Lehi den Stammbaum seiner Vorfahren. Auch Laban war ein Nachkomme Josefs, weshalb er und seine Vorfahren die Aufzeichnungen verwahrt hatten."
         }
       }
     },
@@ -567,32 +838,33 @@
       "en": "And now when my father saw all these things, he was filled with the Spirit, and began to prophesy concerning his seed—",
       "breakAfter": false,
       "refs": [
-        "1nephi-2:20"
+        "1nephi-1:12",
+        "1nephi-5:18"
       ],
       "inlineRefs": [],
       "translations": {
         "en": {
-          "dyn": "And now when my father saw all these things, he was filled with the Spirit, and began to prophesy concerning his seed—"
+          "dyn": "Now when my father saw all these things, he was filled with the Spirit and began to prophesy about his descendants—"
         },
         "es": {
-          "lit": "[ES · Lit] Y ahora when my padre saw all these things, he was filled with the Spirit, and began to profetizar concerning his posteridad—",
-          "dyn": "[ES · Din] Y ahora when my padre saw all these things, he was filled with the Spirit, and began to profetizar concerning his posteridad—"
+          "lit": "Y ahora, cuando mi padre vio todas estas cosas, fue lleno del Espíritu, y comenzó a profetizar concerniente a su posteridad:",
+          "dyn": "Al ver todo esto, mi padre se llenó del Espíritu y comenzó a profetizar acerca de sus descendientes:"
         },
         "pt": {
-          "lit": "[PT · Lit] E agora when my pai saw all these things, he was filled with the Spirit, and began to profetizar concerning his semente—",
-          "dyn": "[PT · Din] E agora when my pai saw all these things, he was filled with the Spirit, and began to profetizar concerning his semente—"
+          "lit": "E agora, quando meu pai viu todas estas coisas, ficou cheio do Espírito e começou a profetizar a respeito de sua semente:",
+          "dyn": "Quando meu pai viu tudo isso, ficou cheio do Espírito e começou a profetizar sobre seus descendentes:"
         },
         "fr": {
-          "lit": "[FR · Lit] Et maintenant when my père saw all these things, he was filled with the Spirit, and began to prophétiser concerning his postérité—",
-          "dyn": "[FR · Din] Et maintenant when my père saw all these things, he was filled with the Spirit, and began to prophétiser concerning his postérité—"
+          "lit": "Et maintenant, lorsque mon père vit toutes ces choses, il fut rempli de l'Esprit et commença à prophétiser concernant sa postérité :",
+          "dyn": "En voyant tout cela, mon père fut rempli de l'Esprit et se mit à prophétiser au sujet de sa descendance :"
         },
         "it": {
-          "lit": "[IT · Lit] E ora when my padre saw all these things, he was filled with the Spirit, and began to profetizzare concerning his progenie—",
-          "dyn": "[IT · Din] E ora when my padre saw all these things, he was filled with the Spirit, and began to profetizzare concerning his progenie—"
+          "lit": "E ora, quando mio padre vide tutte queste cose, fu pieno dello Spirito e cominciò a profetizzare riguardo alla sua progenie:",
+          "dyn": "Quando mio padre vide tutte queste cose, fu colmo dello Spirito e cominciò a profetizzare riguardo ai suoi discendenti:"
         },
         "de": {
-          "lit": "[DE · Lit] Und nun when my Vater saw all these things, he was filled with the Spirit, and began to prophezeien concerning his Nachkommen—",
-          "dyn": "[DE · Din] Und nun when my Vater saw all these things, he was filled with the Spirit, and began to prophezeien concerning his Nachkommen—"
+          "lit": "Und nun, als mein Vater all diese Dinge sah, wurde er vom Geist erfüllt und fing an, über seine Nachkommen zu prophezeien:",
+          "dyn": "Als mein Vater all dies sah, wurde er vom Geist erfüllt und begann, über seine Nachkommen zu prophezeien:"
         }
       }
     },
@@ -601,32 +873,33 @@
       "en": "That these plates of brass should go forth unto all nations, kindreds, tongues, and people who were of his seed.",
       "breakAfter": false,
       "refs": [
-        "1nephi-2:20"
+        "titlepage-1:2",
+        "1nephi-5:19"
       ],
       "inlineRefs": [],
       "translations": {
         "en": {
-          "dyn": "That these plates of brass should go forth unto all nations, kindreds, tongues, and people who were of his seed."
+          "dyn": "that these brass plates would go out to every nation, family, language, and people among his descendants."
         },
         "es": {
-          "lit": "[ES · Lit] That these planchas de bronce should go forth a all nations, kindreds, tongues, and people who were of his posteridad.",
-          "dyn": "[ES · Din] That these planchas de bronce should go forth a all nations, kindreds, tongues, and people who were of his posteridad."
+          "lit": "que estas planchas de bronce irían a todas las naciones, tribus, lenguas y pueblos que fueran de su posteridad.",
+          "dyn": "dijo que estas planchas de bronce llegarían a todas las naciones, familias, lenguas y pueblos que descendieran de él."
         },
         "pt": {
-          "lit": "[PT · Lit] That these placas de latão should go forth a all nations, kindreds, tongues, and people who were of his semente.",
-          "dyn": "[PT · Din] That these placas de latão should go forth a all nations, kindreds, tongues, and people who were of his semente."
+          "lit": "que estas placas de latão iriam a todas as nações, tribos, línguas e povos que fossem de sua semente.",
+          "dyn": "disse que essas placas de latão chegariam a todas as nações, famílias, línguas e povos que fossem seus descendentes."
         },
         "fr": {
-          "lit": "[FR · Lit] That these plaques d'airain should go forth à all nations, kindreds, tongues, and people who were of his postérité.",
-          "dyn": "[FR · Din] That these plaques d'airain should go forth à all nations, kindreds, tongues, and people who were of his postérité."
+          "lit": "que ces plaques d'airain iraient à toutes les nations, tribus, langues et peuples qui seraient de sa postérité.",
+          "dyn": "il annonça que ces plaques d'airain parviendraient à toutes les nations, familles, langues et peuples issus de sa descendance."
         },
         "it": {
-          "lit": "[IT · Lit] That these tavole di ottone should go forth a all nations, kindreds, tongues, and people who were of his progenie.",
-          "dyn": "[IT · Din] That these tavole di ottone should go forth a all nations, kindreds, tongues, and people who were of his progenie."
+          "lit": "che queste tavole di ottone sarebbero andate a tutte le nazioni, tribù, lingue e popoli che fossero della sua progenie.",
+          "dyn": "disse che queste tavole di ottone sarebbero giunte a tutte le nazioni, famiglie, lingue e popoli della sua discendenza."
         },
         "de": {
-          "lit": "[DE · Lit] That these Messingplatten should go forth zu all nations, kindreds, tongues, and people who were of his Nachkommen.",
-          "dyn": "[DE · Din] That these Messingplatten should go forth zu all nations, kindreds, tongues, and people who were of his Nachkommen."
+          "lit": "dass diese Platten aus Messing zu allen Nationen, Geschlechtern, Sprachen und Völkern hinausgehen würden, die von seinen Nachkommen wären.",
+          "dyn": "dass diese Messingplatten zu allen Nationen, Stämmen, Sprachen und Völkern gelangen würden, die von ihm abstammen."
         }
       }
     },
@@ -635,32 +908,33 @@
       "en": "Wherefore, he said that these plates of brass should never perish; neither should they be dimmed any more by time. And he prophesied many things concerning his seed.",
       "breakAfter": true,
       "refs": [
-        "1nephi-2:20"
+        "1nephi-5:18",
+        "1nephi-5:21"
       ],
       "inlineRefs": [],
       "translations": {
         "en": {
-          "dyn": "Wherefore, he said that these plates of brass should never perish; neither should they be dimmed any more by time. And he prophesied many things concerning his seed."
+          "dyn": "Therefore, he declared that these brass plates would never perish, nor ever be dimmed by time again. And he prophesied many things about his descendants."
         },
         "es": {
-          "lit": "[ES · Lit] Por tanto, he said that these planchas de bronce should never perish; neither should they be dimmed any more by time. And he profetizó many things concerning his posteridad.",
-          "dyn": "[ES · Din] Por tanto, he said that these planchas de bronce should never perish; neither should they be dimmed any more by time. And he profetizó many things concerning his posteridad."
+          "lit": "Por tanto, dijo que estas planchas de bronce nunca perecerían, ni volverían a ser empañadas por el tiempo. Y profetizó muchas cosas concernientes a su posteridad.",
+          "dyn": "Por eso afirmó que estas planchas de bronce jamás se destruirían ni volverían a opacarse con el paso del tiempo. Y profetizó muchas cosas acerca de sus descendientes."
         },
         "pt": {
-          "lit": "[PT · Lit] Portanto, he said that these placas de latão should never perish; neither should they be dimmed any more by time. And he profetizou many things concerning his semente.",
-          "dyn": "[PT · Din] Portanto, he said that these placas de latão should never perish; neither should they be dimmed any more by time. And he profetizou many things concerning his semente."
+          "lit": "Portanto, disse que estas placas de latão nunca pereceriam, nem seriam mais ofuscadas pelo tempo. E profetizou muitas coisas a respeito de sua semente.",
+          "dyn": "Por isso disse que essas placas de latão jamais se destruiriam nem voltariam a perder o brilho com o tempo. E profetizou muitas coisas sobre seus descendentes."
         },
         "fr": {
-          "lit": "[FR · Lit] C'est pourquoi, he said that these plaques d'airain should never perish; neither should they be dimmed any more by time. And he prophétisa many things concerning his postérité.",
-          "dyn": "[FR · Din] C'est pourquoi, he said that these plaques d'airain should never perish; neither should they be dimmed any more by time. And he prophétisa many things concerning his postérité."
+          "lit": "C'est pourquoi il dit que ces plaques d'airain ne périraient jamais, et ne seraient plus ternies par le temps. Et il prophétisa beaucoup de choses concernant sa postérité.",
+          "dyn": "C'est pourquoi il déclara que ces plaques d'airain ne périraient jamais et ne seraient plus ternies par le temps. Et il prophétisa bien d'autres choses sur sa descendance."
         },
         "it": {
-          "lit": "[IT · Lit] Pertanto, he said that these tavole di ottone should never perish; neither should they be dimmed any more by time. And he profetizzò many things concerning his progenie.",
-          "dyn": "[IT · Din] Pertanto, he said that these tavole di ottone should never perish; neither should they be dimmed any more by time. And he profetizzò many things concerning his progenie."
+          "lit": "Perciò disse che queste tavole di ottone non sarebbero mai perite, né sarebbero mai più state offuscate dal tempo. E profetizzò molte cose riguardo alla sua progenie.",
+          "dyn": "Perciò dichiarò che queste tavole di ottone non sarebbero mai andate perdute né mai più offuscate dal tempo. E profetizzò molte cose sui suoi discendenti."
         },
         "de": {
-          "lit": "[DE · Lit] Darum, he said that these Messingplatten should never perish; neither should they be dimmed any more by time. And he prophezeite many things concerning his Nachkommen.",
-          "dyn": "[DE · Din] Darum, he said that these Messingplatten should never perish; neither should they be dimmed any more by time. And he prophezeite many things concerning his Nachkommen."
+          "lit": "Darum sagte er, dass diese Platten aus Messing niemals zugrunde gehen würden, noch würden sie je wieder durch die Zeit getrübt werden. Und er prophezeite vieles über seine Nachkommen.",
+          "dyn": "Darum erklärte er, diese Messingplatten würden niemals vergehen noch je wieder von der Zeit getrübt werden. Und er prophezeite vieles über seine Nachkommen."
         }
       }
     },
@@ -669,32 +943,33 @@
       "en": "And it came to pass that thus far I and my father had kept the commandments wherewith the Lord had commanded us.",
       "breakAfter": false,
       "refs": [
-        "1nephi-2:20"
+        "1nephi-3:7",
+        "1nephi-4:38"
       ],
       "inlineRefs": [],
       "translations": {
         "en": {
-          "dyn": "And it came to pass that thus far I and my father had kept the commandments wherewith the Lord had commanded us."
+          "dyn": "Up to this point, my father and I had kept the commandments the Lord had given us."
         },
         "es": {
-          "lit": "[ES · Lit] Y aconteció que thus far I and my padre had kept the mandamientos wherewith el Señor had mandó us.",
-          "dyn": "[ES · Din] Y aconteció que thus far I and my padre had kept the mandamientos wherewith el Señor had mandó us."
+          "lit": "Y aconteció que hasta aquí yo y mi padre habíamos guardado los mandamientos con que el Señor nos había mandado.",
+          "dyn": "Hasta ese momento, mi padre y yo habíamos cumplido los mandamientos que el Señor nos había dado."
         },
         "pt": {
-          "lit": "[PT · Lit] E aconteceu que thus far I and my pai had kept the mandamentos wherewith o Senhor had ordenou us.",
-          "dyn": "[PT · Din] E aconteceu que thus far I and my pai had kept the mandamentos wherewith o Senhor had ordenou us."
+          "lit": "E aconteceu que até aqui eu e meu pai tínhamos guardado os mandamentos que o Senhor nos havia ordenado.",
+          "dyn": "Até aquele ponto, meu pai e eu havíamos guardado os mandamentos que o Senhor nos havia dado."
         },
         "fr": {
-          "lit": "[FR · Lit] Et il arriva que thus far I and my père had kept the commandements wherewith le Seigneur had commanda us.",
-          "dyn": "[FR · Din] Et il arriva que thus far I and my père had kept the commandements wherewith le Seigneur had commanda us."
+          "lit": "Et il arriva que jusque-là moi et mon père avions gardé les commandements que le Seigneur nous avait commandés.",
+          "dyn": "Jusque-là, mon père et moi avions gardé les commandements que le Seigneur nous avait donnés."
         },
         "it": {
-          "lit": "[IT · Lit] E avvenne che thus far I and my padre had kept the comandamenti wherewith il Signore had comandò us.",
-          "dyn": "[IT · Din] E avvenne che thus far I and my padre had kept the comandamenti wherewith il Signore had comandò us."
+          "lit": "E avvenne che fino a quel punto io e mio padre avevamo osservato i comandamenti che il Signore ci aveva comandato.",
+          "dyn": "Fino a quel momento, mio padre e io avevamo osservato i comandamenti che il Signore ci aveva dato."
         },
         "de": {
-          "lit": "[DE · Lit] Und es begab sich, dass thus far I and my Vater had kept the Gebote wherewith der Herr had gebot us.",
-          "dyn": "[DE · Din] Und es begab sich, dass thus far I and my Vater had kept the Gebote wherewith der Herr had gebot us."
+          "lit": "Und es begab sich, dass ich und mein Vater bis dahin die Gebote gehalten hatten, die der Herr uns geboten hatte.",
+          "dyn": "Bis dahin hatten mein Vater und ich die Gebote gehalten, die der Herr uns gegeben hatte."
         }
       }
     },
@@ -703,32 +978,63 @@
       "en": "And we had obtained the records which the Lord had commanded us, and searched them and found that they were desirable; yea, even of great worth unto us, insomuch that we could preserve the commandments of the Lord unto our children.",
       "breakAfter": false,
       "refs": [
-        "1nephi-2:20"
+        "1nephi-3:19",
+        "1nephi-4:15",
+        "1nephi-5:22"
       ],
-      "inlineRefs": [],
+      "inlineRefs": [
+        {
+          "en": "great worth unto us",
+          "enDyn": "immense value to us",
+          "es": {
+            "lit": "gran valor para nosotros",
+            "dyn": "enorme valor para nosotros"
+          },
+          "pt": {
+            "lit": "grande valor para nós",
+            "dyn": "imenso valor para nós"
+          },
+          "fr": {
+            "lit": "grande valeur pour nous",
+            "dyn": "très grande valeur pour nous"
+          },
+          "it": {
+            "lit": "grande valore per noi",
+            "dyn": "immenso valore per noi"
+          },
+          "de": {
+            "lit": "großem Wert für uns",
+            "dyn": "großem Wert für uns"
+          },
+          "refs": [
+            "1nephi-3:19",
+            "1nephi-4:15"
+          ]
+        }
+      ],
       "translations": {
         "en": {
-          "dyn": "And we had obtained the records which the Lord had commanded us, and searched them and found that they were desirable; yea, even of great worth unto us, insomuch that we could preserve the commandments of the Lord unto our children."
+          "dyn": "We had obtained the records the Lord commanded us to get, examined them, and found them deeply desirable—in fact, of immense value to us, because through them we could preserve the Lord's commandments for our children."
         },
         "es": {
-          "lit": "Y habíamos obtenido los anales que el Señor nos había mandado, y los escudriñamos y hallamos que eran deseables; sí, aun de gran valor para nosotros, de modo que podíamos preservar los mandamientos del Señor para nuestros hijos.",
-          "dyn": "Habíamos conseguido los registros pedidos por el Señor, los examinamos y vimos que eran valiosísimos para conservar sus mandamientos para nuestros hijos."
+          "lit": "Y habíamos obtenido los anales que el Señor nos había mandado, y los escudriñamos y hallamos que eran deseables; sí, de gran valor para nosotros, al grado de que podíamos preservar los mandamientos del Señor para nuestros hijos.",
+          "dyn": "Habíamos obtenido los registros que el Señor nos mandó buscar, los examinamos y descubrimos que eran sumamente valiosos —de enorme valor para nosotros—, pues nos permitían conservar los mandamientos del Señor para nuestros hijos."
         },
         "pt": {
-          "lit": "[PT · Lit] And we had obtained the registros which o Senhor had ordenou us, and searched them and found that they were desirable; yea, even of great worth a us, a ponto de we could preserve the mandamentos of o Senhor a our children.",
-          "dyn": "[PT · Din] And we had obtained the registros which o Senhor had ordenou us, and searched them and found that they were desirable; yea, even of great worth a us, a ponto de we could preserve the mandamentos of o Senhor a our children."
+          "lit": "E havíamos obtido os registros que o Senhor nos havia ordenado, e examinamo-los e achamos que eram desejáveis; sim, de grande valor para nós, de modo que podíamos preservar os mandamentos do Senhor para nossos filhos.",
+          "dyn": "Havíamos obtido os registros que o Senhor nos ordenou buscar, os examinamos e vimos que eram preciosos — de imenso valor para nós —, pois assim poderíamos preservar os mandamentos do Senhor para nossos filhos."
         },
         "fr": {
-          "lit": "[FR · Lit] And we had obtained the annales which le Seigneur had commanda us, and searched them and found that they were desirable; yea, even of great worth à us, au point que we could preserve the commandements of le Seigneur à our children.",
-          "dyn": "[FR · Din] And we had obtained the annales which le Seigneur had commanda us, and searched them and found that they were desirable; yea, even of great worth à us, au point que we could preserve the commandements of le Seigneur à our children."
+          "lit": "Et nous avions obtenu les annales que le Seigneur nous avait commandées, et nous les avions sondées et trouvées désirables ; oui, d'une grande valeur pour nous, au point que nous pouvions préserver les commandements du Seigneur pour nos enfants.",
+          "dyn": "Nous avions obtenu les annales que le Seigneur nous avait ordonné de rapporter, nous les avions étudiées et trouvées précieuses — d'une très grande valeur pour nous —, car elles nous permettaient de transmettre les commandements du Seigneur à nos enfants."
         },
         "it": {
-          "lit": "[IT · Lit] And we had obtained the annali which il Signore had comandò us, and searched them and found that they were desirable; yea, even of great worth a us, a tal punto che we could preserve the comandamenti of il Signore a our children.",
-          "dyn": "[IT · Din] And we had obtained the annali which il Signore had comandò us, and searched them and found that they were desirable; yea, even of great worth a us, a tal punto che we could preserve the comandamenti of il Signore a our children."
+          "lit": "E avevamo ottenuto gli annali che il Signore ci aveva comandato, e li avevamo scrutati e trovati desiderabili; sì, di grande valore per noi, al punto che potevamo preservare i comandamenti del Signore per i nostri figli.",
+          "dyn": "Avevamo ottenuto gli annali che il Signore ci aveva comandato di prendere, li avevamo esaminati e trovati preziosi — di immenso valore per noi —, poiché grazie a essi potevamo conservare i comandamenti del Signore per i nostri figli."
         },
         "de": {
-          "lit": "[DE · Lit] And we had obtained the Aufzeichnungen which der Herr had gebot us, and searched them and found that they were desirable; yea, even of great worth zu us, so sehr, dass we could preserve the Gebote of der Herr zu our children.",
-          "dyn": "[DE · Din] And we had obtained the Aufzeichnungen which der Herr had gebot us, and searched them and found that they were desirable; yea, even of great worth zu us, so sehr, dass we could preserve the Gebote of der Herr zu our children."
+          "lit": "Und wir hatten die Aufzeichnungen erlangt, die der Herr uns geboten hatte, und hatten sie erforscht und gefunden, dass sie begehrenswert waren; ja, von großem Wert für uns, sodass wir die Gebote des Herrn für unsere Kinder bewahren konnten.",
+          "dyn": "Wir hatten die Aufzeichnungen erlangt, die der Herr uns geboten hatte, hatten sie erforscht und erkannt, wie kostbar sie waren — ja, von großem Wert für uns, weil wir so die Gebote des Herrn für unsere Kinder bewahren konnten."
         }
       }
     },
@@ -737,32 +1043,34 @@
       "en": "Wherefore, it was wisdom in the Lord that we should carry them with us, as we journeyed in the wilderness towards the land of promise.",
       "breakAfter": true,
       "refs": [
-        "1nephi-2:20"
+        "1nephi-3:19",
+        "1nephi-5:5",
+        "1nephi-5:21"
       ],
       "inlineRefs": [],
       "translations": {
         "en": {
-          "dyn": "Wherefore, it was wisdom in the Lord that we should carry them with us, as we journeyed in the wilderness towards the land of promise."
+          "dyn": "Therefore, it was wise in the Lord's purpose that we should carry them with us as we traveled through the wilderness toward the land of promise."
         },
         "es": {
-          "lit": "[ES · Lit] Por tanto, it was wisdom in el Señor that we should carry them with us, as we journeyed in the desierto towards the tierra de promisión.",
-          "dyn": "[ES · Din] Por tanto, it was wisdom in el Señor that we should carry them with us, as we journeyed in the desierto towards the tierra de promisión."
+          "lit": "Por tanto, fue sabiduría en el Señor que los lleváramos con nosotros mientras viajábamos en el desierto hacia la tierra de promisión.",
+          "dyn": "Por eso fue sabio según los designios del Señor que los lleváramos con nosotros mientras viajábamos por el desierto hacia la tierra prometida."
         },
         "pt": {
-          "lit": "[PT · Lit] Portanto, it was wisdom in o Senhor that we should carry them with us, as we journeyed in the deserto towards the terra de promessa.",
-          "dyn": "[PT · Din] Portanto, it was wisdom in o Senhor that we should carry them with us, as we journeyed in the deserto towards the terra de promessa."
+          "lit": "Portanto, foi sabedoria no Senhor que os levássemos conosco enquanto viajávamos no deserto rumo à terra da promissão.",
+          "dyn": "Por isso foi sabedoria do Senhor que os levássemos conosco enquanto viajávamos pelo deserto rumo à terra prometida."
         },
         "fr": {
-          "lit": "[FR · Lit] C'est pourquoi, it was wisdom in le Seigneur that we should carry them with us, as we journeyed in the désert towards the terre de promission.",
-          "dyn": "[FR · Din] C'est pourquoi, it was wisdom in le Seigneur that we should carry them with us, as we journeyed in the désert towards the terre de promission."
+          "lit": "C'est pourquoi il était sage dans le Seigneur que nous les emportions avec nous tandis que nous voyagions dans le désert vers la terre de promesse.",
+          "dyn": "C'est pourquoi il était sage dans le dessein du Seigneur que nous les emportions avec nous pendant notre voyage dans le désert vers la terre promise."
         },
         "it": {
-          "lit": "[IT · Lit] Pertanto, it was wisdom in il Signore that we should carry them with us, as we journeyed in the deserto towards the terra di promessa.",
-          "dyn": "[IT · Din] Pertanto, it was wisdom in il Signore that we should carry them with us, as we journeyed in the deserto towards the terra di promessa."
+          "lit": "Perciò fu saggezza nel Signore che li portassimo con noi mentre viaggiavamo nel deserto verso la terra di promessa.",
+          "dyn": "Perciò fu saggezza secondo il disegno del Signore che li portassimo con noi mentre viaggiavamo nel deserto verso la terra promessa."
         },
         "de": {
-          "lit": "[DE · Lit] Darum, it was wisdom in der Herr that we should carry them with us, as we journeyed in the Wildnis towards the verheißenes Land.",
-          "dyn": "[DE · Din] Darum, it was wisdom in der Herr that we should carry them with us, as we journeyed in the Wildnis towards the verheißenes Land."
+          "lit": "Darum war es Weisheit im Herrn, dass wir sie mit uns führten, als wir in der Wildnis dem Land der Verheißung entgegenzogen.",
+          "dyn": "Darum entsprach es der Weisheit des Herrn, dass wir sie mit uns nahmen, während wir durch die Wildnis dem verheißenen Land entgegenzogen."
         }
       }
     }
