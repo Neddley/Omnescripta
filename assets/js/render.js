@@ -1387,8 +1387,8 @@ export function createRenderer(deps) {
     if (prevArrow) prevArrow.style.display = isHome ? "none" : "";
     if (nextArrow) nextArrow.style.display = isHome ? "none" : "";
     if (homeBtn) {
-      homeBtn.style.backgroundColor = isHome ? "var(--accent)" : "";
-      homeBtn.style.color = isHome ? "#ffffff" : "";
+      homeBtn.classList.toggle("is-active", isHome);
+      homeBtn.setAttribute("aria-pressed", String(isHome));
     }
 
     if (!isHome) return;

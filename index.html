@@ -8,8 +8,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="./assets/css/tokens.css?v=12" />
-  <link rel="stylesheet" href="./assets/css/app.css?v=12" />
+    <link rel="stylesheet" href="./assets/css/tokens.css?v=13" />
+  <link rel="stylesheet" href="./assets/css/app.css?v=13" />
 
 </head>
 <body class="theme-light min-h-screen flex flex-col">
@@ -25,7 +25,7 @@
       <!-- Fila 1: Marca, Concordancias, Idioma y Botón Desplegable Móvil -->
       <div class="flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
         <div class="flex items-center gap-2 min-w-0 flex-1">
-          <button id="btnBrandHome" type="button" class="flex items-center gap-2.5 min-w-0 text-left cursor-pointer hover:opacity-90 transition rounded-xl focus:outline-none" title="Inicio — Omnescripta" aria-label="Ir al inicio">
+          <button id="btnBrandHome" type="button" class="brand-home-link flex items-center gap-2.5 min-w-0 text-left cursor-pointer transition rounded-xl" title="Inicio — Omnescripta" aria-label="Ir al inicio">
           <!-- Logo Liahona (esfera de bronce de curiosa hechura con husos) -->
           <span class="inline-flex items-center justify-center w-9 h-9 rounded-xl shadow-sm shrink-0 border border-amber-500/40 bg-gradient-to-br from-amber-50 via-amber-100 to-amber-200 dark:from-slate-800 dark:via-slate-800 dark:to-amber-950/60" aria-hidden="true">
             <svg viewBox="0 0 64 64" class="w-7 h-7" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -69,9 +69,9 @@
             <p id="ui-app-subtitle" class="text-xs opacity-75 truncate">Todas las Escrituras, en lenguaje moderno</p>
           </div>
           </button>
-          <button id="btnToggleHome" type="button" class="min-h-[38px] px-2.5 py-1.5 rounded-lg text-xs font-semibold subtle-box hover:opacity-90 flex items-center gap-1.5 shrink-0 cursor-pointer transition" aria-label="Inicio">
+          <button id="btnToggleHome" type="button" class="home-nav-btn min-h-[38px] px-2.5 py-1.5 rounded-lg text-xs font-semibold flex items-center gap-1.5 shrink-0 cursor-pointer transition" aria-label="Inicio">
             <span aria-hidden="true">⌂</span>
-            <span id="ui-home-btn">Inicio</span>
+            <span id="ui-home-btn" class="hidden sm:inline">Inicio</span>
           </button>
         </div>
 
@@ -555,7 +555,7 @@
     </div>
   </div>
 
-    <script type="module" src="./assets/js/main.js?v=12"></script>
+    <script type="module" src="./assets/js/main.js?v=13"></script>
 
 
 </body>
